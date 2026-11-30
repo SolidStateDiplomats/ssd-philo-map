@@ -56,15 +56,17 @@ export default function AboutPage() {
         <h2>Validation</h2>
         <p>
           Un philosophe n’est publié que si son statut est « Validé ». Un lien n’est publié que si son propre statut est « Validé » et si les deux extrémités le sont.
-          <code> PREVIEW_ALL=1 </code> affiche aussi le reste, avec la bannière « Aperçu : données non validées ».
-          Tant que le fichier est la fixture d’exemple, tout est montré : les fiches pilotes sont encore « À revoir ». <code>PREVIEW_ALL=0</code> force la règle même sur la fixture.
+          L’instantané commité ne contient que ces fiches : pas de bandeau « données d’exemple ».
+          <code>PREVIEW_ALL=1</code> affiche aussi d’éventuelles entrées non validées, avec la bannière « Aperçu : données non validées ».
+          <code>npm run dev:fixture</code> charge <code>data/philo.fixture.json</code>, encore « À revoir », et montre alors le bandeau d’exemple. <code>PREVIEW_ALL=0</code> force le filtre même sur cette fixture.
         </p>
       </section>
       <section>
         <h2>D’où vient le fichier</h2>
         <p>
-          Notion est la source de vérité. Le site ne l’interroge pas : un bot écrit <code>data/philo.json</code>, fichier généré, jamais édité à la main.
+          Notion est la source de vérité. Le site ne l’interroge pas. L’instantané <code>data/philo.json</code> est régénéré par <code>scripts/snapshot/generate_philo_snapshot.py</code> (voir <code>scripts/snapshot/NOTES.md</code>), jamais édité à la main.
           Le contrat est décrit dans <code>data/README.md</code>, <code>data/philo.schema.json</code> et <code>src/lib/types.ts</code>.
+          Aucune fiche validée n’a de portrait : le site montre un médaillon d’initiales, pas une image.
         </p>
       </section>
     </div>

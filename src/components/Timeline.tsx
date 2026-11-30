@@ -41,7 +41,9 @@ export function Timeline({ people }: { people: TimelinePerson[] }) {
     const corpusOk = person.corpus.some((corpus) => corpusOn[corpus]);
     return schoolsOk && corpusOk;
   });
-  const dated = visible.filter((person) => person.birth != null || person.death != null);
+  const dated = visible
+    .filter((person) => person.birth != null || person.death != null)
+    .sort((a, b) => (a.birth ?? a.death ?? 0) - (b.birth ?? b.death ?? 0) || a.nom.localeCompare(b.nom, "fr"));
   const undated = visible.filter((person) => person.birth == null && person.death == null);
   const layout = layoutTimeline(dated);
   const active = people.find((person) => person.id === activeId) ?? null;

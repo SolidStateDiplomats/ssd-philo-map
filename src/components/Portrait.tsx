@@ -13,7 +13,9 @@ export function Portrait({ nom, portrait, priority = false }: { nom: string; por
     return (
       <figure>
         <div className="medallion" aria-hidden="true">{initial(nom)}</div>
-        <figcaption>Portrait non disponible. Médaillon de substitution, sans illustration générée.</figcaption>
+        <figcaption>
+          Aucun portrait n’est renseigné. Ce médaillon porte les initiales de {nom} : ce n’est pas une image, ni une illustration générée.
+        </figcaption>
       </figure>
     );
   }

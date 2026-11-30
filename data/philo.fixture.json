@@ -1,0 +1,605 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedFrom": "fixture: adaptation de exemples_build_artifact.json (30 nov. 2026) au contrat schemaVersion 1.0.0. Ce n'est pas un export Notion. Fichier généré, jamais édité à la main.",
+  "generatedAt": "2026-11-30T22:55:00+01:00",
+  "fixture": true,
+  "description": "Données d'exemple. Quatre philosophes réels (Démocrite, Épicure, La Mettrie, Nietzsche) et les extrémités de leurs liens, toutes au statut « À revoir ». Une arête « Historique externe » Démocrite → Épicure est ajoutée pour rendre visibles les trois styles ; elle reste « À revoir » et n'est pas une citation d'Onfray.",
+  "seances": [
+    {
+      "id": "ch-104",
+      "titre": "Démocrite et le corps eudémoniste",
+      "ordre": 104,
+      "corpus": "Contre-Histoire",
+      "volume": 1,
+      "notionUrl": "https://app.notion.com/p/40c7ac6541cb81cabc02ffc38363e92f"
+    },
+    {
+      "id": "ch-112",
+      "titre": "Les enjeux de l’épicurisme",
+      "ordre": 112,
+      "corpus": "Contre-Histoire",
+      "notionUrl": "https://app.notion.com/p/40c7ac6541cb812aa6efebb2de0c544e"
+    },
+    {
+      "id": "ch-202",
+      "titre": "Une philosophie cochonne ?",
+      "ordre": 202,
+      "corpus": "Contre-Histoire",
+      "notionUrl": "https://app.notion.com/p/40d7ac6541cb81d5bceff3a6548188f9"
+    },
+    {
+      "id": "ch-204",
+      "titre": "L'hédonisme ascétique",
+      "ordre": 204,
+      "corpus": "Contre-Histoire",
+      "notionUrl": "https://app.notion.com/p/40d7ac6541cb8164b408cb212ef2a28d"
+    },
+    {
+      "id": "ch-707",
+      "titre": "La Mettrie alias Monsieur Machine",
+      "ordre": 707,
+      "corpus": "Contre-Histoire",
+      "volume": 7,
+      "notionUrl": "https://app.notion.com/p/40d7ac6541cb81e0bee5ffb3f21fe42d"
+    }
+  ],
+  "philosophes": [
+    {
+      "id": "democrite",
+      "notionUrl": "https://app.notion.com/p/40d7ac6541cb8149bf78e7fdf2cde82c",
+      "nom": "Démocrite",
+      "nomNormalise": "Démocrite",
+      "variantes": ["Democritus", "Démocrite d'Abdère"],
+      "ecole": ["atomisme", "matérialisme", "abdéritain"],
+      "naissance": {
+        "annee": -460,
+        "precision": "décennie",
+        "libelle": "v. 460 av. J.-C."
+      },
+      "mort": {
+        "annee": -360,
+        "precision": "décennie",
+        "libelle": "v. 360 av. J.-C."
+      },
+      "lieuNaissance": "Abdère",
+      "lieuMort": "Grèce",
+      "wikidataQid": "Q41980",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q41980",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Démocrite",
+      "source": "Wikidata",
+      "dateConsultation": "2026-11-30",
+      "notesIncertitude": "Précision Wikidata = décennie ; lieu de mort trop vague (« Grèce »). Ne pas confondre avec le prénom Wikidata Q10882454.",
+      "statut": "À revoir",
+      "confiance": "haute",
+      "roleCorpus": "sujet principal",
+      "presenceCorpus": ["Contre-Histoire"],
+      "nFichesLiees": 25,
+      "portrait": {
+        "url": "/portraits/democrite.jpg",
+        "droits": "domaine public",
+        "source": "Gravure anonyme d'après un marbre antique (« Ex marmore antiquo »). Domaine public. Wikimedia Commons, fichier « Democritus2.jpg »."
+      },
+      "resume": "Dans les séances du volume 1, Onfray fait de Démocrite une figure cardinale du matérialisme antique (atomes, vide, monisme du corps et de l'âme) et le pôle opposé de Platon dans la contre-histoire.",
+      "penseeSelonOnfray": "Réduction du réel à la matière (atomes et vide) ; âme et corps de même matière ; morale de la joie / eudémonisme ; sensualisme « déjà, en germe ».",
+      "jugements": "Pôle opposé de Platon dans la contre-histoire : couple matérialisme / idéalisme.",
+      "citations": [
+        {
+          "texte": "ce sensualisme, il existe déjà, en germe, dans la philosophie de Démocrite.",
+          "seance": "Démocrite et le corps eudémoniste",
+          "seanceId": "ch-104",
+          "ordre": 104,
+          "corpus": "Contre-Histoire",
+          "notionUrl": "https://app.notion.com/p/40c7ac6541cb81cabc02ffc38363e92f",
+          "minutage": { "debut": "22:17", "fin": "22:22" },
+          "secondes": { "debut": 1337.61, "fin": 1342.272 }
+        },
+        {
+          "texte": "couple Platon-Démocrite, de cette opposition entre le matérialisme et l'idéalisme",
+          "seance": "Démocrite et le corps eudémoniste",
+          "seanceId": "ch-104",
+          "ordre": 104,
+          "corpus": "Contre-Histoire",
+          "notionUrl": "https://app.notion.com/p/40c7ac6541cb81cabc02ffc38363e92f",
+          "minutage": { "debut": "49:02", "fin": "49:07" },
+          "secondes": { "debut": 2942.155, "fin": 2947.537 },
+          "typologie": "Onfray implicite (suggéré)"
+        }
+      ],
+      "rolesParSeance": [
+        {
+          "seanceId": "ch-104",
+          "titre": "Démocrite et le corps eudémoniste",
+          "ordre": 104,
+          "corpus": "Contre-Histoire",
+          "role": "sujet principal",
+          "notionUrl": "https://app.notion.com/p/40c7ac6541cb81cabc02ffc38363e92f"
+        }
+      ],
+      "incertitudes": "Les dates viennent de Wikidata, pas du cours. Le rôle « sujet principal » de la séance 104 est déduit du titre, pas d'une revue des noms. La fixture ne reprend pas les 25 fiches liées."
+    },
+    {
+      "id": "epicure",
+      "notionUrl": "https://app.notion.com/p/40d7ac6541cb81d29597d72f4b710667",
+      "nom": "Épicure",
+      "nomNormalise": "Épicure",
+      "variantes": ["Epicure", "épicuriens", "Picures"],
+      "ecole": ["épicurisme", "atomisme", "hédonisme"],
+      "naissance": {
+        "annee": -342,
+        "precision": "année",
+        "libelle": "342 av. J.-C."
+      },
+      "mort": {
+        "annee": -270,
+        "precision": "année",
+        "libelle": "270 av. J.-C."
+      },
+      "lieuNaissance": "Samos",
+      "lieuMort": "Athènes",
+      "wikidataQid": "Q43216",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q43216",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Épicure",
+      "source": "Wikidata",
+      "dateConsultation": "2026-11-30",
+      "statut": "À revoir",
+      "confiance": "haute",
+      "roleCorpus": "sujet principal",
+      "presenceCorpus": ["Contre-Histoire"],
+      "nFichesLiees": 72,
+      "portrait": {
+        "url": "/portraits/epicure.jpg",
+        "droits": "domaine public",
+        "source": "Buste antique (fin du IIIe siècle – début du IIe siècle av. J.-C.), identifié comme Épicure. Photographie de Marie-Lan Nguyen (2011), domaine public. Wikimedia Commons, fichier « Epikouros BM 1843.jpg »."
+      },
+      "resume": "Fil conducteur des volumes 1–2 et référence récurrente ensuite : Onfray lit Épicure comme synthèse de l'atomisme et comme source d'une tradition hédoniste alternative à Platon.",
+      "penseeSelonOnfray": "Physique des atomes et du vide ; éthique du jardin ; tradition que relisent Montaigne, Spinoza, La Mettrie ; disciples (Pythoclès, Hérodote, Ménécée) et postérité (Philodème, Lucrèce).",
+      "jugements": "",
+      "citations": [
+        {
+          "texte": "Si Spinoza procède de Montaigne, si L'Amétrie procède de Spinoza, ces trois-là sont des grands lecteurs d'Épicure.",
+          "seance": "Les enjeux de l’épicurisme",
+          "seanceId": "ch-112",
+          "ordre": 112,
+          "corpus": "Contre-Histoire",
+          "notionUrl": "https://app.notion.com/p/40c7ac6541cb812aa6efebb2de0c544e",
+          "minutage": { "debut": "28:39", "fin": "28:47" },
+          "secondes": { "debut": 1719.714, "fin": 1727.275 },
+          "typologie": "Onfray explicite",
+          "note": "L'Amétrie = La Mettrie (erreur de transcription)."
+        },
+        {
+          "texte": "Épicure peut lire les travaux de Leucippe, il peut lire les travaux de Démocrite et il peut s'en inspirer.",
+          "seance": "Une philosophie cochonne ?",
+          "seanceId": "ch-202",
+          "ordre": 202,
+          "corpus": "Contre-Histoire",
+          "notionUrl": "https://app.notion.com/p/40d7ac6541cb81d5bceff3a6548188f9",
+          "minutage": { "debut": "15:00", "fin": "15:06" },
+          "secondes": { "debut": 900.442, "fin": 906.084 },
+          "typologie": "Onfray implicite (suggéré)",
+          "formeAsr": "Épicure peut lire les travaux de Le Cype, il peut lire les travaux de Démocrite et il peut s'en inspirer.",
+          "note": "JSON ASR : « Le Cype » pour Leucippe. Onfray présente une possibilité, puis dit qu'on ne peut pas savoir ce qu'Épicure doit à l'un ou à l'autre."
+        }
+      ],
+      "rolesParSeance": [
+        {
+          "seanceId": "ch-112",
+          "titre": "Les enjeux de l’épicurisme",
+          "ordre": 112,
+          "corpus": "Contre-Histoire",
+          "role": "sujet principal",
+          "notionUrl": "https://app.notion.com/p/40c7ac6541cb812aa6efebb2de0c544e"
+        },
+        {
+          "seanceId": "ch-202",
+          "titre": "Une philosophie cochonne ?",
+          "ordre": 202,
+          "corpus": "Contre-Histoire",
+          "role": "cité",
+          "notionUrl": "https://app.notion.com/p/40d7ac6541cb81d5bceff3a6548188f9"
+        }
+      ],
+      "incertitudes": "Graphie ASR « L'Amétrie » pour La Mettrie (séance 112). Graphie ASR « Le Cype » pour Leucippe (séance 202). Onfray présente comme une possibilité la lecture de Leucippe et de Démocrite, puis dit qu'on ne peut pas savoir ce qu'Épicure doit à l'un ou à l'autre. Le rôle de la séance 202 (« cité ») est déduit du titre, qui ne le nomme pas."
+    },
+    {
+      "id": "la-mettrie",
+      "notionUrl": "https://app.notion.com/p/40d7ac6541cb81ca923fef81296774a4",
+      "nom": "La Mettrie",
+      "nomNormalise": "Julien Offray de La Mettrie",
+      "variantes": [
+        "L'Amétrie",
+        "Offray",
+        "Onfray",
+        "Julien Offray de La Mettrie",
+        "Monsieur Machine"
+      ],
+      "ecole": ["matérialisme", "Lumières", "ultras"],
+      "naissance": {
+        "annee": 1709,
+        "date": "1709-12-12",
+        "precision": "jour",
+        "libelle": "12 décembre 1709"
+      },
+      "mort": {
+        "annee": 1751,
+        "date": "1751-11-11",
+        "precision": "jour",
+        "libelle": "11 novembre 1751"
+      },
+      "lieuNaissance": "Saint-Malo",
+      "lieuMort": "Potsdam",
+      "wikidataQid": "Q7068",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q7068",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Julien_Offray_de_La_Mettrie",
+      "source": "Wikidata",
+      "dateConsultation": "2026-11-30",
+      "statut": "À revoir",
+      "confiance": "haute",
+      "roleCorpus": "sujet principal",
+      "presenceCorpus": ["Contre-Histoire"],
+      "nFichesLiees": 9,
+      "portrait": {
+        "url": "/portraits/la-mettrie.jpg",
+        "droits": "domaine public",
+        "source": "Achille Ouvré (1872–1951). Domaine public. Wikimedia Commons, fichier « Julien Offray de La Mettrie.jpg »."
+      },
+      "resume": "Sujet des séances 707–708 (vol. 7). Onfray en fait un « ultra du matérialisme », « Monsieur Machine », et corrige une idée reçue (y compris la sienne) : matérialiste oui, athée non, dit-il après retour aux sources.",
+      "penseeSelonOnfray": "Matérialisme radical du corps ; L'Homme-Machine ; inscription dans une tradition Épicure–Montaigne–Gassendi, contre Platon ; lecture critique de Descartes.",
+      "jugements": "Onfray en fait un « ultra du matérialisme », « Monsieur Machine », et corrige une idée reçue (y compris la sienne) : matérialiste oui, athée non, dit-il après retour aux sources.",
+      "citations": [
+        {
+          "texte": "au nom d'une autre tradition philosophique, qui est celle d'Épicure, de Montaigne et de Gassendi, contre les idées de Platon",
+          "seance": "La Mettrie alias Monsieur Machine",
+          "seanceId": "ch-707",
+          "ordre": 707,
+          "corpus": "Contre-Histoire",
+          "notionUrl": "https://app.notion.com/p/40d7ac6541cb81e0bee5ffb3f21fe42d",
+          "minutage": { "debut": "25:57", "fin": "26:02" },
+          "secondes": { "debut": 1557.327, "fin": 1562.891 },
+          "typologie": "Onfray explicite"
+        }
+      ],
+      "rolesParSeance": [
+        {
+          "seanceId": "ch-707",
+          "titre": "La Mettrie alias Monsieur Machine",
+          "ordre": 707,
+          "corpus": "Contre-Histoire",
+          "role": "sujet principal",
+          "notionUrl": "https://app.notion.com/p/40d7ac6541cb81e0bee5ffb3f21fe42d"
+        }
+      ],
+      "incertitudes": "La séance 112 écrit « L'Amétrie ». La variante « Onfray » figure dans l'artefact d'exemple : homographie à ne pas confondre avec Michel Onfray. La séance 708 est mentionnée dans le résumé mais n'est pas détaillée dans la fixture."
+    },
+    {
+      "id": "nietzsche",
+      "notionUrl": "https://app.notion.com/p/40d7ac6541cb81ebb0ddcac8352d21e1",
+      "nom": "Nietzsche",
+      "nomNormalise": "Friedrich Nietzsche",
+      "variantes": ["Nietzchéen", "nietzschéen", "Friedrich Nietzsche"],
+      "ecole": ["nietzschéisme"],
+      "naissance": {
+        "annee": 1844,
+        "date": "1844-10-15",
+        "precision": "jour",
+        "libelle": "15 octobre 1844"
+      },
+      "mort": {
+        "annee": 1900,
+        "date": "1900-08-25",
+        "precision": "jour",
+        "libelle": "25 août 1900"
+      },
+      "lieuNaissance": "Röcken",
+      "lieuMort": "Weimar",
+      "wikidataQid": "Q9358",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q9358",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Friedrich_Nietzsche",
+      "source": "Wikidata",
+      "dateConsultation": "2026-11-30",
+      "statut": "À revoir",
+      "confiance": "haute",
+      "roleCorpus": "sujet principal",
+      "presenceCorpus": ["Contre-Histoire"],
+      "nFichesLiees": 129,
+      "portrait": {
+        "url": "/portraits/nietzsche.jpg",
+        "droits": "domaine public",
+        "source": "Friedrich Hermann Hartmann, vers 1875. Domaine public. Wikimedia Commons, fichier « Nietzsche187a.jpg »."
+      },
+      "resume": "Personne la plus indexée du corpus (129 séances). Sujet central des volumes 13–14, mais cité très tôt (déjà en 104). Onfray articule notamment un lien avec Jean-Marie Guyau (livre annoté, « a beaucoup servi »).",
+      "penseeSelonOnfray": "À rédiger uniquement depuis les fiches des vol. 13–14 et des séances où il est sujet ; ne pas résumer de mémoire externe.",
+      "jugements": "",
+      "citations": [
+        {
+          "texte": "une esquisse pour une morale sans obligation ni sanction, qui est un livre que Nietzsche avait beaucoup annoté, qui a beaucoup servi à Nietzsche",
+          "seance": "L'hédonisme ascétique",
+          "seanceId": "ch-204",
+          "ordre": 204,
+          "corpus": "Contre-Histoire",
+          "notionUrl": "https://app.notion.com/p/40d7ac6541cb8164b408cb212ef2a28d",
+          "minutage": { "debut": "50:08", "fin": "50:13" },
+          "secondes": { "debut": 3008.285, "fin": 3013.387 },
+          "typologie": "Onfray explicite"
+        }
+      ],
+      "rolesParSeance": [
+        {
+          "seanceId": "ch-204",
+          "titre": "L'hédonisme ascétique",
+          "ordre": 204,
+          "corpus": "Contre-Histoire",
+          "role": "cité",
+          "notionUrl": "https://app.notion.com/p/40d7ac6541cb8164b408cb212ef2a28d"
+        }
+      ],
+      "incertitudes": "La pensée selon Onfray n'est pas rédigée dans la fixture : l'artefact d'exemple demande de ne la rédiger que depuis les fiches des volumes 13–14. Le résumé signale qu'il est déjà cité en séance 104, mais cette séance n'est pas reprise ici comme rôle. Le rôle « cité » de la séance 204 est déduit du titre."
+    },
+    {
+      "id": "montaigne",
+      "nom": "Montaigne",
+      "nomNormalise": "Montaigne",
+      "variantes": [],
+      "ecole": [],
+      "statut": "À revoir",
+      "confiance": "basse",
+      "roleCorpus": "à classer",
+      "presenceCorpus": ["Contre-Histoire"],
+      "resume": "Nom présent dans la fixture uniquement comme extrémité du lien « Spinoza procède de Montaigne » (séance 112). Le corps de la fiche n'est pas dans l'artefact d'exemple.",
+      "penseeSelonOnfray": "",
+      "jugements": "",
+      "citations": [],
+      "rolesParSeance": [],
+      "incertitudes": "Pas de dates Wikidata, pas de portrait, pas de QID dans la fixture. La présence « Contre-Histoire » est inférée de la séance citée par le lien, pas d'un rollup Notion."
+    },
+    {
+      "id": "spinoza",
+      "nom": "Spinoza",
+      "nomNormalise": "Spinoza",
+      "variantes": [],
+      "ecole": [],
+      "statut": "À revoir",
+      "confiance": "basse",
+      "roleCorpus": "à classer",
+      "presenceCorpus": ["Contre-Histoire"],
+      "resume": "Nom présent dans la fixture comme extrémité des liens Montaigne → Spinoza et Spinoza → La Mettrie (séance 112). Le corps de la fiche n'est pas dans l'artefact d'exemple.",
+      "penseeSelonOnfray": "",
+      "jugements": "",
+      "citations": [],
+      "rolesParSeance": [],
+      "incertitudes": "Pas de dates Wikidata, pas de portrait, pas de QID dans la fixture. La présence « Contre-Histoire » est inférée de la séance citée par le lien, pas d'un rollup Notion."
+    },
+    {
+      "id": "leucippe",
+      "nom": "Leucippe",
+      "nomNormalise": "Leucippe",
+      "variantes": ["Le Cype"],
+      "ecole": [],
+      "statut": "À revoir",
+      "confiance": "basse",
+      "roleCorpus": "à classer",
+      "presenceCorpus": ["Contre-Histoire"],
+      "resume": "Nom présent dans la fixture comme extrémité du lien suggéré vers Épicure (séance 202). Le corps de la fiche n'est pas dans l'artefact d'exemple.",
+      "penseeSelonOnfray": "",
+      "jugements": "",
+      "citations": [],
+      "rolesParSeance": [],
+      "incertitudes": "L'ASR de la séance 202 écrit « Le Cype ». Pas de dates Wikidata ni de QID dans la fixture. La présence « Contre-Histoire » est inférée de la séance citée par le lien."
+    },
+    {
+      "id": "platon",
+      "nom": "Platon",
+      "nomNormalise": "Platon",
+      "variantes": [],
+      "ecole": [],
+      "statut": "À revoir",
+      "confiance": "basse",
+      "roleCorpus": "à classer",
+      "presenceCorpus": ["Contre-Histoire"],
+      "resume": "Nom présent dans la fixture comme extrémité du contre-modèle Platon → Démocrite (séance 104). Le corps de la fiche n'est pas dans l'artefact d'exemple.",
+      "penseeSelonOnfray": "",
+      "jugements": "",
+      "citations": [],
+      "rolesParSeance": [],
+      "incertitudes": "Pas de dates Wikidata, pas de portrait, pas de QID dans la fixture. La présence « Contre-Histoire » est inférée de la séance citée par le lien, pas d'un rollup Notion."
+    },
+    {
+      "id": "guyau",
+      "nom": "Guyau",
+      "nomNormalise": "Jean-Marie Guyau",
+      "variantes": ["Jean-Marie Guyau"],
+      "ecole": [],
+      "statut": "À revoir",
+      "confiance": "basse",
+      "roleCorpus": "à classer",
+      "presenceCorpus": ["Contre-Histoire"],
+      "resume": "Nom présent dans la fixture comme extrémité du lien vers Nietzsche (séance 204 : livre annoté, « a beaucoup servi »). Le corps de la fiche n'est pas dans l'artefact d'exemple.",
+      "penseeSelonOnfray": "",
+      "jugements": "",
+      "citations": [],
+      "rolesParSeance": [],
+      "incertitudes": "Pas de dates Wikidata, pas de portrait, pas de QID dans la fixture. La présence « Contre-Histoire » est inférée de la séance citée par le lien, pas d'un rollup Notion."
+    }
+  ],
+  "liens": [
+    {
+      "id": "lien-montaigne-spinoza-112",
+      "de": "montaigne",
+      "vers": "spinoza",
+      "typologie": "Onfray explicite",
+      "sousType": ["procède de"],
+      "marqueur": "procède de",
+      "confiance": "haute",
+      "statut": "À revoir",
+      "citation": "Si Spinoza procède de Montaigne, si L'Amétrie procède de Spinoza, ces trois-là sont des grands lecteurs d'Épicure.",
+      "seanceContreHistoire": {
+        "id": "ch-112",
+        "titre": "Les enjeux de l’épicurisme",
+        "ordre": 112,
+        "notionUrl": "https://app.notion.com/p/40c7ac6541cb812aa6efebb2de0c544e"
+      },
+      "minutage": { "debut": "28:39", "fin": "28:47" },
+      "secondes": { "debut": 1719.714, "fin": 1727.275 },
+      "sourceDuFait": "fiche Onfray"
+    },
+    {
+      "id": "lien-spinoza-lamettrie-112",
+      "de": "spinoza",
+      "vers": "la-mettrie",
+      "typologie": "Onfray explicite",
+      "sousType": ["procède de"],
+      "marqueur": "procède de",
+      "confiance": "haute",
+      "statut": "À revoir",
+      "citation": "Si Spinoza procède de Montaigne, si L'Amétrie procède de Spinoza, ces trois-là sont des grands lecteurs d'Épicure.",
+      "seanceContreHistoire": {
+        "id": "ch-112",
+        "titre": "Les enjeux de l’épicurisme",
+        "ordre": 112,
+        "notionUrl": "https://app.notion.com/p/40c7ac6541cb812aa6efebb2de0c544e"
+      },
+      "minutage": { "debut": "28:39", "fin": "28:47" },
+      "secondes": { "debut": 1719.714, "fin": 1727.275 },
+      "sourceDuFait": "fiche Onfray",
+      "commentaire": "Graphie L'Amétrie dans la fiche.",
+      "formeAsr": "L'Amétrie"
+    },
+    {
+      "id": "lien-epicure-lamettrie-112",
+      "de": "epicure",
+      "vers": "la-mettrie",
+      "typologie": "Onfray explicite",
+      "sousType": ["lecteur", "tradition revendiquée"],
+      "marqueur": "grands lecteurs d'Épicure / tradition de",
+      "confiance": "haute",
+      "statut": "À revoir",
+      "citation": "Si Spinoza procède de Montaigne, si L'Amétrie procède de Spinoza, ces trois-là sont des grands lecteurs d'Épicure.",
+      "seanceContreHistoire": {
+        "id": "ch-112",
+        "titre": "Les enjeux de l’épicurisme",
+        "ordre": 112,
+        "notionUrl": "https://app.notion.com/p/40c7ac6541cb812aa6efebb2de0c544e"
+      },
+      "minutage": { "debut": "28:39", "fin": "28:47" },
+      "secondes": { "debut": 1719.714, "fin": 1727.275 },
+      "sourceDuFait": "fiche Onfray"
+    },
+    {
+      "id": "lien-epicure-lamettrie-707",
+      "de": "epicure",
+      "vers": "la-mettrie",
+      "typologie": "Onfray explicite",
+      "sousType": ["tradition revendiquée"],
+      "marqueur": "tradition philosophique qui est celle d'Épicure, de Montaigne et de Gassendi",
+      "confiance": "haute",
+      "statut": "À revoir",
+      "citation": "au nom d'une autre tradition philosophique, qui est celle d'Épicure, de Montaigne et de Gassendi, contre les idées de Platon",
+      "seanceContreHistoire": {
+        "id": "ch-707",
+        "titre": "La Mettrie alias Monsieur Machine",
+        "ordre": 707,
+        "volume": 7,
+        "notionUrl": "https://app.notion.com/p/40d7ac6541cb81e0bee5ffb3f21fe42d"
+      },
+      "minutage": { "debut": "25:57", "fin": "26:02" },
+      "secondes": { "debut": 1557.327, "fin": 1562.891 },
+      "sourceDuFait": "fiche Onfray"
+    },
+    {
+      "id": "lien-leucippe-epicure-202",
+      "de": "leucippe",
+      "vers": "epicure",
+      "typologie": "Onfray implicite (suggéré)",
+      "sousType": ["lecteur"],
+      "marqueur": "peut lire / peut s'en inspirer",
+      "confiance": "basse",
+      "statut": "À revoir",
+      "citation": "Épicure peut lire les travaux de Leucippe, il peut lire les travaux de Démocrite et il peut s'en inspirer.",
+      "seanceContreHistoire": {
+        "id": "ch-202",
+        "titre": "Une philosophie cochonne ?",
+        "ordre": 202,
+        "notionUrl": "https://app.notion.com/p/40d7ac6541cb81d5bceff3a6548188f9"
+      },
+      "minutage": { "debut": "15:00", "fin": "15:06" },
+      "secondes": { "debut": 900.442, "fin": 906.084 },
+      "sourceDuFait": "fiche Onfray",
+      "formeAsr": "Le Cype",
+      "commentaire": "Onfray pose une possibilité et dit ensuite qu'on ne peut pas savoir ce qu'Épicure doit à Leucippe ou à Démocrite."
+    },
+    {
+      "id": "lien-democrite-epicure-202",
+      "de": "democrite",
+      "vers": "epicure",
+      "typologie": "Onfray implicite (suggéré)",
+      "sousType": ["lecteur"],
+      "marqueur": "peut lire / peut s'en inspirer",
+      "confiance": "basse",
+      "statut": "À revoir",
+      "citation": "Épicure peut lire les travaux de Leucippe, il peut lire les travaux de Démocrite et il peut s'en inspirer.",
+      "seanceContreHistoire": {
+        "id": "ch-202",
+        "titre": "Une philosophie cochonne ?",
+        "ordre": 202,
+        "notionUrl": "https://app.notion.com/p/40d7ac6541cb81d5bceff3a6548188f9"
+      },
+      "minutage": { "debut": "15:00", "fin": "15:06" },
+      "secondes": { "debut": 900.442, "fin": 906.084 },
+      "sourceDuFait": "fiche Onfray",
+      "commentaire": "Même phrase que le lien Leucippe → Épicure. Possibilité énoncée par Onfray, pas un constat."
+    },
+    {
+      "id": "lien-democrite-epicure-historique",
+      "de": "democrite",
+      "vers": "epicure",
+      "typologie": "Historique externe",
+      "sousType": ["enracinement"],
+      "confiance": "moyenne",
+      "statut": "À revoir",
+      "sourceDuFait": "Wikidata",
+      "commentaire": "Fait externe, distinct du cours. La fiche Wikidata d'Épicure (Q43216) porte « influencé par » (P737) vers Démocrite (Q41980), consultation du 30 novembre 2026. Onfray, séance 202, dit qu'on ne peut pas savoir ce qu'Épicure doit à Démocrite ou à Leucippe : cette arête ne se fusionne pas avec le lien « Onfray implicite (suggéré) » de même sens. Ajoutée à la fixture pour que le troisième style soit visible ; statut encore « À revoir »."
+    },
+    {
+      "id": "lien-platon-democrite-104",
+      "de": "platon",
+      "vers": "democrite",
+      "typologie": "Onfray implicite (suggéré)",
+      "sousType": ["contre-modèle"],
+      "marqueur": "couple / opposition",
+      "confiance": "moyenne",
+      "statut": "À revoir",
+      "citation": "couple Platon-Démocrite, de cette opposition entre le matérialisme et l'idéalisme",
+      "seanceContreHistoire": {
+        "id": "ch-104",
+        "titre": "Démocrite et le corps eudémoniste",
+        "ordre": 104,
+        "volume": 1,
+        "notionUrl": "https://app.notion.com/p/40c7ac6541cb81cabc02ffc38363e92f"
+      },
+      "minutage": { "debut": "49:02", "fin": "49:07" },
+      "secondes": { "debut": 2942.155, "fin": 2947.537 },
+      "sourceDuFait": "fiche Onfray",
+      "commentaire": "Opposition structurante du cours, pas une filiation."
+    },
+    {
+      "id": "lien-guyau-nietzsche-204",
+      "de": "guyau",
+      "vers": "nietzsche",
+      "typologie": "Onfray explicite",
+      "sousType": ["annotation"],
+      "marqueur": "avait beaucoup annoté / a beaucoup servi à",
+      "confiance": "moyenne",
+      "statut": "À revoir",
+      "citation": "une esquisse pour une morale sans obligation ni sanction, qui est un livre que Nietzsche avait beaucoup annoté, qui a beaucoup servi à Nietzsche",
+      "seanceContreHistoire": {
+        "id": "ch-204",
+        "titre": "L'hédonisme ascétique",
+        "ordre": 204,
+        "notionUrl": "https://app.notion.com/p/40d7ac6541cb8164b408cb212ef2a28d"
+      },
+      "minutage": { "debut": "50:08", "fin": "50:13" },
+      "secondes": { "debut": 3008.285, "fin": 3013.387 },
+      "sourceDuFait": "fiche Onfray"
+    }
+  ]
+}

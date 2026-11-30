@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import snapshot from "../../data/philo.json";
+import snapshot from "../../data/philo.fixture.json";
 import { selectPublished } from "./publish";
 import { assertValidSnapshot } from "./schema";
 import { searchPhilosophers } from "./search";

@@ -61,6 +61,9 @@ export default function HomePage() {
       ) : null}
       <section id="figures">
         <h2>Fiches</h2>
+        <p className="meta">
+          Aucun portrait n’est renseigné dans l’instantané. Les fiches affichent un médaillon d’initiales, pas une image du philosophe.
+        </p>
         <ul className="cards">
           {developed.map((person) => {
             const school = primarySchool(person.ecole);
@@ -84,7 +87,11 @@ export default function HomePage() {
       {mentions.length > 0 ? (
         <section>
           <h2>Noms cités par les liens</h2>
-          <p className="meta">Extrémités nécessaires au graphe. La fixture ne développe pas leur fiche.</p>
+          <p className="meta">
+            {corpus.fixture
+              ? "Extrémités nécessaires au graphe. La fixture ne développe pas leur fiche."
+              : "Noms présents surtout comme extrémités de liens. Leur fiche n’est pas développée dans cet instantané."}
+          </p>
           <ul className="cards">
             {mentions.map((person) => (
               <li key={person.id}>

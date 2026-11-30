@@ -2,9 +2,11 @@
 
 Instantané **généré**. Personne ne l’édite à la main.
 
-Notion (bases Philosophes, Liens d’influence, séances de la Contre-histoire et de la Brève encyclopédie) est la source de vérité. Un bot lit Notion et **écrit ce fichier dans le dépôt**. Le site est statique : au build, il ne lit que `data/philo.json`. Il n’y a pas de jeton Notion, ni d’appel à l’API.
+Notion (bases Philosophes, Liens d’influence, séances de la Contre-histoire et de la Brève encyclopédie) est la source de vérité. Un bot lit Notion en lecture seule et **écrit ce fichier dans le dépôt**. Le site est statique : au build, il ne lit que `data/philo.json`. Il n’y a pas de jeton Notion, ni d’appel à l’API.
 
-Tant que le bot n’a pas déposé l’instantané réel, le fichier présent est une **fixture** (`"fixture": true`), adaptée de l’artefact d’exemple du 30 novembre 2026. Elle est étiquetée dans `generatedFrom` et par la bannière « Données d’exemple ».
+**Régénération.** On ne réécrit pas `data/philo.json` à la main. Le script est `scripts/snapshot/generate_philo_snapshot.py` ; les étapes, les écarts de contrat et la provenance des séances sont dans `scripts/snapshot/NOTES.md`. Le fichier commité a `"fixture": false`.
+
+`data/philo.fixture.json` est l’ancienne copie d’exemple (`"fixture": true`, statuts « À revoir »). Les tests et `npm run dev:fixture` s’en servent. Elle n’est pas publiée par `npm run build`. Quand `fixture` est faux, le bandeau « Données d’exemple » ne s’affiche pas.
 
 ## Fichiers du contrat
 
@@ -12,7 +14,10 @@ Tant que le bot n’a pas déposé l’instantané réel, le fichier présent es
 |---|---|
 | `data/philo.schema.json` | JSON Schema (draft 2020-12), `schemaVersion` `1.0.0` |
 | `src/lib/types.ts` | Types TypeScript du même contrat |
-| `scripts/validate-philo.ts` | Contrôle schéma + intégrité, lancé avant `npm run build` |
+| `scripts/validate-philo.ts` | Contrôle schéma + intégrité de l’instantané et de la fixture, lancé avant `npm run build` |
+| `scripts/snapshot/generate_philo_snapshot.py` | Régénère l’instantané depuis un dump Notion en lecture seule |
+| `scripts/snapshot/NOTES.md` | Mode d’emploi de cette régénération |
+| `data/philo.fixture.json` | Ancienne fixture d’exemple, pour les tests et `npm run dev:fixture` |
 
 `generatedFrom` dit d’où vient la génération. `generatedAt` est l’horodatage ISO 8601. Les deux sont obligatoires.
 

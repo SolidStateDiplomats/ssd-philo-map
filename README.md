@@ -11,6 +11,8 @@ npm install
 npm run dev
 ```
 
+`npm run dev:fixture` charge `data/philo.fixture.json` (données d’exemple, bandeau « Données d’exemple ») au lieu de l’instantané. Le build par défaut, sans `PREVIEW_ALL`, lit `data/philo.json`.
+
 Build de production : `npm run build`. Contrôles : `npm run validate`, `npm test`, `npm run lint`, `npm run typecheck`.
 
 ## Fichier de données
@@ -19,7 +21,9 @@ Le site ne lit que [`data/philo.json`](data/philo.json) au build. Pas de jeton N
 
 Le contrat est `data/philo.schema.json` et `src/lib/types.ts`, expliqué dans [`data/README.md`](data/README.md). Champs de tête obligatoires : `generatedFrom`, `generatedAt`, `schemaVersion` (`1.0.0`).
 
-**Le fichier est généré, jamais édité à la main.** Notion reste la source de vérité. Un bot lit les bases Philosophes, Liens d’influence et les séances (Contre-histoire, Brève encyclopédie), puis écrit l’instantané dans le dépôt. Tant que cet instantané n’est pas là, le dépôt contient une fixture (`"fixture": true`) copiée de l’exemple du 30 novembre 2026, avec la bannière « Données d’exemple ».
+**Le fichier est généré, jamais édité à la main.** Notion reste la source de vérité. Le script `scripts/snapshot/generate_philo_snapshot.py` le reconstruit depuis un dump en lecture seule ; le mode d’emploi est `scripts/snapshot/NOTES.md`. L’instantané commité a `"fixture": false` : pas de bandeau « Données d’exemple ». L’ancienne copie d’exemple est `data/philo.fixture.json`, réservée aux tests et à `npm run dev:fixture`.
+
+Le site montre **la lecture d’Onfray**, telle qu’elle ressort des cours. Ce n’est pas une histoire neutre de la philosophie. Les dates et les identifiants viennent de Wikidata et de Wikipédia. Aucun portrait n’est renseigné : les fiches affichent un médaillon d’initiales, pas une image.
 
 ## Onfray et l’histoire
 
@@ -45,7 +49,7 @@ Citations courtes, verbatim des fiches. Graphies ASR signalées (`L'Amétrie`, `
 
 Publication : philosophe **Validé**. Lien publié seulement si le lien **et** les deux extrémités sont **Validé**.
 
-`PREVIEW_ALL=1` affiche aussi le reste, avec la bannière « Aperçu : données non validées ». La fixture est affichée en entier par défaut. `PREVIEW_ALL=0` force le filtre.
+`PREVIEW_ALL=1` affiche aussi les entrées non validées, avec la bannière « Aperçu : données non validées ». L’instantané actuel n’en contient pas. `PREVIEW_ALL=0` force le filtre, y compris sur la fixture.
 
 ## Déploiement
 
