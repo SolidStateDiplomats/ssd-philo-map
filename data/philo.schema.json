@@ -1,0 +1,278 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Instantané data/philo.json",
+  "description": "Contrat de l'instantané généré depuis Notion par le bot. Fichier jamais édité à la main. schemaVersion 1.0.0. Les libellés reprennent les sélecteurs Notion. annee est l'année historique (négative avant J.-C.), pas l'année astronomique ISO.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "generatedFrom", "generatedAt", "philosophes", "liens", "seances"],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "generatedFrom": { "type": "string", "minLength": 1 },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "fixture": { "type": "boolean" },
+    "description": { "type": "string" },
+    "philosophes": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/philosophe" }
+    },
+    "liens": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/lien" }
+    },
+    "seances": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/seance" }
+    }
+  },
+  "$defs": {
+    "statut": {
+      "type": "string",
+      "enum": ["Brouillon", "À revoir", "Validé", "Non publié"]
+    },
+    "confiance": {
+      "type": "string",
+      "enum": ["haute", "moyenne", "basse"]
+    },
+    "precision": {
+      "type": "string",
+      "enum": ["jour", "mois", "année", "décennie", "siècle", "incertaine"]
+    },
+    "roleCorpus": {
+      "type": "string",
+      "enum": ["sujet principal", "cité récurrent", "cité ponctuel", "à classer"]
+    },
+    "roleSeance": {
+      "type": "string",
+      "enum": ["sujet principal", "cité"]
+    },
+    "corpus": {
+      "type": "string",
+      "enum": ["Contre-Histoire", "Brève encyclopédie"]
+    },
+    "typologie": {
+      "type": "string",
+      "enum": [
+        "Onfray explicite",
+        "Onfray implicite (suggéré)",
+        "Historique externe"
+      ]
+    },
+    "sousType": {
+      "type": "string",
+      "enum": [
+        "disciple",
+        "lecteur",
+        "procède de",
+        "enracinement",
+        "reprise de concept",
+        "juxtaposition chronologique",
+        "anecdote de rencontre",
+        "polémique",
+        "contre-modèle",
+        "annotation",
+        "tradition revendiquée",
+        "autre"
+      ]
+    },
+    "sourceIdentifiants": {
+      "type": "string",
+      "enum": ["Wikidata", "Wikipédia", "Wikidata+Wikipédia"]
+    },
+    "sourceFait": {
+      "type": "string",
+      "enum": ["fiche Onfray", "Wikidata", "Wikipédia", "autre"]
+    },
+    "portraitDroits": {
+      "type": "string",
+      "enum": ["domaine public", "licence libre", "illustration IA", "droits inconnus"]
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "httpsUrl": {
+      "type": "string",
+      "minLength": 12,
+      "pattern": "^https://"
+    },
+    "horloge": {
+      "type": "string",
+      "pattern": "^(?:[0-9]{1,2}:)?[0-9]{1,2}:[0-9]{2}$"
+    },
+    "dateEvenement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["annee", "precision"],
+      "properties": {
+        "annee": { "type": "integer", "minimum": -4000, "maximum": 2100 },
+        "date": { "type": "string", "pattern": "^-?[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "precision": { "$ref": "#/$defs/precision" },
+        "libelle": { "type": "string", "minLength": 1 }
+      }
+    },
+    "intervalleTemps": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "debut": { "$ref": "#/$defs/horloge" },
+        "fin": { "$ref": "#/$defs/horloge" }
+      }
+    },
+    "intervalleSecondes": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "debut": { "type": "number", "minimum": 0 },
+        "fin": { "type": "number", "minimum": 0 }
+      }
+    },
+    "refSeance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["titre"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "titre": { "type": "string", "minLength": 1 },
+        "ordre": { "type": "integer" },
+        "notionUrl": { "$ref": "#/$defs/httpsUrl" },
+        "volume": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["texte", "seance"],
+      "properties": {
+        "texte": { "type": "string", "minLength": 1 },
+        "seance": { "type": "string", "minLength": 1 },
+        "seanceId": { "$ref": "#/$defs/id" },
+        "ordre": { "type": "integer" },
+        "corpus": { "$ref": "#/$defs/corpus" },
+        "notionUrl": { "$ref": "#/$defs/httpsUrl" },
+        "minutage": { "$ref": "#/$defs/intervalleTemps" },
+        "secondes": { "$ref": "#/$defs/intervalleSecondes" },
+        "typologie": { "$ref": "#/$defs/typologie" },
+        "formeAsr": { "type": "string" },
+        "note": { "type": "string" }
+      }
+    },
+    "roleParSeance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["seanceId", "titre", "corpus", "role"],
+      "properties": {
+        "seanceId": { "$ref": "#/$defs/id" },
+        "titre": { "type": "string", "minLength": 1 },
+        "ordre": { "type": "integer" },
+        "corpus": { "$ref": "#/$defs/corpus" },
+        "role": { "$ref": "#/$defs/roleSeance" },
+        "notionUrl": { "$ref": "#/$defs/httpsUrl" }
+      }
+    },
+    "portrait": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url", "droits"],
+      "properties": {
+        "url": { "type": "string", "pattern": "^(/|https://)" },
+        "droits": { "$ref": "#/$defs/portraitDroits" },
+        "source": { "type": "string" }
+      }
+    },
+    "philosophe": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "nom",
+        "nomNormalise",
+        "variantes",
+        "ecole",
+        "statut",
+        "confiance",
+        "roleCorpus",
+        "presenceCorpus",
+        "resume",
+        "penseeSelonOnfray",
+        "jugements",
+        "citations",
+        "rolesParSeance",
+        "incertitudes"
+      ],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "nom": { "type": "string", "minLength": 1 },
+        "nomNormalise": { "type": "string", "minLength": 1 },
+        "variantes": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+        "ecole": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+        "naissance": { "$ref": "#/$defs/dateEvenement" },
+        "mort": { "$ref": "#/$defs/dateEvenement" },
+        "lieuNaissance": { "type": "string" },
+        "lieuMort": { "type": "string" },
+        "wikidataQid": { "type": "string", "pattern": "^Q[1-9][0-9]*$" },
+        "wikidataUrl": { "$ref": "#/$defs/httpsUrl" },
+        "wikipediaUrl": { "$ref": "#/$defs/httpsUrl" },
+        "source": { "$ref": "#/$defs/sourceIdentifiants" },
+        "dateConsultation": { "type": "string", "format": "date" },
+        "notesIncertitude": { "type": "string" },
+        "statut": { "$ref": "#/$defs/statut" },
+        "confiance": { "$ref": "#/$defs/confiance" },
+        "roleCorpus": { "$ref": "#/$defs/roleCorpus" },
+        "presenceCorpus": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/corpus" }
+        },
+        "portrait": { "$ref": "#/$defs/portrait" },
+        "notionUrl": { "$ref": "#/$defs/httpsUrl" },
+        "nFichesLiees": { "type": "integer", "minimum": 0 },
+        "resume": { "type": "string" },
+        "penseeSelonOnfray": { "type": "string" },
+        "jugements": { "type": "string" },
+        "citations": { "type": "array", "items": { "$ref": "#/$defs/citation" } },
+        "rolesParSeance": { "type": "array", "items": { "$ref": "#/$defs/roleParSeance" } },
+        "incertitudes": { "type": "string" }
+      }
+    },
+    "lien": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "de", "vers", "typologie", "sousType", "confiance", "statut", "sourceDuFait"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "de": { "$ref": "#/$defs/id" },
+        "vers": { "$ref": "#/$defs/id" },
+        "typologie": { "$ref": "#/$defs/typologie" },
+        "sousType": { "type": "array", "items": { "$ref": "#/$defs/sousType" } },
+        "marqueur": { "type": "string" },
+        "confiance": { "$ref": "#/$defs/confiance" },
+        "statut": { "$ref": "#/$defs/statut" },
+        "citation": { "type": "string" },
+        "seanceContreHistoire": { "$ref": "#/$defs/refSeance" },
+        "seanceEncyclopedie": { "$ref": "#/$defs/refSeance" },
+        "minutage": { "$ref": "#/$defs/intervalleTemps" },
+        "secondes": { "$ref": "#/$defs/intervalleSecondes" },
+        "sourceDuFait": { "$ref": "#/$defs/sourceFait" },
+        "sourcePrecision": { "type": "string" },
+        "commentaire": { "type": "string" },
+        "notionUrl": { "$ref": "#/$defs/httpsUrl" },
+        "formeAsr": { "type": "string" }
+      }
+    },
+    "seance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "titre", "corpus"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "titre": { "type": "string", "minLength": 1 },
+        "ordre": { "type": "integer" },
+        "corpus": { "$ref": "#/$defs/corpus" },
+        "volume": { "type": "integer", "minimum": 1 },
+        "notionUrl": { "$ref": "#/$defs/httpsUrl" },
+        "anneeEnregistrement": { "type": "integer", "minimum": 1900, "maximum": 2100 }
+      }
+    }
+  }
+}
