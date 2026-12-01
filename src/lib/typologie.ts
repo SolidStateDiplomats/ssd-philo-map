@@ -12,19 +12,19 @@ export const TYPOLOGIES: readonly TypologieStyle[] = [
     id: "Onfray explicite",
     trait: "trait plein",
     dash: null,
-    color: "#a24b34",
+    color: "#0B6FA4",
   },
   {
     id: "Onfray implicite (suggéré)",
     trait: "trait tireté",
     dash: "8 6",
-    color: "#7c6230",
+    color: "#A97808",
   },
   {
     id: "Historique externe",
-    trait: "pointillés gris",
+    trait: "pointillés gris-brun",
     dash: "1.2 7",
-    color: "#6f655c",
+    color: "#5E5348",
   },
 ];
 

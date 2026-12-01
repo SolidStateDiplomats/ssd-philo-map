@@ -283,8 +283,16 @@ export function ForceGraph({
           </>
         )}
       </div>
+      <ul className="legend" aria-label="Époques des pastilles">
+        {[...new Map(nodes.map((node) => [node.epoque, node.color])).entries()].map(([nom, color]) => (
+          <li key={nom}>
+            <span className="era-dot" style={{ background: color }} />
+            {nom}
+          </li>
+        ))}
+      </ul>
       <p className="meta">
-        La flèche suit le sens De → Vers. Deux liens du même couple restent distincts. Faites glisser un nom ; cliquez un trait pour la citation.
+        La flèche suit le sens De → Vers. Deux liens du même couple restent distincts. La couleur du trait suit sa typologie, pas l’époque. Faites glisser un nom ; cliquez un trait pour la citation.
       </p>
       <div className={compact ? "" : "graph-layout"}>
         <div className="graph-frame">
@@ -401,8 +409,8 @@ export function ForceGraph({
                     }
                   }}
                 >
-                  <circle r="24" fill="#fbf8f2" stroke={node.color} />
-                  <text className="node-initial" textAnchor="middle" y="6">{initial}</text>
+                  <circle r="24" fill="#FBF8F1" stroke={node.color} />
+                  <text className="node-initial" textAnchor="middle" y="6" fill={node.encre}>{initial}</text>
                   <rect x={-node.nom.length * 3.6} y="30" width={node.nom.length * 7.2} height="16" fill="#fbf8f2" />
                   <text className="node-label" textAnchor="middle" y="42">{node.nom}</text>
                 </a>

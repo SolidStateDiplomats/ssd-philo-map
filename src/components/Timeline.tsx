@@ -6,6 +6,7 @@ import { useRef, useState } from "react";
 
 export interface TimelinePerson extends TimelineInput {
   ecoles: string[];
+  epoque: string;
   vie: string;
   lieux: string | null;
   role: string;
@@ -64,11 +65,9 @@ export function Timeline({ people }: { people: TimelinePerson[] }) {
     node.scrollTo({ left: Math.max(0, x - node.clientWidth * 0.25), behavior: reduce ? "auto" : "smooth" });
   }
 
-  const jumps = [
-    { label: "Antiquité", year: -400 },
-    { label: "Lumières", year: 1710 },
-    { label: "XIXe siècle", year: 1850 },
-  ].filter((item) => layout && item.year >= layout.minYear && item.year <= layout.maxYear);
+  const jumps = (layout?.bands ?? [])
+    .filter((band) => band.width > 80)
+    .map((band) => ({ label: band.nom, year: band.annee }));
 
   return (
     <div>
@@ -116,6 +115,17 @@ export function Timeline({ people }: { people: TimelinePerson[] }) {
       {layout ? (
         <div className="timeline-scroll" ref={scrollRef} tabIndex={0} aria-label="Frise chronologique, défilement horizontal">
           <svg className="timeline-svg" viewBox={`0 0 ${layout.width} ${layout.height}`} width={layout.width} height={layout.height} role="group">
+            {layout.bands.map((band) => (
+              <g key={band.id} className="tl-band" pointerEvents="none">
+                <rect x={band.x} y={0} width={band.width} height={layout.height} fill={band.lavis} />
+                <rect x={band.x} y={0} width={band.width} height={5} fill={band.accent} />
+                {band.width > 110 ? (
+                  <text x={band.x + 8} y={18} style={{ fill: band.encre }} fontSize={13} fontFamily="Source Sans 3, sans-serif">
+                    {band.nom}
+                  </text>
+                ) : null}
+              </g>
+            ))}
             <line className="axis" x1={24} x2={layout.width - 24} y1={layout.axisY} y2={layout.axisY} />
             {layout.ticks.map((tick) => (
               <g key={tick.year}>
@@ -173,7 +183,7 @@ export function Timeline({ people }: { people: TimelinePerson[] }) {
             <p>{active.vie}{active.lieux ? ` · ${active.lieux}` : ""}</p>
             <p>{active.precision}</p>
             <p>
-              {active.role} · {active.corpus.join(", ")} · {active.seances} séance{active.seances > 1 ? "s" : ""} dans cet instantané
+              {active.epoque} · {active.role} · {active.corpus.join(", ")} · {active.seances} séance{active.seances > 1 ? "s" : ""} dans cet instantané
               {active.fiches != null ? ` · ${active.fiches} fiches Notion` : ""} · confiance {active.confiance}
             </p>
             <p><a href={active.href}>Ouvrir la fiche</a></p>
@@ -186,7 +196,7 @@ export function Timeline({ people }: { people: TimelinePerson[] }) {
       <ol className="chrono">
         {dated.map((person) => (
           <li key={person.id}>
-            <a href={person.href}>{person.nom}</a> — {person.vie}
+            <a href={person.href}>{person.nom}</a> — {person.vie} · {person.epoque}
             {person.lieux ? `, ${person.lieux}` : ""} · {person.role}
           </li>
         ))}

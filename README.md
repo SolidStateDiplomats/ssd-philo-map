@@ -25,6 +25,24 @@ Le contrat est `data/philo.schema.json` et `src/lib/types.ts`, expliqué dans [`
 
 Le site montre **la lecture d’Onfray**, telle qu’elle ressort des cours. Ce n’est pas une histoire neutre de la philosophie. Les dates et les identifiants viennent de Wikidata et de Wikipédia. Aucun portrait n’est renseigné : les fiches affichent un médaillon d’initiales, pas une image.
 
+## Palette
+
+Le fond commun est un blanc chaux chaud (`#FBF8F1`). Chaque philosophe prend la teinte de son époque, d’après l’année de naissance (sinon l’année de mort). Les bandes de la frise, le liseré des cartes, les titres, les filets et le médaillon d’initiales suivent ces tokens (`src/lib/epoque.ts`).
+
+| Époque | Naissances | Tons |
+|---|---|---|
+| Antiquité grecque | avant −300 | Égée `#0B6FA4`, turquoise `#2BA6A0`, sable `#F3E3C0`, olivier `#6B8E3A`, pin `#2F5D3A` |
+| Antiquité romaine et hellénistique | −300 à 499 | or de blé `#D9A21B`, pourpre `#7A1F3D`, arène `#B8321F`, terre `#5A3B24` |
+| Moyen Âge | 500 à 1399 | bleu de vitrail `#1E4D7B`, pierre `#6A5340` |
+| Renaissance | 1400 à 1579 | terracotta `#C4622D`, ocre `#8A5A12` |
+| Modernité et Lumières | 1580 à 1799 | bleu nuit `#14283F`, or |
+| XIXe siècle | 1800 à 1899 | encre `#1C2330`, vermillon `#B42318` |
+| XXe siècle | à partir de 1900 | indigo `#243056`, carmin `#9C2F2A` |
+
+La coupure de 1580 place Descartes avec les Lumières et Montaigne avec la Renaissance. Le turquoise, l’olivier clair et l’or de blé `#D9A21B` restent des à-plats : sur le blanc chaux ils passent sous 4,5:1. Le texte or est `#8F6410`, le trait tireté est `#A97808`. Le texte courant est le brun terre `#5A3B24`.
+
+Les liens du graphe ne suivent pas l’époque. Le trait reste le signe, la couleur le renforce : plein bleu Égée (Onfray explicite), tireté or (Onfray implicite), pointillés gris-brun (historique externe). On ne fusionne pas ces trois catégories.
+
 ## Onfray et l’histoire
 
 | Ce qu’on montre | D’où ça vient |

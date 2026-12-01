@@ -1,21 +1,39 @@
 :root {
-  --cream: #f3eee4;
-  --marble: #fbf8f2;
-  --ink: #1c1915;
-  --ink-soft: #3f382f;
-  --muted: #5e564c;
-  --terracotta: #a24b34;
-  --terracotta-deep: #7c3826;
-  --gold: #a68545;
-  --gold-deep: #6d5424;
-  --aegean: #1b3a5a;
-  --aegean-deep: #102536;
-  --olive: #4e5a36;
-  --stone: #e7dcd0;
-  --stone-deep: #6f655c;
-  --purple: #6d4e78;
-  --line: rgba(28, 25, 21, 0.14);
-  --shadow: 0 18px 40px rgba(28, 25, 21, 0.06);
+  --fond: #fbf8f1;
+  --cream: var(--fond);
+  --marble: #fffdf8;
+  --encre: #5a3b24;
+  --ink: var(--encre);
+  --ink-soft: #5a3b24;
+  --muted: #6a5340;
+  --grece: #0b6fa4;
+  --grece-encre: #0a4e78;
+  --turquoise: #2ba6a0;
+  --sable: #f3e3c0;
+  --olivier: #6b8e3a;
+  --pin: #2f5d3a;
+  --ble: #d9a21b;
+  --or-trait: #a97808;
+  --or-texte: #8f6410;
+  --pourpre: #7a1f3d;
+  --arene: #b8321f;
+  --terre: #5a3b24;
+  --terracotta: var(--arene);
+  --terracotta-deep: #8e2418;
+  --gold: var(--or-trait);
+  --gold-deep: var(--or-texte);
+  --aegean: var(--grece);
+  --aegean-deep: var(--grece-encre);
+  --olive: var(--pin);
+  --stone: #efe8dc;
+  --stone-deep: #6b5e52;
+  --line: rgba(90, 59, 36, 0.18);
+  --shadow: 0 18px 40px rgba(90, 59, 36, 0.08);
+  --ep-encre: var(--encre);
+  --ep-accent: var(--grece);
+  --ep-second: var(--pin);
+  --ep-lavis: var(--sable);
+  --ep-lavis-fort: #d5efea;
   --serif: "Cormorant Garamond", "Palatino Linotype", Palatino, serif;
   --sans: "Source Sans 3", "Segoe UI", sans-serif;
   color-scheme: light;
@@ -28,9 +46,9 @@ html { scroll-behavior: smooth; }
 body {
   margin: 0;
   background:
-    radial-gradient(1200px 500px at 10% -10%, rgba(166, 133, 69, 0.16), transparent 55%),
-    radial-gradient(900px 420px at 110% 0%, rgba(27, 58, 90, 0.08), transparent 50%),
-    var(--cream);
+    radial-gradient(900px 420px at 0% -8%, rgba(11, 111, 164, 0.12), transparent 55%),
+    radial-gradient(760px 360px at 100% 0%, rgba(217, 162, 27, 0.16), transparent 48%),
+    var(--fond);
   color: var(--ink);
   font-family: var(--sans);
   font-size: 1.05rem;
@@ -145,24 +163,28 @@ a:hover { color: var(--terracotta-deep); }
   font-size: 0.78rem;
 }
 h1, h2, h3 { font-family: var(--serif); font-weight: 500; letter-spacing: -0.02em; }
-h1 { font-size: clamp(2.6rem, 6vw, 4.6rem); line-height: 0.95; margin: 0 0 0.8rem; color: var(--aegean-deep); }
-h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); line-height: 1.05; color: var(--aegean); margin: 2rem 0 0.7rem; }
+h1 { font-size: clamp(2.6rem, 6vw, 4.6rem); line-height: 0.95; margin: 0 0 0.8rem; color: var(--grece); }
+h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); line-height: 1.05; color: var(--grece-encre); margin: 2rem 0 0.7rem; }
 h2::after, .panel h3::after {
   content: "";
   display: block;
   width: 2.6rem;
   height: 1px;
   margin-top: 0.35rem;
-  background: var(--gold);
+  background: var(--or-trait);
 }
+.fiche h1, .fiche h2, .fiche h3, .fiche .eyebrow { color: var(--ep-encre); }
+.fiche h2::after, .fiche h3::after { background: var(--ep-accent); }
+.fiche .schools li { border-bottom-color: var(--ep-accent); }
+.fiche .quote { border-left-color: var(--ep-accent); }
 .lede { font-size: 1.2rem; max-width: 42rem; color: var(--ink-soft); }
 
 .honest {
   margin: 1.2rem 0 0;
   padding: 0.95rem 1.1rem;
-  background: var(--marble);
+  background: var(--sable);
   border: 1px solid var(--line);
-  border-left: 4px solid var(--aegean);
+  border-left: 4px solid var(--grece);
   box-shadow: var(--shadow);
   max-width: 48rem;
 }
@@ -171,13 +193,15 @@ h2::after, .panel h3::after {
 .path {
   display: block;
   padding: 1rem 1.1rem 1.15rem;
-  background: var(--aegean);
-  color: var(--marble);
+  background: var(--grece);
+  color: var(--fond);
   text-decoration: none;
 }
-.path:hover { color: white; background: var(--aegean-deep); }
+.path-graphe { background: var(--pourpre); }
+.path:hover { color: white; background: var(--grece-encre); }
+.path-graphe:hover { background: #541428; }
 .path span { display: block; font-family: var(--serif); font-size: 2rem; line-height: 1; }
-.path small { display: block; margin-top: 0.35rem; color: #eadfce; font-size: 0.95rem; }
+.path small { display: block; margin-top: 0.35rem; color: var(--fond); font-size: 0.95rem; }
 
 .cards {
   display: grid;
@@ -193,16 +217,23 @@ h2::after, .panel h3::after {
   flex-direction: column;
   gap: 0.35rem;
   padding: 0.9rem 1rem 1rem;
-  background: var(--marble);
+  background: linear-gradient(180deg, var(--ep-lavis), var(--marble) 46%);
   border: 1px solid var(--line);
+  border-top: 4px solid var(--ep-accent);
   text-decoration: none;
   color: inherit;
   min-height: 100%;
   width: 100%;
 }
-.card:hover { border-color: var(--gold); }
-.card-rule { height: 3px; width: 2.4rem; }
-.card strong { font-family: var(--serif); font-size: 1.7rem; font-weight: 500; line-height: 1; color: var(--aegean-deep); }
+.card:hover { border-color: var(--ep-accent); }
+.card-era {
+  color: var(--ep-encre);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.card-rule { height: 3px; width: 2.4rem; background: var(--ep-accent); }
+.card strong { font-family: var(--serif); font-size: 1.7rem; font-weight: 500; line-height: 1; color: var(--ep-encre); }
 .card em { font-style: normal; color: var(--muted); font-size: 0.92rem; }
 .meta { color: var(--muted); font-size: 0.95rem; }
 
@@ -285,8 +316,14 @@ legend { padding: 0 0.3rem; color: var(--gold-deep); font-size: 0.82rem; letter-
   cursor: pointer;
 }
 .jumps button:hover, .link-list button:hover, .link-list button[aria-pressed="true"] {
-  border-color: var(--terracotta);
-  background: #f8efe8;
+  border-color: var(--arene);
+  background: var(--sable);
+}
+.era-dot {
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  display: inline-block;
 }
 
 .graph-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem); gap: 0.9rem; align-items: start; }
@@ -334,13 +371,13 @@ legend { padding: 0 0.3rem; color: var(--gold-deep); font-size: 0.82rem; letter-
   min-height: 16rem;
   display: grid;
   place-items: center;
-  background:
-    radial-gradient(circle at 50% 40%, #fff, #e7dcd0 70%);
-  border: 1px solid var(--line);
+  background: radial-gradient(circle at 50% 36%, var(--fond), var(--ep-lavis) 46%, var(--ep-lavis-fort) 78%);
+  border: 3px solid var(--ep-accent);
   font-family: var(--serif);
   font-size: 4rem;
-  color: var(--aegean);
+  color: var(--ep-encre);
 }
+.fiche .portrait-frame { border-color: var(--ep-accent); }
 figcaption { color: var(--muted); font-size: 0.88rem; margin-top: 0.4rem; }
 .badges { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.6rem 0; }
 .badge {

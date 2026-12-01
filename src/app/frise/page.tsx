@@ -1,7 +1,7 @@
 import { Timeline, type TimelinePerson } from "@/components/Timeline";
 import { getCorpus } from "@/lib/corpus";
+import { epoqueDe } from "@/lib/epoque";
 import { formatLieux, formatLife, precisionLabel } from "@/lib/format";
-import { primarySchool } from "@/lib/schools";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -12,13 +12,14 @@ export const metadata: Metadata = {
 export default function FrisePage() {
   const corpus = getCorpus();
   const people: TimelinePerson[] = corpus.philosophes.map((person) => {
-    const school = primarySchool(person.ecole);
+    const epoque = epoqueDe(person.naissance?.annee ?? person.mort?.annee);
     return {
       id: person.id,
       nom: person.nom,
       href: `/philosophe/${person.id}`,
-      color: school.color,
+      color: epoque.accent,
       ecoles: person.ecole,
+      epoque: epoque.nom,
       birth: person.naissance?.annee ?? null,
       birthPrecision: person.naissance?.precision,
       death: person.mort?.annee ?? null,
@@ -39,7 +40,8 @@ export default function FrisePage() {
         <p className="eyebrow">Dates Wikidata, pas les dates dites en cours</p>
         <h1>Frise</h1>
         <p className="lede">
-          Chaque trait est une vie. La barre pâle s’allonge quand la précision n’est pas le jour.
+          Les bandes sont des époques, de la Grèce à l’époque contemporaine. Chaque trait est une vie, teinté de son époque.
+          La barre pâle s’allonge quand la précision n’est pas le jour.
           Le filtre de corpus sépare la Contre-histoire (2002–2015) et la Brève encyclopédie (2016–2018).
         </p>
       </header>
