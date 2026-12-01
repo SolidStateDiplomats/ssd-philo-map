@@ -1,7 +1,7 @@
 import { SearchBox } from "@/components/SearchBox";
 import { getCorpus } from "@/lib/corpus";
+import { epoqueDe, epoqueVars } from "@/lib/epoque";
 import { formatEvenement, formatLife, isDeveloped, joinFr, sortYear } from "@/lib/format";
-import { primarySchool } from "@/lib/schools";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -45,11 +45,11 @@ export default function HomePage() {
         <SearchBox entries={entries} large />
       </header>
       <div className="paths">
-        <Link className="path" href="/frise">
+        <Link className="path path-frise" href="/frise">
           <span>Frise</span>
           <small>Années Wikidata, barres d’incertitude, filtres par courant et par corpus.</small>
         </Link>
-        <Link className="path" href="/graphe">
+        <Link className="path path-graphe" href="/graphe">
           <span>Graphe</span>
           <small>Trois traits jamais fusionnés : plein, tireté, pointillés gris.</small>
         </Link>
@@ -66,11 +66,12 @@ export default function HomePage() {
         </p>
         <ul className="cards">
           {developed.map((person) => {
-            const school = primarySchool(person.ecole);
+            const epoque = epoqueDe(person.naissance?.annee ?? person.mort?.annee);
             return (
               <li key={person.id}>
-                <Link className="card" href={`/philosophe/${person.id}`}>
-                  <span className="card-rule" style={{ background: school.color }} />
+                <Link className="card" href={`/philosophe/${person.id}`} style={epoqueVars(epoque)}>
+                  <span className="card-era">{epoque.nom}</span>
+                  <span className="card-rule" />
                   <strong>{person.nom}</strong>
                   {person.nomNormalise !== person.nom ? <em>{person.nomNormalise}</em> : null}
                   <span>{formatLife(person)}</span>
@@ -93,14 +94,18 @@ export default function HomePage() {
               : "Noms présents surtout comme extrémités de liens. Leur fiche n’est pas développée dans cet instantané."}
           </p>
           <ul className="cards">
-            {mentions.map((person) => (
-              <li key={person.id}>
-                <Link className="card" href={`/philosophe/${person.id}`}>
-                  <strong>{person.nom}</strong>
-                  <span className="meta">{person.nomNormalise !== person.nom ? person.nomNormalise : "Fiche courte"}</span>
-                </Link>
-              </li>
-            ))}
+            {mentions.map((person) => {
+              const epoque = epoqueDe(person.naissance?.annee ?? person.mort?.annee);
+              return (
+                <li key={person.id}>
+                  <Link className="card" href={`/philosophe/${person.id}`} style={epoqueVars(epoque)}>
+                    <span className="card-era">{epoque.nom}</span>
+                    <strong>{person.nom}</strong>
+                    <span className="meta">{person.nomNormalise !== person.nom ? person.nomNormalise : "Fiche courte"}</span>
+                  </Link>
+                </li>
+              );
+            })}
           </ul>
         </section>
       ) : null}

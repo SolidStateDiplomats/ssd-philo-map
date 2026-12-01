@@ -1,3 +1,4 @@
+import { epoqueDe } from "./epoque";
 import { formatMinutage, formatSecondes } from "./format";
 import { primarySchool } from "./schools";
 import type { Confiance, Corpus, Lien, Philosophe, Seance, TypologieLien } from "./types";
@@ -9,6 +10,8 @@ export interface GraphNodeModel {
   ecole: string;
   ecoles: string[];
   color: string;
+  encre: string;
+  epoque: string;
   annee: number | null;
   corpus: Corpus[];
 }
@@ -41,13 +44,16 @@ export function toGraph(philosophes: Philosophe[], liens: Lien[], seances: Seanc
   const seanceById = new Map(seances.map((seance) => [seance.id, seance]));
   const nodes: GraphNodeModel[] = philosophes.map((person) => {
     const school = primarySchool(person.ecole);
+    const epoque = epoqueDe(person.naissance?.annee ?? person.mort?.annee);
     return {
       id: person.id,
       nom: person.nom,
       href: `/philosophe/${person.id}`,
       ecole: school.name,
       ecoles: person.ecole.length > 0 ? person.ecole : ["sans courant"],
-      color: school.color,
+      color: epoque.accent,
+      encre: epoque.encre,
+      epoque: epoque.nom,
       annee: person.naissance?.annee ?? person.mort?.annee ?? null,
       corpus: person.presenceCorpus,
     };

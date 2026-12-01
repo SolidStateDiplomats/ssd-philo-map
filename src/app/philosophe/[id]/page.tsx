@@ -3,9 +3,9 @@ import { External } from "@/components/External";
 import { ForceGraph } from "@/components/ForceGraph";
 import { Portrait } from "@/components/Portrait";
 import { findPhilosophe, getCorpus } from "@/lib/corpus";
+import { epoqueDe, epoqueVars } from "@/lib/epoque";
 import { formatConsultation, formatLife, formatLieux, formatMinutage, formatSecondes } from "@/lib/format";
 import { toGraph } from "@/lib/graph-model";
-import { primarySchool } from "@/lib/schools";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
@@ -38,14 +38,14 @@ export default async function PhilosophePage({ params }: PageProps) {
   const related = graph.links.filter((link) => link.de === person.id || link.vers === person.id);
   const ids = new Set<string>([person.id, ...related.flatMap((link) => [link.de, link.vers])]);
   const nodes = graph.nodes.filter((node) => ids.has(node.id));
-  const school = primarySchool(person.ecole);
+  const epoque = epoqueDe(person.naissance?.annee ?? person.mort?.annee);
   const life = formatLife(person);
   const lieux = formatLieux(person);
 
   return (
-    <article className="wrap">
+    <article className="wrap fiche" style={epoqueVars(epoque)}>
       <header className="hero">
-        <p className="eyebrow">Lecture d’Onfray · dates Wikidata</p>
+        <p className="eyebrow">{epoque.nom} · Lecture d’Onfray, pas une histoire neutre</p>
         <h1>{person.nom}</h1>
         {person.nomNormalise !== person.nom ? <p className="lede">{person.nomNormalise}</p> : null}
       </header>
@@ -65,7 +65,7 @@ export default async function PhilosophePage({ params }: PageProps) {
             <>
               <ul className="schools">
                 {person.ecole.map((item) => (
-                  <li key={item} style={{ borderColor: item === school.name ? school.color : undefined }}>{item}</li>
+                  <li key={item}>{item}</li>
                 ))}
               </ul>
               <p className="meta">Courant selon le classement du projet, pas une étiquette historique unique.</p>

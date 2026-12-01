@@ -17,8 +17,8 @@ export default function GraphePage() {
         <p className="eyebrow">Liens d’influence, non fusionnés</p>
         <h1>Graphe</h1>
         <p className="lede">
-          Trait plein : Onfray explicite. Trait tireté : Onfray implicite (suggéré). Pointillés gris : historique externe.
-          Un même couple peut porter deux arêtes.
+          Trait plein bleu Égée : Onfray explicite. Trait tireté or : Onfray implicite (suggéré). Pointillés gris-brun : historique externe.
+          La couleur renforce le trait, elle ne le remplace pas. Un même couple peut porter deux arêtes. Les pastilles suivent l’époque du philosophe.
         </p>
       </header>
       {graph.nodes.length === 0 ? (
