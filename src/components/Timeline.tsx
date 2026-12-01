@@ -192,7 +192,7 @@ export function Timeline({ people }: { people: TimelinePerson[] }) {
             <p>
               {active.periode ? `${active.periode} · ` : ""}
               {active.region ? `${active.region} · ` : ""}
-              {active.role} · {active.corpus.join(", ")} · {active.seances} séance{active.seances > 1 ? "s" : ""} dans cet instantané
+              {active.role} · {active.corpus.join(", ")} · {active.seances} séance{active.seances > 1 ? "s" : ""}
             </p>
             <p><a href={active.href}>Ouvrir la fiche</a></p>
           </>
@@ -214,7 +214,7 @@ export function Timeline({ people }: { people: TimelinePerson[] }) {
       {undated.length > 0 ? (
         <>
           <h2>Hors frise</h2>
-          <p className="meta">Ces noms n’ont pas d’année dans l’instantané. Ils restent cherchables et présents dans le graphe.</p>
+          <p className="meta">Ces noms n’ont pas d’année connue. Ils restent cherchables.</p>
           <ul className="plain-list">
             {undated.map((person) => (
               <li key={person.id}><a href={person.href}>{person.nom}</a></li>

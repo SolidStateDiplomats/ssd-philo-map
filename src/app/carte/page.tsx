@@ -24,9 +24,9 @@ export default function CartePage() {
         <p className="eyebrow">Personnes dans l’espace</p>
         <h1>Carte</h1>
         <p className="lede">
-          Les dix fiches pourvues d’une région sont placées par un repère indicatif.
-          Le snapshot ne contient pas de coordonnées : le point situe une aire, pas une adresse.
-          Les résidences, quand elles sont plusieurs, forment un chemin dans l’ordre donné.
+          Chaque point situe une région ou une ville de façon indicative, pas une adresse.
+          Le parcours d’un philosophe n’apparaît que si l’on choisit son lieu ou son nom.
+          Ce site présente la lecture de Michel Onfray, pas une histoire neutre.
         </p>
       </header>
       <CarteExplorer personnes={personnes} />

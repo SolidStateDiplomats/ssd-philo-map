@@ -44,7 +44,7 @@ export default function FrisePage() {
         </p>
       </header>
       {people.length === 0 ? (
-        <p className="empty">Aucune fiche publiée. Les données présentes ne sont pas au statut « Validé ».</p>
+        <p className="empty">Aucune fiche à montrer pour le moment.</p>
       ) : (
         <Timeline people={people} />
       )}

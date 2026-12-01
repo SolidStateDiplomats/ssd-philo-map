@@ -284,7 +284,7 @@ legend { padding: 0 0.3rem; color: var(--gold-deep); font-size: 0.82rem; letter-
   padding: 0.3rem 0.6rem;
   cursor: pointer;
 }
-.jumps button:hover, .link-list button:hover, .link-list button[aria-pressed="true"] {
+.jumps button:hover, .link-list button:hover, .text-button:hover, .link-list button[aria-pressed="true"], .text-button[aria-pressed="true"] {
   border-color: var(--terracotta);
   background: #f8efe8;
 }

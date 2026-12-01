@@ -55,7 +55,7 @@ export const REPERES: readonly Repere[] = [
   { id: "pribor", cle: "Příbor", label: "Příbor", lat: 49.641, lon: 18.145, note: "Repère indicatif." },
   { id: "sejours", cle: "Sils-Maria", label: "Sils-Maria", lat: 46.428, lon: 9.766, note: "Repère indicatif d’un séjour nommé parmi plusieurs." },
   { id: "france-lumieres", cle: "France des Lumières", label: "France", lat: 48.857, lon: 2.352, note: "Repère indicatif de la France des Lumières, placé à Paris." },
-  { id: "europe-lumieres", cle: "Europe des Lumières", label: "France", lat: 48.649, lon: -2.026, note: "Repère indicatif, placé à Saint-Malo pour cette fiche." },
+  { id: "europe-lumieres", cle: "Europe des Lumières", label: "France", lat: 48.649, lon: -2.026, note: "Repère indicatif, placé à Saint-Malo." },
   { id: "germanique", cle: "Europe germanique", label: "Europe germanique", lat: 51.152, lon: 11.81, note: "Repère indicatif, placé à Naumbourg." },
   { id: "centrale", cle: "Europe centrale", label: "Europe centrale", lat: 48.208, lon: 16.373, note: "Repère indicatif, placé à Vienne." },
   { id: "europe", cle: "Europe", label: "Europe", lat: 51.0, lon: 6.5, note: "Repère indicatif au centre de l’aire citée, pas une capitale unique." },

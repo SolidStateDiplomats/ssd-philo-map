@@ -15,7 +15,10 @@ export interface CartePersonne {
 export function CarteExplorer({ personnes }: { personnes: CartePersonne[] }) {
   const periodes = [...new Set(personnes.map((person) => person.periode).filter((item): item is string => Boolean(item)))];
   const [periode, setPeriode] = useState("toutes");
-  const visibles = personnes.filter((person) => periode === "toutes" || person.periode === periode);
+  const visibles = useMemo(
+    () => personnes.filter((person) => periode === "toutes" || person.periode === periode),
+    [personnes, periode],
+  );
 
   const { points, paths } = useMemo(() => {
     const groups = new Map<string, CartePoint>();

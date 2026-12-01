@@ -114,13 +114,13 @@ function Refondu({ person }: { person: Philosophe }) {
       </section>
       <section>
         <h2>Liens d’influence</h2>
-        {related.length === 0 ? <p className="empty">Aucun lien publié depuis ou vers cette fiche.</p> : (
+        {related.length === 0 ? <p className="empty">Aucun lien depuis ou vers cette fiche.</p> : (
           <ForceGraph nodes={nodes} links={related} focusId={person.id} compact />
         )}
       </section>
-      <section>
-        <h2>Séances</h2>
-        {person.rolesParSeance.length === 0 ? <p className="empty">Aucune séance détaillée.</p> : (
+      {person.rolesParSeance.length > 0 ? (
+        <section>
+          <h2>Séances</h2>
           <ul className="plain-list">
             {person.rolesParSeance.map((role) => (
               <li key={role.seanceId}>
@@ -129,8 +129,8 @@ function Refondu({ person }: { person: Philosophe }) {
               </li>
             ))}
           </ul>
-        )}
-      </section>
+        </section>
+      ) : null}
     </article>
   );
 }
@@ -232,7 +232,7 @@ function Classique({ person }: { person: Philosophe }) {
       </section>
       <section>
         <h2>Liens d’influence</h2>
-        {related.length === 0 ? <p className="empty">Aucun lien publié depuis ou vers cette fiche.</p> : (
+        {related.length === 0 ? <p className="empty">Aucun lien depuis ou vers cette fiche.</p> : (
           <ForceGraph nodes={nodes} links={related} focusId={person.id} compact />
         )}
       </section>

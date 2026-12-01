@@ -59,13 +59,13 @@ export default function HomePage() {
       </div>
       {people.length === 0 ? (
         <p className="empty">
-          Aucune fiche au statut « Validé ». Pour prévisualiser les données encore « À revoir », relancer le build avec PREVIEW_ALL=1.
+          Aucune fiche à montrer pour le moment.
         </p>
       ) : null}
       <section id="figures">
         <h2>Fiches</h2>
         <p className="meta">
-          Aucun portrait n’est renseigné dans l’instantané. Les fiches affichent un médaillon d’initiales, pas une image du philosophe.
+          Aucun portrait n’accompagne ces philosophes. Le médaillon porte les initiales : ce n’est pas une image.
         </p>
         <ul className="cards">
           {developed.map((person) => {
@@ -91,9 +91,7 @@ export default function HomePage() {
         <section>
           <h2>Noms cités par les liens</h2>
           <p className="meta">
-            {corpus.fixture
-              ? "Extrémités nécessaires au graphe. La fixture ne développe pas leur fiche."
-              : "Noms présents surtout comme extrémités de liens. Leur fiche n’est pas développée dans cet instantané."}
+            Noms cités surtout par les liens. Leur page reste courte.
           </p>
           <ul className="cards">
             {mentions.map((person) => (

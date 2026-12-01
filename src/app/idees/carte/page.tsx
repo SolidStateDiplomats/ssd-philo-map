@@ -41,6 +41,7 @@ export default function CarteIdeesPage() {
             role: position.role,
             maniere: position.maniere,
             valeur: position.valeur,
+            these: position.these,
           })),
         }))}
       />
