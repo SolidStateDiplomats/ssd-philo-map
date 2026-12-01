@@ -1,9 +1,18 @@
 "use client";
 
 import type { IdeeLien } from "@/lib/idees-liens";
-import type { Idee, Philosophe } from "@/lib/types";
+import type { Idee, Maniere, PrecisionDate, RoleIdee, ValeurOnfray } from "@/lib/types";
 import { maniereLabel, roleLabel, valeurLabel } from "@/lib/labels";
 import { formatAnnee } from "@/lib/format";
+
+export interface PorteurIdee {
+  id: string;
+  nom: string;
+  annee: number | null;
+  precision?: PrecisionDate;
+  rang: number | null;
+  positions: { ideeId: string; role: RoleIdee | null; maniere: Maniere | null; valeur: ValeurOnfray | null }[];
+}
 import {
   forceCollide,
   forceLink,
@@ -34,7 +43,7 @@ export function IdeaMap({
 }: {
   idees: Idee[];
   liens: IdeeLien[];
-  philosophes: Philosophe[];
+  philosophes: PorteurIdee[];
 }) {
   const [positions, setPositions] = useState<Record<string, { x: number; y: number }>>({});
   const [choisie, setChoisie] = useState(idees[0]?.id ?? "");
@@ -66,8 +75,8 @@ export function IdeaMap({
   const idee = idees.find((item) => item.id === choisie);
   const gens = (idee?.philosopheIds ?? [])
     .map((id) => byId.get(id))
-    .filter((person): person is Philosophe => Boolean(person))
-    .sort((a, b) => (a.rangChronologique ?? a.naissance?.annee ?? 0) - (b.rangChronologique ?? b.naissance?.annee ?? 0));
+    .filter((person): person is PorteurIdee => Boolean(person))
+    .sort((a, b) => (a.rang ?? a.annee ?? 0) - (b.rang ?? b.annee ?? 0));
 
   return (
     <div>
@@ -124,7 +133,7 @@ export function IdeaMap({
               return (
                 <li key={person.id}>
                   <a href={`/philosophe/${person.id}`}>{person.nom}</a>
-                  {person.naissance ? ` · ${formatAnnee(person.naissance.annee, person.naissance.precision)}` : ""}
+                  {person.annee != null ? ` · ${formatAnnee(person.annee, person.precision)}` : ""}
                   {position ? ` · ${roleLabel(position.role)} · ${maniereLabel(position.maniere)} · ${valeurLabel(position.valeur)}` : ""}
                 </li>
               );

@@ -1,7 +1,7 @@
 "use client";
 
 import { layoutTimeline, type TimelineInput } from "@/lib/timeline";
-import type { Confiance, Corpus } from "@/lib/types";
+import type { Corpus } from "@/lib/types";
 import { useRef, useState } from "react";
 
 export interface TimelinePerson extends TimelineInput {
@@ -14,8 +14,6 @@ export interface TimelinePerson extends TimelineInput {
   corpus: Corpus[];
   seances: number;
   fiches?: number;
-  confiance: Confiance;
-  precision: string;
 }
 
 const CORPORA: Corpus[] = ["Contre-Histoire", "Brève encyclopédie"];
@@ -191,7 +189,6 @@ export function Timeline({ people }: { people: TimelinePerson[] }) {
           <>
             <h3>{active.nom}</h3>
             <p>{active.vie}{active.lieux ? ` · ${active.lieux}` : ""}</p>
-            <p>{active.precision}</p>
             <p>
               {active.periode ? `${active.periode} · ` : ""}
               {active.region ? `${active.region} · ` : ""}

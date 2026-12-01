@@ -3,7 +3,7 @@ export function Banners({ fixture, preview }: { fixture: boolean; preview: boole
     <>
       {fixture ? (
         <div className="banner banner-fixture" role="status">
-          <strong>Données d’exemple.</strong> Cet aperçu repose sur une fixture, pas sur l’instantané Notion.
+          <strong>Données d’exemple.</strong> Cet aperçu repose sur une fixture, pas sur l’instantané des fiches validées.
         </div>
       ) : null}
       {preview ? (

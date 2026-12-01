@@ -410,14 +410,6 @@ export function ForceGraph({
                   {selectedLink.volume != null ? ` · vol. ${selectedLink.volume}` : ""}
                   {" · "}
                   {selectedLink.seanceTitre}
-                  {selectedLink.seanceUrl ? (
-                    <>
-                      {" "}
-                      <a href={selectedLink.seanceUrl} target="_blank" rel="noopener noreferrer">
-                        Notion<span className="sr-only"> (s’ouvre dans un nouvel onglet)</span>
-                      </a>
-                    </>
-                  ) : null}
                 </p>
               ) : null}
               {selectedLink.minutage ? <p>Horloge du cours : {selectedLink.minutage}{selectedLink.secondes ? ` (${selectedLink.secondes})` : ""}. Pas de fichier audio sur ce site.</p> : null}

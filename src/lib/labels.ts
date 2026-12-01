@@ -32,11 +32,28 @@ export function valeurLabel(value: ValeurOnfray | null | undefined): string {
   return value ?? "";
 }
 
-/** N’affiche pas les notes de méthode (minutage non calé, points à revoir). */
+/** Retire les apartés de méthode sans toucher au reste du texte. */
+export function publicProse(value: string | null | undefined): string {
+  if (!value) return "";
+  return value
+    .replace(/\s*[;,]?\s*minutage à aligner(?:\s*\([^)]*\))?/gi, "")
+    .replace(/\s*[;,]?\s*claim wikidata concurrente\s*:[^.)\]]*/gi, "")
+    .replace(/\bà vérifier\b/gi, "")
+    .replace(/\ba verifier\b/gi, "")
+    .replace(/\(\s*[,;]\s*/g, "(")
+    .replace(/\s*[,;]\s*\)/g, ")")
+    .replace(/\(\s*\)/g, "")
+    .replace(/\s{2,}/g, " ")
+    .replace(/\s+([.,;])/g, "$1")
+    .trim();
+}
+
+/** N’affiche pas une note qui ne parle que de la méthode. */
 export function publicNote(note: string | null | undefined): string | null {
-  if (!note) return null;
-  if (/aligner|à vérifier|a verifier|incert|wikidata concurrente/i.test(note)) return null;
-  return note;
+  const text = publicProse(note);
+  if (!text) return null;
+  if (/aligner|à vérifier|a verifier|incert|confiance|wikidata concurrente|fiches sont valid/i.test(text)) return null;
+  return text;
 }
 
 export function publicPlace(value: string | null | undefined): string | null {

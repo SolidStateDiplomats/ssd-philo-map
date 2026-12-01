@@ -27,7 +27,23 @@ export default function CarteIdeesPage() {
           Le trait dit si une idée est parente, voisine ou opposée. Ce n’est pas une histoire neutre : c’est l’agencement d’Onfray.
         </p>
       </header>
-      <IdeaMap idees={corpus.idees} liens={liens} philosophes={corpus.philosophes} />
+      <IdeaMap
+        idees={corpus.idees}
+        liens={liens}
+        philosophes={corpus.philosophes.map((person) => ({
+          id: person.id,
+          nom: person.nom,
+          annee: person.naissance?.annee ?? null,
+          precision: person.naissance?.precision,
+          rang: person.rangChronologique ?? null,
+          positions: (person.positions ?? []).map((position) => ({
+            ideeId: position.ideeId,
+            role: position.role,
+            maniere: position.maniere,
+            valeur: position.valeur,
+          })),
+        }))}
+      />
       <section>
         <h2>Philosophes et idées</h2>
         <div className="matrix">

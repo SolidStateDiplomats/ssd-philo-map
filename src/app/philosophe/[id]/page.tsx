@@ -4,7 +4,7 @@ import { Portrait } from "@/components/Portrait";
 import { findPhilosophe, getCorpus } from "@/lib/corpus";
 import { formatAnnee, formatConsultation, formatLife, formatLieux, formatMinutage, formatSecondes } from "@/lib/format";
 import { toGraph } from "@/lib/graph-model";
-import { maniereLabel, publicNote, roleLabel, valeurLabel } from "@/lib/labels";
+import { maniereLabel, publicNote, publicProse, roleLabel, valeurLabel } from "@/lib/labels";
 import type { CitationLongue, Philosophe, Position } from "@/lib/types";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -78,12 +78,12 @@ function Refondu({ person }: { person: Philosophe }) {
       ) : null}
       <section>
         <h2>Présentation</h2>
-        {person.presentation ? <p>{person.presentation}</p> : null}
-        {person.projetPhilosophique ? <p>{person.projetPhilosophique}</p> : null}
+        {person.presentation ? <p>{publicProse(person.presentation)}</p> : null}
+        {person.projetPhilosophique ? <p>{publicProse(person.projetPhilosophique)}</p> : null}
       </section>
       <section>
         <h2>Contexte</h2>
-        {person.contexte ? <p>{person.contexte}</p> : null}
+        {person.contexte ? <p>{publicProse(person.contexte)}</p> : null}
       </section>
       <section>
         <h2>Idées et manière de les traiter</h2>
@@ -95,7 +95,7 @@ function Refondu({ person }: { person: Philosophe }) {
       </section>
       <section>
         <h2>Jugement d’Onfray</h2>
-        {person.jugementOnfray ? <p>{person.jugementOnfray}</p> : null}
+        {person.jugementOnfray ? <p>{publicProse(person.jugementOnfray)}</p> : null}
       </section>
       <section>
         <h2>Citations</h2>
@@ -149,12 +149,12 @@ function PositionCard({
   return (
     <article className="card">
       <h3>{idee ? <a href={`/idees/${idee.slug}`}>{idee.nom}</a> : position.ideeId}</h3>
-      <p>{position.these}</p>
-      <p>{maniereLabel(position.maniere)}{position.manierePrecision ? ` — ${position.manierePrecision}` : ""}</p>
+      <p>{publicProse(position.these)}</p>
+      <p>{maniereLabel(position.maniere)}{position.manierePrecision ? ` — ${publicProse(position.manierePrecision)}` : ""}</p>
       <p>
         Rôle : {roleLabel(position.role)} · <span className={`valeur valeur-${position.valeur === "adhère" ? "adhere" : position.valeur}`}>{valeurLabel(position.valeur)}</span>
       </p>
-      {position.regardOnfray ? <p>{position.regardOnfray}</p> : null}
+      {position.regardOnfray ? <p>{publicProse(position.regardOnfray)}</p> : null}
       {repond ? (
         <p>
           Répond à <a href={`/philosophe/${repond.person.id}`}>{repond.person.nom}</a>
@@ -191,15 +191,15 @@ function Classique({ person }: { person: Philosophe }) {
       </div>
       <section>
         <h2>Résumé selon les fiches</h2>
-        {person.resume ? <p>{person.resume}</p> : null}
+        {person.resume ? <p>{publicProse(person.resume)}</p> : null}
       </section>
       <section>
         <h2>Pensée selon Onfray</h2>
-        {person.penseeSelonOnfray ? <p>{person.penseeSelonOnfray}</p> : null}
+        {person.penseeSelonOnfray ? <p>{publicProse(person.penseeSelonOnfray)}</p> : null}
       </section>
       <section>
         <h2>Jugements d’Onfray</h2>
-        {person.jugements ? <p>{person.jugements}</p> : null}
+        {person.jugements ? <p>{publicProse(person.jugements)}</p> : null}
       </section>
       <section>
         <h2>Citations</h2>

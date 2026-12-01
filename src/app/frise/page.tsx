@@ -1,12 +1,12 @@
 import { Timeline, type TimelinePerson } from "@/components/Timeline";
 import { getCorpus } from "@/lib/corpus";
-import { formatLieux, formatLife, precisionLabel } from "@/lib/format";
+import { formatLieux, formatLife } from "@/lib/format";
 import { primarySchool } from "@/lib/schools";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Frise",
-  description: "Frise des philosophes selon les années Wikidata, avec barres d’incertitude.",
+  description: "Frise chronologique des philosophes, par périodes.",
 };
 
 export default function FrisePage() {
@@ -29,10 +29,8 @@ export default function FrisePage() {
       corpus: person.presenceCorpus,
       seances: person.rolesParSeance.length,
       fiches: person.nFichesLiees,
-      confiance: person.confiance,
       periode: person.periode ?? null,
       region: person.regionPrincipale ?? null,
-      precision: precisionLabel(person.naissance?.precision, person.mort?.precision),
     };
   });
   return (
