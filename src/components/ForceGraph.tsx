@@ -2,7 +2,7 @@
 
 import type { GraphLinkModel, GraphNodeModel } from "@/lib/graph-model";
 import { TYPOLOGIES, typologieStyle } from "@/lib/typologie";
-import type { Confiance, Corpus, TypologieLien } from "@/lib/types";
+import type { Corpus, TypologieLien } from "@/lib/types";
 import {
   forceCollide,
   forceLink,
@@ -46,7 +46,6 @@ function frameOf(
   };
 }
 const CORPORA: Corpus[] = ["Contre-Histoire", "Brève encyclopédie"];
-const CONFIANCES: Confiance[] = ["haute", "moyenne", "basse"];
 
 function markerKey(id: TypologieLien): string {
   if (id === "Onfray explicite") return "explicite";
@@ -123,11 +122,6 @@ export function ForceGraph({
     "Contre-Histoire": true,
     "Brève encyclopédie": true,
   });
-  const [confianceOn, setConfianceOn] = useState<Record<Confiance, boolean>>({
-    haute: true,
-    moyenne: true,
-    basse: true,
-  });
   const [schoolsOn, setSchoolsOn] = useState<Record<string, boolean>>(() =>
     Object.fromEntries(schools.map((school) => [school, true])),
   );
@@ -144,7 +138,7 @@ export function ForceGraph({
   const visibleIds = new Set(visibleNodes.map((node) => node.id));
   const visibleLinks = links.filter((link) => {
     if (!visibleIds.has(link.de) || !visibleIds.has(link.vers)) return false;
-    if (!typesOn[link.typologie] || !confianceOn[link.confiance]) return false;
+    if (!typesOn[link.typologie]) return false;
     if (!compact && link.corpus && !corpusOn[link.corpus]) return false;
     return true;
   });
@@ -236,19 +230,6 @@ export function ForceGraph({
               </svg>
               <span>{style.id}</span>
               <span className="trait">{style.trait}</span>
-            </label>
-          ))}
-        </fieldset>
-        <fieldset>
-          <legend>Confiance du lien</legend>
-          {CONFIANCES.map((level) => (
-            <label key={level} className="check">
-              <input
-                type="checkbox"
-                checked={confianceOn[level]}
-                onChange={() => setConfianceOn((current) => ({ ...current, [level]: !current[level] }))}
-              />
-              {level}
             </label>
           ))}
         </fieldset>
@@ -419,7 +400,6 @@ export function ForceGraph({
                 <strong>{selectedLink.typologie}</strong> · {typologieStyle(selectedLink.typologie).trait}
                 {selectedLink.sousType.length > 0 ? ` · ${selectedLink.sousType.join(", ")}` : ""}
               </p>
-              <p>Confiance du lien : {selectedLink.confiance}</p>
               {selectedLink.marqueur ? <p>Marqueur : « {selectedLink.marqueur} »</p> : null}
               {selectedLink.citation ? <blockquote>{selectedLink.citation}</blockquote> : <p>Pas de citation de cours : source externe.</p>}
               {selectedLink.formeAsr ? <p className="meta">Forme ASR : « {selectedLink.formeAsr} »</p> : null}
@@ -450,7 +430,7 @@ export function ForceGraph({
               </p>
             </>
           ) : (
-            <p>Choisissez un trait pour la citation courte, la séance, le minutage et la confiance. Les trois styles ne sont jamais fusionnés.</p>
+            <p>Choisissez un trait pour la citation courte, la séance et le minutage. Les trois styles ne sont jamais fusionnés.</p>
           )}
         </aside>
       </div>

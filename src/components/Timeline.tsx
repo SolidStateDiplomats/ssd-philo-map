@@ -6,6 +6,8 @@ import { useRef, useState } from "react";
 
 export interface TimelinePerson extends TimelineInput {
   ecoles: string[];
+  periode: string | null;
+  region: string | null;
   vie: string;
   lieux: string | null;
   role: string;
@@ -35,11 +37,14 @@ export function Timeline({ people }: { people: TimelinePerson[] }) {
     "Brève encyclopédie": true,
   });
   const [activeId, setActiveId] = useState<string | null>(null);
+  const periodes = [...new Set(people.map((person) => person.periode).filter((item): item is string => Boolean(item)))];
+  const [periodeOn, setPeriodeOn] = useState<string>("toutes");
 
   const visible = people.filter((person) => {
     const schoolsOk = schoolKeys(person).some((school) => schoolOn[school] !== false);
     const corpusOk = person.corpus.some((corpus) => corpusOn[corpus]);
-    return schoolsOk && corpusOk;
+    const periodeOk = periodeOn === "toutes" || person.periode === periodeOn;
+    return schoolsOk && corpusOk && periodeOk;
   });
   const dated = visible
     .filter((person) => person.birth != null || person.death != null)
@@ -64,11 +69,9 @@ export function Timeline({ people }: { people: TimelinePerson[] }) {
     node.scrollTo({ left: Math.max(0, x - node.clientWidth * 0.25), behavior: reduce ? "auto" : "smooth" });
   }
 
-  const jumps = [
-    { label: "Antiquité", year: -400 },
-    { label: "Lumières", year: 1710 },
-    { label: "XIXe siècle", year: 1850 },
-  ].filter((item) => layout && item.year >= layout.minYear && item.year <= layout.maxYear);
+  const jumps = (layout?.bands ?? [])
+    .filter((band) => band.width > 70)
+    .map((band) => ({ label: band.nom, year: band.annee }));
 
   return (
     <div>
@@ -98,10 +101,19 @@ export function Timeline({ people }: { people: TimelinePerson[] }) {
               {corpus}
             </label>
           ))}
+          <label className="check">
+            Période
+            <select value={periodeOn} onChange={(event) => setPeriodeOn(event.target.value)}>
+              <option value="toutes">Toutes</option>
+              {periodes.map((periode) => (
+                <option key={periode} value={periode}>{periode}</option>
+              ))}
+            </select>
+          </label>
         </fieldset>
       </div>
       <p className="meta">
-        Pastille creuse et barre pâle : la précision n’est pas le jour (mois, année, décennie, siècle). Pastille pleine : jour connu.
+        Les bandes nomment les époques. Pastille creuse : la date n’est pas connue au jour près. Pastille pleine : jour connu.
         L’échelle place l’an 1 av. J.-C. et l’an 1 de part et d’autre d’une année zéro de commodité (un an d’écart, invisible ici).
       </p>
       {jumps.length > 0 ? (
@@ -116,6 +128,14 @@ export function Timeline({ people }: { people: TimelinePerson[] }) {
       {layout ? (
         <div className="timeline-scroll" ref={scrollRef} tabIndex={0} aria-label="Frise chronologique, défilement horizontal">
           <svg className="timeline-svg" viewBox={`0 0 ${layout.width} ${layout.height}`} width={layout.width} height={layout.height} role="group">
+            {layout.bands.map((band, index) => (
+              <g key={band.id} pointerEvents="none">
+                <rect x={band.x} y={0} width={band.width} height={layout.height} fill={index % 2 === 0 ? "var(--cream)" : "var(--stone)"} opacity={0.65} />
+                {band.width > 90 ? (
+                  <text x={band.x + 6} y={16} fontSize={12} fontFamily="Source Sans 3, sans-serif">{band.nom}</text>
+                ) : null}
+              </g>
+            ))}
             <line className="axis" x1={24} x2={layout.width - 24} y1={layout.axisY} y2={layout.axisY} />
             {layout.ticks.map((tick) => (
               <g key={tick.year}>
@@ -173,8 +193,9 @@ export function Timeline({ people }: { people: TimelinePerson[] }) {
             <p>{active.vie}{active.lieux ? ` · ${active.lieux}` : ""}</p>
             <p>{active.precision}</p>
             <p>
+              {active.periode ? `${active.periode} · ` : ""}
+              {active.region ? `${active.region} · ` : ""}
               {active.role} · {active.corpus.join(", ")} · {active.seances} séance{active.seances > 1 ? "s" : ""} dans cet instantané
-              {active.fiches != null ? ` · ${active.fiches} fiches Notion` : ""} · confiance {active.confiance}
             </p>
             <p><a href={active.href}>Ouvrir la fiche</a></p>
           </>
@@ -187,6 +208,8 @@ export function Timeline({ people }: { people: TimelinePerson[] }) {
         {dated.map((person) => (
           <li key={person.id}>
             <a href={person.href}>{person.nom}</a> — {person.vie}
+            {person.periode ? ` · ${person.periode}` : ""}
+            {person.region ? ` · ${person.region}` : ""}
             {person.lieux ? `, ${person.lieux}` : ""} · {person.role}
           </li>
         ))}

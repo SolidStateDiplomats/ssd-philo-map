@@ -10,7 +10,7 @@
  * Ce n'est pas l'année astronomique ISO (où 1 av. J.-C. = 0).
  */
 
-export const SCHEMA_VERSION = "1.0.0" as const;
+export const SCHEMA_VERSION = "1.1.0" as const;
 
 export type Statut = "Brouillon" | "À revoir" | "Validé" | "Non publié";
 
@@ -123,6 +123,76 @@ export interface RefSeance {
   volume?: number;
 }
 
+export type Maniere = "argument" | "polémique" | "observation" | "critique" | "expérience" | string;
+export type RoleIdee = "initiateur" | "continuateur" | "adversaire" | "critique" | string;
+export type ValeurOnfray = "adhère" | "nuance" | "critique" | string;
+
+export interface Position {
+  id: string;
+  ideeId: string;
+  these: string;
+  maniere: Maniere;
+  manierePrecision?: string | null;
+  role: RoleIdee;
+  regardOnfray?: string | null;
+  valeur: ValeurOnfray;
+  ordre?: number;
+  repondA?: string | null;
+  citationIds?: string[];
+}
+
+export interface CitationLongue {
+  id: string;
+  texte: string;
+  contexte?: string | null;
+  locuteur?: string | null;
+  philosopheId?: string | null;
+  ideeIds?: string[];
+  positionId?: string | null;
+  seance?: { volume?: number | null; numero?: number | null; titre?: string | null } | null;
+  minutageDebut?: string | null;
+  minutageFin?: string | null;
+}
+
+export interface Idee {
+  id: string;
+  slug: string;
+  nom: string;
+  definition: string;
+  domaines?: string[];
+  premiereApparition?: number | null;
+  evolution?: string | null;
+  parentId?: string | null;
+  voisinesIds?: string[];
+  opposeesIds?: string[];
+  positionIds?: string[];
+  philosopheIds?: string[];
+}
+
+export interface IdeesSnapshot {
+  schemaVersion: string;
+  generatedFrom: string;
+  generatedAt: string;
+  fixture?: boolean;
+  idees: Idee[];
+}
+
+export interface CitationsSnapshot {
+  schemaVersion: string;
+  generatedFrom: string;
+  generatedAt: string;
+  fixture?: boolean;
+  citations: CitationLongue[];
+}
+
+export interface LiensSnapshot {
+  schemaVersion: string;
+  generatedFrom: string;
+  generatedAt: string;
+  fixture?: boolean;
+  liens: Lien[];
+}
+
 export interface Philosophe {
   id: string;
   nom: string;
@@ -155,7 +225,20 @@ export interface Philosophe {
   jugements: string;
   citations: Citation[];
   rolesParSeance: RoleParSeance[];
-  incertitudes: string;
+  incertitudes?: string;
+  refondu?: boolean;
+  periode?: string | null;
+  regionPrincipale?: string | null;
+  paysPrincipal?: string | null;
+  residences?: string[] | null;
+  volumeCH?: string | number | null;
+  rangChronologique?: number | null;
+  presentation?: string | null;
+  contexte?: string | null;
+  projetPhilosophique?: string | null;
+  jugementOnfray?: string | null;
+  positions?: Position[];
+  citationIds?: string[];
 }
 
 export interface Lien {
@@ -193,7 +276,7 @@ export interface Seance {
 }
 
 export interface PhiloSnapshot {
-  schemaVersion: typeof SCHEMA_VERSION;
+  schemaVersion: string;
   /** Origine de la génération (bot Notion, ou fixture étiquetée). */
   generatedFrom: string;
   /** Horodatage ISO 8601 de la génération. */
@@ -206,6 +289,7 @@ export interface PhiloSnapshot {
   fixture?: boolean;
   description?: string;
   philosophes: Philosophe[];
-  liens: Lien[];
+  /** Présent dans les jeux de tests antérieurs. L'instantané 1.1.0 range les liens dans liens.json. */
+  liens?: Lien[];
   seances: Seance[];
 }

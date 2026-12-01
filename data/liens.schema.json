@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Instantané data/liens.json",
+  "description": "Liens d'influence Validé dont les deux extrémités sont Validé. Catégories jamais fusionnées. Aucune URL Notion.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "generatedFrom",
+    "generatedAt",
+    "liens"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.1.0"
+    },
+    "generatedFrom": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "fixture": {
+      "type": "boolean"
+    },
+    "liens": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "de",
+          "vers",
+          "typologie",
+          "sousType",
+          "confiance",
+          "statut",
+          "sourceDuFait"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^lien-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "de": {
+            "type": "string"
+          },
+          "vers": {
+            "type": "string"
+          },
+          "typologie": {
+            "$ref": "#/$defs/typologie"
+          },
+          "sousType": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/sousType"
+            }
+          },
+          "confiance": {
+            "$ref": "#/$defs/confiance"
+          },
+          "statut": {
+            "const": "Validé"
+          },
+          "sourceDuFait": {
+            "$ref": "#/$defs/sourceFait"
+          },
+          "sourcePrecision": {
+            "type": "string"
+          },
+          "marqueur": {
+            "type": "string"
+          },
+          "citation": {
+            "type": "string"
+          },
+          "commentaire": {
+            "type": "string"
+          },
+          "seanceContreHistoire": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "titre"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "titre": {
+                "type": "string"
+              },
+              "ordre": {
+                "type": "integer"
+              },
+              "volume": {
+                "type": "integer"
+              }
+            }
+          },
+          "seanceEncyclopedie": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "titre"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "titre": {
+                "type": "string"
+              },
+              "ordre": {
+                "type": "integer"
+              },
+              "volume": {
+                "type": "integer"
+              }
+            }
+          },
+          "minutage": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "debut": {
+                "type": "string",
+                "pattern": "^(?:[0-9]{1,2}:)?[0-9]{1,2}:[0-9]{2}$"
+              },
+              "fin": {
+                "type": "string",
+                "pattern": "^(?:[0-9]{1,2}:)?[0-9]{1,2}:[0-9]{2}$"
+              }
+            }
+          },
+          "secondes": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "debut": {
+                "type": "number"
+              },
+              "fin": {
+                "type": "number"
+              }
+            }
+          },
+          "formeAsr": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "typologie": {
+      "type": "string",
+      "enum": [
+        "Onfray explicite",
+        "Onfray implicite (suggéré)",
+        "Historique externe"
+      ]
+    },
+    "sousType": {
+      "type": "string",
+      "enum": [
+        "disciple",
+        "lecteur",
+        "procède de",
+        "enracinement",
+        "reprise de concept",
+        "juxtaposition chronologique",
+        "anecdote de rencontre",
+        "polémique",
+        "contre-modèle",
+        "annotation",
+        "tradition revendiquée",
+        "autre"
+      ]
+    },
+    "confiance": {
+      "type": "string",
+      "enum": [
+        "haute",
+        "moyenne",
+        "basse"
+      ]
+    },
+    "sourceFait": {
+      "type": "string",
+      "enum": [
+        "fiche Onfray",
+        "Wikidata",
+        "Wikipédia",
+        "autre"
+      ]
+    }
+  }
+}

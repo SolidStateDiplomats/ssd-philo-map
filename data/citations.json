@@ -1,0 +1,480 @@
+{
+  "schemaVersion": "1.1.0",
+  "generatedFrom": "Export lecture seule des bases Philosophes, Idées, Positions, Citations, Liens d'influence, et catalogues de séances Contre-Histoire et Brève encyclopédie. Instantané schemaVersion 1.1.0, uniquement Statut = Validé, et seulement les fiches exploitables (refondues ou résumé non vide).",
+  "generatedAt": "2026-12-01T09:15:21+01:00",
+  "fixture": false,
+  "citations": [
+    {
+      "id": "cit-democrite-couple-platon-democrite-ch-104",
+      "texte": "Et d'une certaine manière, c'est une antithèse et c'est un autre couple. Je vous avais déjà parlé d'un premier couple qui était le couple Platon-Démocrite, de cette opposition entre le matérialisme et l'idéalisme, entre l'aumônisme et le dualisme, entre la philosophie du réel et la philosophie des arrière-mondes. Il y a une opposition entre ces deux-là. Et bien il y a une opposition aussi entre Héraclite et Démocrite. On dit toujours de Démocrite qu'il est le poète qui rit. Il faudrait goûter très précisément la langue grecque et aller voir comment Démocrite écrivait, mais il fait partie des auteurs de la tradition poétique, des auteurs lyriques, des auteurs qui prenaient soin d'être clairs et d'être lisibles. Ça aussi, c'est une tradition philosophique qui marche avec les rigueurs et les matérialistes. Et puis on a chez Héraclite une réputation qui lui vaut son surnom, on parle d'Héraclite l'obscur, parce qu'on ne comprenait pas ce qu'il disait, pas toujours, c'était assez impénétrable parfois.",
+      "contexte": "Onfray oppose Démocrite à Platon, entre matérialisme et idéalisme.",
+      "locuteur": "Onfray",
+      "philosopheId": "democrite",
+      "ideeIds": [
+        "materialisme",
+        "idealisme",
+        "monisme",
+        "dualisme",
+        "arriere-mondes"
+      ],
+      "positionId": "pos-democrite-materialisme",
+      "seance": {
+        "volume": 1,
+        "numero": 104,
+        "titre": "Démocrite et le corps eudémoniste"
+      },
+      "minutageDebut": "48:55",
+      "minutageFin": "49:52"
+    },
+    {
+      "id": "cit-epicure-epicure-lecteur-de-democrite-ch-202",
+      "texte": "C'est pas faux, c'est pas faux, Épicure ne dit pas ce qu'il doit et à qui il doit quoi. On imagine qu'il a lu Leucippe et qu'il a lu Démocrite, que les œuvres existaient à l'époque. Je travaille à l'hypothèse d'une destruction de toutes ces œuvres-là par le christianisme. Il me semble qu'il y a eu assez d'autodafés à cette époque-là pour que les œuvres aient disparu, nous rendent aujourd'hui la tâche difficile. Mais à l'époque, Épicure peut lire les travaux de Leucippe, il peut lire les travaux de Démocrite et il peut s'en inspirer. Simplement aujourd'hui, l'état des fragments est tel qu'on ne peut pas savoir ce qu'il tient d'Épicure, ce qu'il tient pardon de Leucippe ou de Démocrite et très précisément on n'a pas les détails qui nous permettraient de savoir ce qu'il doit par exemple à la conception atomique de Leucippe. Le fait qu'il y ait des atomes, que les atomes tombent dans le vide et que le réel soit réductible à une composition d'atomes, ce qui est la pensée des matérialistes, n'oblige pas à penser que les atomes sont les mêmes chez tel ou tel. Il y a des querelles en ce qui concerne Leucippe, Démocrite et puis Épicure et puis Lucrèce même, il y a des querelles sur le poids des atomes.",
+      "contexte": "Onfray rappelle la filiation atomiste, même si Épicure ne dit pas ce qu'il doit.",
+      "locuteur": "Onfray",
+      "philosopheId": "epicure",
+      "ideeIds": [
+        "atomisme",
+        "materialisme"
+      ],
+      "positionId": "pos-epicure-atomisme",
+      "seance": {
+        "volume": 2,
+        "numero": 202,
+        "titre": "Une philosophie cochonne ？"
+      },
+      "minutageDebut": "14:39",
+      "minutageFin": "15:39"
+    },
+    {
+      "id": "cit-nietzsche-moment-epicurien-ch-1408",
+      "texte": "Et vous verrez, il y a un tétrapharmakon nietzchéen, c'est-à-dire un quadruple remède nietzchéen. Il y a, comme vous le savez, un moment épicurien dans la vie de Nietzsche. Nietzsche nous fait savoir que nous connaissons, enfin que lui a connu, et que donc nous connaissons un passage qui nous conduit du chameau au lion et puis du lion à l'enfant. Le moment du lion, souvenez-vous, c'est le moment épicurien, le moment de l'idylle héroïque, c'est l'expression que Nietzsche utilise, c'est une espèce de moment de douceur, de paix, de sérénité. De tranquillité, j'allais dire recouvrer, mais non, pour recouvrir, il faut avoir eu ou il faut avoir connu, il n'a pas connu cette sérénité, mais la rupture avec Wagner, la mise à distance de Wagner, de la naissance de la tragédie et de tous ces moments qui ont été pénibles, heureux et pénibles pour Nietzsche, tout ça fait qu'il entre dans une période de sérénité. Il y a donc un moment épicurien dans la pensée de Nietzsche, bien sûr, mais il va au-delà. Vous verrez que la dernière philosophie de Nietzsche, celle de l'enfant, celle du surhomme, c'est aussi une philosophie épicurienne à sa manière.",
+      "contexte": "Onfray reconnaît un moment épicurien chez Nietzsche, puis un au-delà.",
+      "locuteur": "Onfray",
+      "philosopheId": "nietzsche",
+      "ideeIds": [
+        "hedonisme",
+        "tetrapharmakon"
+      ],
+      "positionId": "pos-nietzsche-hedonisme",
+      "seance": {
+        "volume": 14,
+        "numero": 1408,
+        "titre": "Le tétrapharmakon nietzschéen"
+      },
+      "minutageDebut": "2:18",
+      "minutageFin": "3:20"
+    },
+    {
+      "id": "cit-seneque-seneque-contre-epicure-ch-509",
+      "texte": "Alors il faut choisir son camp, et il est lui contre les antiquisants, Saint-Évremond, il considère que l'Antiquité pour l'Antiquité, ça ne présente aucun intérêt, et que si l'Antiquité est intéressante c'est parce qu'on peut la réactualiser, la réactiver, la repenser pour aujourd'hui. Il prend position contre Sénèque, pour Épicure, et même précisément pour Pétrone, il sera à peu près le seul à faire l'éloge de Pétrone dans ces termes-là, et c'est un classique, je dirais, de l'histoire de la philosophie, jouer Sénèque contre Épicure, ou Épicure contre Sénèque. La métrique, et mon chouchou, comme vous le savez, au XVIIIe siècle écrira, lui, un anti-Sénèque, très précisément pour dire que la philosophie stoïcienne, qu'on retrouve en partie dans la philosophie chrétienne, est une philosophie qu'il faut dépasser au nom de l'épicurisme et de l'hédonisme épicurien. Donc là encore, il ne s'agit pas de s'attaquer à Sénèque avec des textes, de manière dogmatique, avec une critique point par point, avec un gros traité, c'est pas comme ça que ça se passe, ce sont des petites baffes en passant, comme ça, dans des opuscules, dans des traités, deux ou trois idées, ou des façons ironiques de régler le problème.",
+      "contexte": "Onfray rappelle le classique qui joue Sénèque contre Épicure, et l'inverse.",
+      "locuteur": "Onfray",
+      "philosopheId": "seneque",
+      "ideeIds": [
+        "hedonisme",
+        "ideal-ascetique"
+      ],
+      "positionId": "pos-seneque-hedonisme",
+      "seance": {
+        "volume": 5,
+        "numero": 509,
+        "titre": "Le philosophe désinvolte"
+      },
+      "minutageDebut": "38:24",
+      "minutageFin": "39:26"
+    },
+    {
+      "id": "cit-freud-proposition-d-une-exegese-du-corps-freudien-ch-1501",
+      "texte": "Tous sont, quoi qu'ils en aient, les avocats et souvent même les astucieux défenseurs de leurs préjugés baptisés par eux vérité. Ma proposition cette année c'est de faire cette exégèse du corps freudien, pour utiliser la formule du Gay-Savoir, c'est de voir comment il y a des affirmations arbitraires, je reprends le texte de Nietzsche, les lubies, les intuitions, les vœux très chers mais quintessentiés. C'est vrai qu'on a l'impression que ça a été écrit pour le complexe d'Œdipe, parce que le moment où Freud dit qu'il a découvert le complexe d'Œdipe n'est jamais qu'un vœu très cher qui deviendra quintessentié, mais c'est un désir qu'il a. Et quand on lit la lettre qu'il écrit à Wilhelm Fliess, c'est un livre extrêmement important, la correspondance à Fliess, parce que justement on voit les coulisses, et dans les coulisses on apprend beaucoup de choses. Et à ce moment-là effectivement on découvre qu'il y a un travestissement chez Freud comme chez d'autres, entendons-nous bien, et comme chez moi probablement. Pas question de considérer qu'on échappe à cette règle qu'on pose pour quelqu'un en particulier, ça marche en général.",
+      "contexte": "Onfray propose une exégèse du corps freudien, dans les termes du Gai Savoir.",
+      "locuteur": "Onfray",
+      "philosopheId": "freud",
+      "ideeIds": [
+        "corps",
+        "physiologie-de-la-philosophie"
+      ],
+      "positionId": "pos-freud-corps",
+      "seance": {
+        "volume": 15,
+        "numero": 1501,
+        "titre": "Une exégèse du corps freudien"
+      },
+      "minutageDebut": "26:05",
+      "minutageFin": "27:04"
+    },
+    {
+      "id": "cit-freud-libido-dans-la-serie-vitaliste-ch-1501",
+      "texte": "Et les gens comme Adler, me paraissent extrêmement intéressants, le psychanalyste, ou Jung ou d'autres, ou Reich plus encore, sont des gens qui ont eu moins de succès parce qu'ils ne rabattent pas tout sur la question œdipienne ou sur la question de la sexualité. Mais dans un monde, dans une Europe judéo-chrétienne ou dans un monde marqué par le christianisme ou d'autres religions, à l'évidence une philosophie qui libère la sexualité ou qui considère qu'il faut désormais parler d'inceste, de phallus, de clitoris des femmes, etc., enfin qui le dit très précisément, qui théorise un certain nombre de choses sur ce sujet-là et qui ramène toutes les choses aux histoires d'utérus, aux histoires de libido, à l'évidence c'est un philosophe qui donne l'impression qu'il libère une partie de l'humanité. Mais il y aura, et ça aussi c'est tout un travail à faire, une constitution du freudisme comme d'une église. Avec des disciples, avec des apôtres choisis, avec des individus à qui on offre des bagues comme des signes de distinction avec des entailles qui sont des pièces, des œuvres d'art grecques, enfin des objets qui permettent de distinguer les disciples élus, des comités secrets, des revues qui sont créées, les hagiographies biographiques, enfin toutes ces choses pour partir au combat sur la totalité de la planète, un peu sur le principe de saint Paul. On verra que la névrose de saint Paul a pu devenir ce que nous savons avec le christianisme triomphant, il en va de même avec Freud et il y a un schéma qui est susceptible d'être superposé à celui-ci. Peut-être le temps est-il venu que je vous parle du dénièisement, puisque je vous dis que j'ai été un certain temps soumis à la vulgate freudienne et que j'ai considéré qu'un certain nombre d'idées freudiennes allaient de soi.",
+      "contexte": "Onfray place la libido dans une série vitaliste : nisus, volonté de puissance, libido, orgone.",
+      "locuteur": "Onfray",
+      "philosopheId": "freud",
+      "ideeIds": [
+        "libido",
+        "vitalisme"
+      ],
+      "positionId": "pos-freud-libido",
+      "seance": {
+        "volume": 15,
+        "numero": 1501,
+        "titre": "Une exégèse du corps freudien"
+      },
+      "minutageDebut": "30:38",
+      "minutageFin": "32:22"
+    },
+    {
+      "id": "cit-helvetius-communaute-hedoniste-ch-802",
+      "texte": "Donc le tropisme hédoniste, d'où voulons le plaisir, le tropisme égotiste, je dirais, et puis le tropisme de l'intérêt. Là aussi, quand vous regardez comment fonctionne l'homme, il n'est jamais désintéressé, ça n'existe pas, le désintérêt. Quand on fait quelque chose, c'est parce qu'on a intérêt à le faire. Quand on ne fait pas quelque chose, c'est parce qu'on a intérêt à ne pas le faire. Il y a une théorie des motifs, on la retrouve chez Helvétius, et Schopenhauer en fera un grand usage, qui lui aussi était un grand lecteur, un grand amateur d'Helvétius. Une théorie des motifs, il y a en permanence, on va pas rentrer dans les détails, mais il y a en permanence en chacun de vous, des motifs qui s'opposent. Vous avez envie de faire quelque chose, mais vous ne savez pas s'il faut le faire, vous hésitez, peut-être bien que oui, bien que non, comme on dit par ici. Et puis il y a un moment où vous allez choisir, ou vous allez choisir de ne pas choisir.",
+      "contexte": "Onfray oppose Helvétius à Kant : l'homme n'est jamais désintéressé.",
+      "locuteur": "Onfray",
+      "philosopheId": "helvetius",
+      "ideeIds": [
+        "hedonisme",
+        "utilitarisme"
+      ],
+      "positionId": "pos-helvetius-hedonisme",
+      "seance": {
+        "volume": 8,
+        "numero": 802,
+        "titre": "L’utilitarisme anti-kantien"
+      },
+      "minutageDebut": "15:01",
+      "minutageFin": "15:50"
+    },
+    {
+      "id": "cit-epicure-epicure-invente-l-utilitarisme-ch-204",
+      "texte": "Ça paraît simple, hein, a priori comme ça, mais c'est une assaise et c'est un exercice au quotidien. Sur ce qu'on a vu à propos de l'épicure, qui nous quand même, qui nous permet quand même maintenant de balayer assez large, je dirais qu'en supprimant le bien et le mal, en allant par-delà le bien et le mal, et en installant la philosophie du côté du bon et du mauvais, du bien identifié à l'utile, d'une certaine manière, Épicure pense l'utilitarisme, il invente l'utilitarisme. C'est la thèse de Jean-Marie Guyau, qui est un philosophe sur lequel on reviendra, un jeune philosophe mort très tôt après avoir écrit quelques livres sublimes, dont une esquisse pour une morale sans obligation ni sanction, qui est un livre que Nietzsche avait beaucoup annoté, qui a beaucoup servi à Nietzsche, jeune philosophe qui se réclamait du stoïcisme aussi, XIXe siècle. En identifiant effectivement le bien au bon et le bon à l'utile, il y a ça chez Épicure, quelques textes, très peu mais assez, pour qu'on puisse effectivement imaginer qu'il invente d'une certaine manière les options de l'utilitarisme qu'on trouvera plus tard développé par Stuart Mill, jeune Stuart Mill. Au XIXe siècle, et on y reviendra, car Stuart Mill est hédoniste, et est aussi dans une logique hédoniste.",
+      "contexte": "Onfray attribue à Épicure l'invention de l'utilitarisme, le bien identifié à l'utile.",
+      "locuteur": "Onfray",
+      "philosopheId": "epicure",
+      "ideeIds": [
+        "utilitarisme",
+        "hedonisme"
+      ],
+      "positionId": "pos-epicure-utilitarisme",
+      "seance": {
+        "volume": 2,
+        "numero": 204,
+        "titre": "L'hédonisme ascétique"
+      },
+      "minutageDebut": "49:26",
+      "minutageFin": "50:40"
+    },
+    {
+      "id": "cit-augustin-invention-du-corps-mutile-ency-306",
+      "texte": "Alors, évidemment, il y a des pères de l'Église qui ont théorisé la transmission. Irénée de Lyon, par exemple, Tertullien, saint Ambroise, saint Athanase, même Orandom, saint Basile ou Didyme l'aveugle, là, je vous parle de tous ceux qui ont écrit sur cette question-là, mais il y a aussi et surtout Augustin, saint Augustin. Et c'est lui qui, dans la cité de Dieu, sexualise le péché originel. Parlant d'Adam et Ève, il dit, par exemple, il parle de la rébellion de leur chair. Il parle de la rébellion de leur chair. C'est la 1ʳᵉ fois qu'effectivement, il est question de sexualité chez Adam et Ève. Il assimile le serpent au sexe, et ça, c'est assez formidable, parce que dans un texte qui s'appelle la Trinité, 12-20, pour ceux qui voudront vérifier ce soir en rentrant chez eux, il dit, saint Augustin, « J'ai estimé que c'était le serpent qui représente le sens corporel. J'ai estimé. » C'est une traduction de mon vieux maître, Lucien Gerfagnan.",
+      "contexte": "Dans Décadence, Onfray inscrit Augustin dans l'invention chrétienne d'un corps mutilé.",
+      "locuteur": "Onfray",
+      "philosopheId": "augustin",
+      "ideeIds": [
+        "corps",
+        "ideal-ascetique"
+      ],
+      "positionId": "pos-augustin-corps",
+      "seance": {
+        "volume": 3,
+        "numero": 306,
+        "titre": "L'invention du corps mutilé"
+      },
+      "minutageDebut": "24:35",
+      "minutageFin": "25:35"
+    },
+    {
+      "id": "cit-helvetius-plus-grand-bonheur-du-plus-grand-nombre-ch-802",
+      "texte": "Qu'est-ce qu'on doit viser en matière de philosophie, de politique, d'éthique, etc. ? On doit viser, dit-il, ouvrez les guillemets, le plus grand avantage public, c'est-à-dire le plus grand plaisir et le plus grand bonheur du plus grand nombre de citoyens. C'est très exactement la formule de Bentham et de l'utilitarisme sur lequel nous reviendrons, rendez-vous l'an prochain, donc dès un instant. Donc qu'est-ce qu'on doit viser ? Le plus grand avantage public, c'est-à-dire le plus grand plaisir et le plus grand bonheur du plus grand nombre de citoyens. C'est un programme considérable, c'est court, c'est bref, mais c'est vraiment l'occasion d'un programme considérable. Et Helvétius ajoute que nous devons viser l'utilité publique, à quoi on doit tout sacrifier. Y compris, dit-il, le sentiment d'humanité en cas de besoin.",
+      "contexte": "Onfray attribue à Helvétius la formule du plus grand bonheur du plus grand nombre, avant Bentham.",
+      "locuteur": "Onfray",
+      "philosopheId": "helvetius",
+      "ideeIds": [
+        "utilitarisme",
+        "hedonisme"
+      ],
+      "positionId": "pos-helvetius-utilitarisme",
+      "seance": {
+        "volume": 8,
+        "numero": 802,
+        "titre": "L’utilitarisme anti-kantien"
+      },
+      "minutageDebut": "51:07",
+      "minutageFin": "51:48"
+    },
+    {
+      "id": "cit-platon-sophisteries-et-peplum-ch-110",
+      "texte": "J'utilise souvent l'expression Deleuze qui parle de personnages conceptuels en disant que Deleuze nous a fourni là un bien bel instrument parce qu'il permet effectivement de penser l'individu que Platon nous présente comme un personnage conceptuel. D'une certaine manière, vous avez avec les dialogues de Platon quelque chose qui ressemble à du péplum philosophique, c'est un genre inventé par Platon. Puisque finalement vous y avez toujours des bons et des méchants, et que contrairement à ce qui se passe dans la vie, l'intelligence triomphe toujours sur l'imbécilité, et le bien triomphe toujours sur le mal. Ce qui fait que vous démarrez un dialogue de Platon, et vous savez que le personnage que Platon met en scène et pour lequel il a de l'affection finalement va s'en sortir, alors qu'à la fin, celui qu'il met en scène pour l'assassiner, il va se trouver assassiné, et il ne s'en sortira pas vivant intellectuellement. On va voir comment avec le Philèbe, on assiste moins à un dialogue qui permettrait d'examiner les conditions de possibilité du plaisir qu'à un assassinat à proprement parler. Parce que finalement Platon est mauvais joueur. Il est mauvais joueur et plutôt que de rendre justice en aristocrate qu'il aurait voulu être et qu'il n'était pas, il ne l'était que par le sang, en aristocrate essentiel, il aurait effectivement donné à l'autre, par élégance et par grandeur d'âme, les possibilités d'exister en tant que tel.",
+      "contexte": "Onfray présente les dialogues comme une machine, un « péplum philosophique ».",
+      "locuteur": "Onfray",
+      "philosopheId": "platon",
+      "ideeIds": [
+        "idealisme"
+      ],
+      "positionId": "pos-platon-idealisme",
+      "seance": {
+        "volume": 1,
+        "numero": 110,
+        "titre": "Les sophisteries platoniciennes"
+      },
+      "minutageDebut": "3:28",
+      "minutageFin": "4:43"
+    },
+    {
+      "id": "cit-augustin-pelage-et-augustin-ency-306",
+      "texte": "Je veux pas dire qu'il y a autant de christianisme qu'il y a de chrétiens, mais presque. Il y a un personnage extrêmement intéressant qui s'appelle Pélage, et Pélage, contemporain, évidemment, 4ᵉ, 4ᵉ, Vᵉ siècle de notre ère, Pélage, lui, est un moine britannique qui dit des choses extrêmement intéressantes et on peut imaginer que si Augustin est perdu, et si Pélage avait gagné, nous ne serions pas dans la même civilisation, bien que nous serions tout de même dans une civilisation judéo-chrétienne. Vous voyez comment le rétrécissement se fait et comment un jour, c'est la pensée d'Augustin qui triomphe et qui domine. Mais ça aurait très bien pu être la pensée de Pélage, sauf que Pélage était un homme digne, qui n'a pas utilisé les arguments de saint Augustin, qui lui était d'une extrême violence, et on le sait dans l'histoire, la violence, même quand elle a tort, a souvent raison de la non-violence, surtout quand elle a raison. Et on sait très bien que quand la force fait la loi, ou quand la brutalité fait la loi, eh bien on n'a plus besoin de savoir où est le vrai, où est le faux, où est le bien, où est le mal, et ce qui a triomphé devient le bien. Pour Pélage, le péché d'Adam ne valait que pour Adam.",
+      "contexte": "Dans Décadence, Onfray oppose Pélage à Augustin : si Pélage avait gagné, nous ne serions pas dans la même civilisation.",
+      "locuteur": "Onfray",
+      "philosopheId": "augustin",
+      "ideeIds": [
+        "grace"
+      ],
+      "positionId": "pos-augustin-grace",
+      "seance": {
+        "volume": 3,
+        "numero": 306,
+        "titre": "L'invention du corps mutilé"
+      },
+      "minutageDebut": "28:52",
+      "minutageFin": "30:04"
+    },
+    {
+      "id": "cit-marx-marxisme-transcendantal-ch-2107",
+      "texte": "Un marxisme transcendantal aurait sa vérité fondée dans son caractère théorique et n'aurait pas besoin de vérité pratique. C'est-à-dire que si le réel donne tort au marxisme, c'est le réel qui a tort, c'est pas le marxisme. Donc c'est une drôle de façon de fonctionner, mais c'est en fait la façon qu'ont les gens qui veulent défendre l'indéfendable de fonctionner. On va essayer de voir comment, à partir de ce texte mineur, disons-le comme ça, dans la production de Marcuse, comment fonctionnait un certain nombre d'intellectuels dans ces années-là. Comment des gens intelligents, brillants, comme Sartre, comme Merleau-Ponty, comme Marcuse et tant d'autres, ont pu défendre l'indéfendable alors qu'ils avaient la preuve sous les yeux que c'était indéfendable. Ne serait-ce qu'à partir de Gide, 1936, son retour de l'Union soviétique, Retour de l'URSS, ou 1947, la dénonciation des camps de la mort nazie et des camps de la mort soviétique par Margaret Buber-Neumann. Quiconque voulait savoir savait. En 1936 avec Gide, qui avait été communiste.",
+      "contexte": "Onfray intitule la séance « Heur et malheur du marxisme transcendantal » : si le réel donne tort, c'est le réel qui a tort.",
+      "locuteur": "Onfray",
+      "philosopheId": "marx",
+      "ideeIds": [
+        "materialisme-historique",
+        "idealisme"
+      ],
+      "positionId": "pos-marx-materialisme-historique",
+      "seance": {
+        "volume": 21,
+        "numero": 2107,
+        "titre": "Heur et malheur du marxisme transcendantal"
+      },
+      "minutageDebut": null,
+      "minutageFin": null
+    },
+    {
+      "id": "cit-marx-bakounine-antimarxiste-ch-1010",
+      "texte": "Autoritaire libertaire, l'opposition, elle est classique, on oppose aujourd'hui le socialisme autoritaire de Marx et on va voir pourquoi et comment au socialisme libertaire de Bakounine. Et dans cette opposition, Bakounine nous dit, il y a une dissociation entre le socialisme révolutionnaire, ça on est dans la logique socialisme autoritaire d'État, socialisme révolutionnaire et socialisme doctrinaire. Et il donne des noms, c'est pas toujours juste, enfin on pourrait le chipoter un petit peu et le chicaner sur les noms qu'il donne, mais il nous dit du côté du socialisme révolutionnaire, on a Cabet, Louis Blanc et Karl Marx. On n'entrera pas dans le détail des deux 1ᵉʳˢ noms, même si Cabet, quand il écrit son Voyage en Icarie, fait la proposition d'un communisme radical, y compris et surtout dans le détail, comment manger, comment s'habiller, comment vivre, comment faire fonctionner un emploi du temps, on voit bien le quadrillage du temps, de l'espace, de l'énergie, de la pensée, de la chair, de l'âme que le communisme propose dans ces cas-là. Mais on va reprendre un peu plus précisément Marx. Et puis en face, le socialisme doctrinaire, alors il nous dit Saint-Simon, Enfantin, Fourier et Considerant.",
+      "contexte": "Onfray lit Bakounine contre Marx, et discute le marxisme comme doctrine.",
+      "locuteur": "Onfray",
+      "philosopheId": "marx",
+      "ideeIds": [
+        "materialisme-historique"
+      ],
+      "positionId": "pos-marx-materialisme-historique",
+      "seance": {
+        "volume": 10,
+        "numero": 1010,
+        "titre": "Michel Bakounine, l’antimarxiste anarchiste"
+      },
+      "minutageDebut": "14:25",
+      "minutageFin": "15:32"
+    },
+    {
+      "id": "cit-democrite-sensualisme-en-germe-ch-104",
+      "texte": "On tâchera aussi peut-être d'arriver un jour à Condillac et au sensualisme, et une anecdote qui permet, avec une statue qui ne serait douée que d'un seul sens, de voir ou d'envisager comment on pourrait percevoir le monde si on était doué d'un seul sens. Je dirais, ce sensualisme, il existe déjà, en germe, dans la philosophie de Démocrite. Et il considère que le vrai, c'est la représentation de l'objet. Souvenez-vous de la théorie du simulacre, on est dans une logique absolument opposée à celle de Platon, qui considère que la vérité a à voir avec un référent idéal, que la vérité suppose une idée, une idée pure, que la vérité de cette bouteille, d'une certaine manière, elle a à voir avec l'idée de la bouteille, qui elle existe indépendamment des formes, des allures matérielles de cette bouteille. Je dirais, l'anti-platonisme de Démocrite passe par un sensualisme qui, comme l'utilitarisme, définit assez volontiers la tradition hédoniste sur les 25 siècles qui courent. Là où est le monde est la vérité. S'il y a une identité, chez Démocrite, entre le monde et la vérité. Il pense assez peu en termes de vrai et de faux, en termes de bien et de mal.",
+      "contexte": "Onfray rattache le sensualisme à Démocrite, contre la vérité platonicienne.",
+      "locuteur": "Onfray",
+      "philosopheId": "democrite",
+      "ideeIds": [
+        "sensualisme",
+        "simulacres"
+      ],
+      "positionId": "pos-democrite-sensualisme",
+      "seance": {
+        "volume": 1,
+        "numero": 104,
+        "titre": "Démocrite et le corps eudémoniste"
+      },
+      "minutageDebut": "22:05",
+      "minutageFin": "23:13"
+    },
+    {
+      "id": "cit-nietzsche-hedonisme-vitaliste-corps-de-seance-ch-1409",
+      "texte": "Nous allons v. la fin de Nietzsche. Et je vous disais la dernière fois que s'il y avait un épicurisme chez Nietzsche, ou s'il y avait un épicurisme nietzschéen, il était bien sûr dans la période qui correspond à la période du lion, dans les trois métamorphoses, mais ça va au-delà. Je pense que si ce moment est explicitement épicurien parce que Nietzsche se réclame d'Épicure, de ce qu'il appelle l'idylle héroïque, il y a au-delà de ce moment spécifique un épicurisme qui passe par le tétrapharmakon, c'est-à-dire le quadruple remède. Le quadruple remède tel qu'on le trouve chez Épicure est très clair : les dieux n'existent pas, ils ne sont pas à craindre, donc la mort n'est pas à craindre non plus, la souffrance est supportable et le bonheur est possible, pensable. Donc on a eu l'occasion la dernière fois de dire pourquoi et comment Dieu n'était pas à craindre ou les dieux n'étaient pas à craindre et pour cause, ils sont morts, pourquoi on n'avait pas à craindre non plus la mort.",
+      "contexte": "Onfray place la séance sous le signe d'un hédonisme vitaliste.",
+      "locuteur": "Onfray",
+      "philosopheId": "nietzsche",
+      "ideeIds": [
+        "hedonisme",
+        "vitalisme"
+      ],
+      "positionId": "pos-nietzsche-hedonisme",
+      "seance": {
+        "volume": 14,
+        "numero": 1409,
+        "titre": "L’hédonisme vitaliste"
+      },
+      "minutageDebut": "0:58",
+      "minutageFin": "1:59"
+    },
+    {
+      "id": "cit-freud-inconscient-materiel-ch-1611",
+      "texte": "C'est la proposition que je vous fais sur le principe de l'hypothèse. D'abord ça supposerait, ça supposera la promotion d'un inconscient matériel. Oui, l'inconscient existe, à l'évidence. Mais l'inconscient n'a pas qu'une seule formule, qui serait immatérielle, la formule freudienne. Je vous ai dit tout à l'heure que l'inconscient freudien, c'était l'inconscient de Freud, que quel que soit le patient, Freud finissait toujours par trouver ce qui se trouve dans son propre inconscient. Il faut opposer deux choses, j'ai eu l'occasion d'utiliser ces deux mots-là tout à l'heure, ontogenèse et phylogenèse. L'ontogenèse, c'est l'évolution de l'être, la phylogenèse, c'est l'évolution de l'espèce. On dit souvent que l'ontogenèse récapitule la phylogenèse, c'est-à-dire l'évolution d'un individu récapitule l'évolution de l'humanité tout entière.",
+      "contexte": "Onfray veut en finir avec l'inconscient immatériel au profit d'un inconscient matériel.",
+      "locuteur": "Onfray",
+      "philosopheId": "freud",
+      "ideeIds": [
+        "inconscient"
+      ],
+      "positionId": "pos-freud-inconscient",
+      "seance": {
+        "volume": 16,
+        "numero": 1611,
+        "titre": "Pour une psychanalyse non-freudienne"
+      },
+      "minutageDebut": "15:11",
+      "minutageFin": "15:59"
+    },
+    {
+      "id": "cit-la-mettrie-la-mettrie-n-est-pas-athee-ch-708",
+      "texte": "Il est intéressant, mais effectivement il n'a pas rendu la tâche facile, parce qu'il faut lire l'œuvre complète pour pouvoir comprendre un petit peu comment tout fonctionne, et pour arrêter de dire par exemple qu'il est athée. On va examiner cette question tout à l'heure ensemble, mais La Mettrie n'est pas athée, contrairement à ce que beaucoup ont dit. On vous dit qu'il est athée, vous lisez La Mettrie, puis vous découvrez son athéisme, et si vous laissez tomber ces avis qui sont donnés a priori, vous voyez a posteriori que ça ne tient pas. Alors l'œuvre est proliférante, le personnage est primesautier. Pourquoi est-ce qu'elle est proliférante cette œuvre ? Pourquoi est-ce qu'il y a une prolifération ? Encore aujourd'hui, d'abord il y a très peu d'individus qui ont travaillé sur la question de la maîtrise, sur la question du matérialisme du XVIIIe et qui plus est sur la question de la maîtrise. On ne dispose pas encore aujourd'hui sérieusement d'une liste claire qui nous permette de dire voilà ça c'est de la maîtrise, ça ce n'est pas de la maîtrise, voilà les œuvres qui relèvent du corpus lamettrien et les autres pas, voire il y a des doutes sur tel ou tel sujet, sur telle ou telle question, telle ou telle publication, ça n'existe pas.",
+      "contexte": "Onfray insiste : La Mettrie est déiste, non athée.",
+      "locuteur": "Onfray",
+      "philosopheId": "la-mettrie",
+      "ideeIds": [
+        "atheisme"
+      ],
+      "positionId": "pos-la-mettrie-atheisme",
+      "seance": {
+        "volume": 7,
+        "numero": 708,
+        "titre": "Un matérialisme primesautier"
+      },
+      "minutageDebut": "1:19",
+      "minutageFin": "2:19"
+    },
+    {
+      "id": "cit-freud-mythe-dipien-ch-1805",
+      "texte": "C'est-à-dire que la séparation se fait ici clairement entre une psychologie concrète, celle de Fromm, et une métapsychologie idéaliste. Et de fait, on a eu l'occasion d'en parler, l'histoire édipeienne, elle n'est pas réelle, elle est mythologique, même si Freud parle d'un mythe scientifique, je vous le rappelle, citation, mythe scientifique. Alors que s'il y a mythe, il n'y a pas de science, s'il y a science, il n'y a pas mythe, mais Freud nous dit voilà, c'est un mythe scientifique. Et Freud nous dit non, l'important, c'est la totalité de ce que nous dit le corps, le visage, la posture, l'allure, le regard, qui sont des choses qui nous renseignent sur ce qu'est l'individu. Et tout ça est indépendant évidemment de la parole, pas besoin de dire un mot, et déjà du simple fait d'arriver, de traverser une pièce, d'aller v. quelqu'un, de tendre la main, ou de ne pas l'attendre, ou de trembler, ou d'être sûr de soi, de regarder fixement ou de ne pas regarder, d'avoir un regard fuyant, etc. Et bien Freud nous dit, une chose qui pourtant paraît banale, mais que ce sont des informations considérables pour le psychanalyste. Et il n'y a pas de langage que dans la parole. Le corps est un langage.",
+      "contexte": "Onfray conteste le complexe d'Œdipe présenté comme un mythe scientifique.",
+      "locuteur": "Onfray",
+      "philosopheId": "freud",
+      "ideeIds": [
+        "inconscient"
+      ],
+      "positionId": "pos-freud-inconscient",
+      "seance": {
+        "volume": 18,
+        "numero": 1805,
+        "titre": "Déconstruction de l'analyse freudienne"
+      },
+      "minutageDebut": "28:15",
+      "minutageFin": "29:24"
+    },
+    {
+      "id": "cit-platon-un-platonisme-hedoniste-developpement-ch-304",
+      "texte": "Cette séance est consacrée à voir comment un platonisme hédoniste peut fonctionner, ce qui semble a priori contradictoire, puisque je vous disais que le platonisme était une philosophie qui faisait l'éloge de l'ascétisme, de l'ascèse, de la haine du corps, des désirs, des passions et des pulsions, et que très exactement l'hédonisme propose l'inverse. Comment un platonisme peut-il être hédoniste ? D'une certaine manière, ce sont des paradoxes qu'on examinera pendant le courant de l'année. On examinera le paradoxe aussi d'un épicurisme chrétien. On peut imaginer que l'épicurisme et le christianisme ne peuvent pas fonctionner, et pourtant il y a des épicuristes chrétiens ou des épicuriens chrétiens, comme on voudra. Donc je voudrais examiner avec vous cette possibilité ce soir d'un gnosticisme comme un platonisme hédoniste.",
+      "contexte": "Onfray travaille le titre « Un platonisme hédoniste » à partir de l'hostilité platonicienne au matérialisme et à l'hédonisme.",
+      "locuteur": "Onfray",
+      "philosopheId": "platon",
+      "ideeIds": [
+        "hedonisme",
+        "idealisme",
+        "materialisme"
+      ],
+      "positionId": "pos-platon-hedonisme",
+      "seance": {
+        "volume": 3,
+        "numero": 304,
+        "titre": "Un platonisme hédoniste"
+      },
+      "minutageDebut": "0:18",
+      "minutageFin": "0:56"
+    },
+    {
+      "id": "cit-helvetius-helvetius-deiste-ch-803",
+      "texte": "Si dire Rousseau, Diderot, il était un petit peu touc, donc c'est toujours un peu problématique avec lui. Helvétius est déiste, bien sûr, La Mettrie l'est également, Maupertuis l'est aussi. Donc j'aimerais vous parler ce soir de ce que j'appelle la religion d'un mécréant, parce qu'il y a évidemment un déisme chez Helvétius qui utilise des expressions du genre le législateur céleste ou l'être suprême. Alors évidemment, il faut lire l'œuvre complète, il faut aller chercher attentivement, mais il y a des références précises au dieu du déisme et il n'y a de toute façon aucune proposition franchement et clairement athée. Donc c'est une proposition déiste que nous fait Helvétius et il suppose donc qu'il y a de bonnes et de mauvaises religions, qu'il y a une vraie religion, une religion fausse et puis qu'on doit pouvoir aussi promouvoir une religion civique, dont je vais vous dire tout à l'heure en quoi elle consiste. Bien sûr, son fameux législateur céleste.",
+      "contexte": "Onfray range Helvétius, comme La Mettrie, parmi les déistes, non parmi les athées de combat.",
+      "locuteur": "Onfray",
+      "philosopheId": "helvetius",
+      "ideeIds": [
+        "atheisme"
+      ],
+      "positionId": "pos-helvetius-atheisme",
+      "seance": {
+        "volume": 8,
+        "numero": 803,
+        "titre": "La religion d’un mécréant"
+      },
+      "minutageDebut": "1:30",
+      "minutageFin": "2:26"
+    },
+    {
+      "id": "cit-platon-haine-du-corps-et-de-l-hedonisme-ch-110",
+      "texte": "Eh bien, on a déjà posé la question, on a déjà apporté des éléments de réponse. Je pense qu'il y a effectivement une haine de l'hédonisme et une haine du matérialisme qui fonctionnent ensemble, matérialisme et hédonisme, et qui rend impossible une sérénité de Platon sur ce sujet. Ce qui nous permet de conclure deux ou trois choses. Concernant le style, le caractère ou le tempérament ou la réputation de Platon, c'est-à-dire qu'il y a un Platon qu'on nous présente comme un individu qui invente le dialogue, qui sera une formule très peu utilisée, enfin elle l'est un peu par Leibniz, elle l'est un petit peu par Berkeley, elle l'est par deux ou trois philosophes, mais très peu sont dans les logiques du dialogue. On abandonnera ça, on abandonnera un Platon finalement, c'est lui le maître de ce mode d'exposition et on a l'impression qu'à l'époque, le mode d'exposition est respectueux de la thèse, qu'il est de la thèse de l'ennemi ou de l'adversaire, qu'il est, Platon justement, capable d'être génial parce qu'il donne la parole à l'autre. Et on nous dit voilà, regardez, il donne la parole aux sophistes par exemple et il discute les sophistes.",
+      "contexte": "Onfray décrit le platonisme comme une haine du corps, des désirs et de l'hédonisme.",
+      "locuteur": "Onfray",
+      "philosopheId": "platon",
+      "ideeIds": [
+        "ideal-ascetique",
+        "hedonisme",
+        "corps"
+      ],
+      "positionId": "pos-platon-ideal-ascetique",
+      "seance": {
+        "volume": 1,
+        "numero": 110,
+        "titre": "Les sophisteries platoniciennes"
+      },
+      "minutageDebut": "43:56",
+      "minutageFin": "45:01"
+    },
+    {
+      "id": "cit-la-mettrie-anti-seneque-et-remords-ch-709",
+      "texte": "Si en revanche vous n'avez pas fait ce qu'il fallait faire, eh bien vous avez pour ça de la prison, vous avez de la police, vous avez des amendes, enfin vous avez... avait une logique, donc il est bien évident que ce n'est pas parce que la culpabilité date, le concept date de 1793 que la chose date de la même époque. À l'évidence, il se fait que 40 ans en amont, 1750, la chose est donc analysée par La Mettrie dans l'Anti-Sénèque, l'Anti-Sénèque ou le discours sur le bonheur. C'est d'une certaine manière l'analyse de la culpabilité qu'il nous propose, même si le terme n'existe pas. Il s'agit du remords dans le vocabulaire de La Mettrie, et il nous donne une définition assez rapide en nous disant que d'une certaine manière, le remords c'est le bourreau de la conscience, c'est ce qui nous travaille intérieurement, c'est une espèce de voix intérieure. Je vous ai dit la dernière fois qu'il était très doué pour les contradictions, parfois pour les approximations mais parfois pour les contradictions. Et je vous avais dit d'ailleurs qu'il y avait une contradiction un peu majeure qui me semblait essentielle dans l'économie de la pensée de La Mettrie, c'est la question de l'origine du remords. Est-ce que cette voix intérieure que vous avez probablement expérimentée, moi jamais, est-ce que cette voix elle est naturelle ou est-ce qu'elle est culturelle ? Et dans l'Homme-machine, il nous dit c'est une voix naturelle.",
+      "contexte": "Onfray lit l'Anti-Sénèque comme une sortie hors du remords stoïcien.",
+      "locuteur": "Onfray",
+      "philosopheId": "la-mettrie",
+      "ideeIds": [
+        "remords"
+      ],
+      "positionId": "pos-la-mettrie-remords",
+      "seance": {
+        "volume": 7,
+        "numero": 709,
+        "titre": "Le repos dans le crime"
+      },
+      "minutageDebut": "11:39",
+      "minutageFin": "12:54"
+    },
+    {
+      "id": "cit-seneque-pas-un-integriste-ch-603",
+      "texte": "C'est un habile patronage puisque finalement, Sénèque c'est un stoïcien, c'est un philosophe austère, et demander à un philosophe stoïcien austère une espèce d'éloge d'Épicure, c'est pas mal vu. C'est pas un intégriste Sénèque, c'est vraiment quelqu'un qui est capable lui d'être stoïcien, mais en même temps de dire si quelques idées sont bonnes chez les épicuriens, et bien empruntons-les. Pourquoi est-ce qu'on s'empêcherait une bonne idée, vraiment si elle est bonne, même si elle est épicurienne, alors que ce sera pas le cas de tous les autres stoïciens. L'exergue est bien fait puisque la thèse de l'ouvrage s'y trouve tout entière. C'est encore une époque où il y a des thèses dans les ouvrages et où on défend, on a des choses à dire. Il nous dit, Gassendi, qu'Épicure a formulé des principes sains et sévères. Qu'il souffre d'une injuste mauvaise réputation, ce qui est vrai, et puis il dit également que c'est en contradiction avec ce que dit l'œuvre. Donc la vie est l'œuvre, là encore, qui se trouve intimement liée.",
+      "contexte": "Onfray note que Sénèque, s'il trouve de bonnes idées chez les épicuriens, les emprunte.",
+      "locuteur": "Onfray",
+      "philosopheId": "seneque",
+      "ideeIds": [
+        "hedonisme"
+      ],
+      "positionId": "pos-seneque-hedonisme",
+      "seance": {
+        "volume": 6,
+        "numero": 603,
+        "titre": "Ventriloquie d’Epicure"
+      },
+      "minutageDebut": "11:07",
+      "minutageFin": "12:01"
+    },
+    {
+      "id": "cit-augustin-platon-recuperable-ch-212",
+      "texte": "Alors à l'évidence si vous lisez le Phédon de Platon, vous avez vraiment l'impression que l'âme d'un côté, le corps de l'autre, l'âme vénérable, le corps détestable, le corps comme une prison pour l'âme, l'idée que nous pourrions mériter une survie après notre mort en fonction de l'existence que nous aurions eu de notre vivant, c'est-à-dire gagner notre paradis ou mériter notre enfer d'une certaine manière, ces textes qu'on trouve dans le Phédon de Platon marchent très bien avec le christianisme. Et d'ailleurs saint Augustin le dira, même si dans la Cité de Dieu il nous dit que Platon n'a pas raison sur tout, mais du moins sur l'essentiel, le dualisme, l'organisation du monde en deux univers, un univers intelligible et un univers sensible, je dirais tout ça fait la démonstration qu'effectivement Platon est récupérable, donc on peut le garder. Les stoïciens sont récupérables, on peut les garder les stoïciens pour une raison bien simple, c'est que... Il parle de Dieu, les stoïciens, même si ça n'est pas un Dieu franchement catholique, cette espèce de grand moteur du monde ou une qui coïncide avec la pulsion du monde ou avec les vibrations du monde, ça n'est pas contradictoire avec une philosophie chrétienne. Le goût pour la douleur, d'une certaine manière, tous les stoïciens considèrent qu'il y a un pouvoir salvifique, comme dit le Vatican aujourd'hui, à la douleur et que la douleur peut conduire à la vérité, peut conduire au salut, qu'il faut savoir endurer le mal, la négativité, la douleur, la souffrance. Donc étonnamment, on retrouve des œuvres complètes de Platon et d'Aristote. On dispose de l'intégralité des lettres à Lucilius de Sénèque ou des entretiens de Sénèque.",
+      "contexte": "Onfray lit dans la Cité de Dieu la récupération chrétienne du dualisme platonicien.",
+      "locuteur": "Onfray",
+      "philosopheId": "augustin",
+      "ideeIds": [
+        "dualisme",
+        "idealisme",
+        "arriere-mondes"
+      ],
+      "positionId": "pos-augustin-dualisme",
+      "seance": {
+        "volume": 2,
+        "numero": 212,
+        "titre": "Ecrire l'histoire en vainqueur"
+      },
+      "minutageDebut": "7:37",
+      "minutageFin": "9:07"
+    }
+  ]
+}

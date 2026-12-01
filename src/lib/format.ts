@@ -36,8 +36,16 @@ export function formatLife(person: Pick<Philosophe, "naissance" | "mort">): stri
 }
 
 export function formatLieux(person: Pick<Philosophe, "lieuNaissance" | "lieuMort">): string | null {
-  if (person.lieuNaissance && person.lieuMort) return `${person.lieuNaissance} — ${person.lieuMort}`;
-  return person.lieuNaissance ?? person.lieuMort ?? null;
+  const birth = publicLieu(person.lieuNaissance);
+  const death = publicLieu(person.lieuMort);
+  if (birth && death) return `${birth} — ${death}`;
+  return birth ?? death ?? null;
+}
+
+function publicLieu(value: string | null | undefined): string | null {
+  if (!value) return null;
+  if (/claim|concurrente|à vérifier|a verifier/i.test(value)) return null;
+  return value;
 }
 
 export function formatConsultation(iso: string): string {

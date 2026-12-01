@@ -1,6 +1,6 @@
 import { SearchBox } from "@/components/SearchBox";
 import { getCorpus } from "@/lib/corpus";
-import { formatEvenement, formatLife, isDeveloped, joinFr, sortYear } from "@/lib/format";
+import { formatEvenement, formatLife, isDeveloped, sortYear } from "@/lib/format";
 import { primarySchool } from "@/lib/schools";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -14,7 +14,6 @@ export default function HomePage() {
   const people = [...corpus.philosophes].sort((a, b) => sortYear(a) - sortYear(b) || a.nom.localeCompare(b.nom, "fr"));
   const developed = people.filter((person) => isDeveloped(person));
   const mentions = people.filter((person) => !isDeveloped(person));
-  const styles = new Set(corpus.liens.map((link) => link.typologie));
   const entries = people.map((person) => ({
     id: person.id,
     nom: person.nom,
@@ -29,17 +28,13 @@ export default function HomePage() {
         <p className="eyebrow">Contre-histoire de la philosophie · Brève encyclopédie du monde</p>
         <h1>Les philosophes lus par Michel Onfray</h1>
         <p className="lede">
-          {corpus.fixture
-            ? `Cette version montre une fixture : ${joinFr(developed.map((person) => person.nom))}, et les noms que leurs liens font apparaître.`
-            : `${corpus.philosophes.length} philosophes publiés dans cet instantané.`}
-          {" "}
-          {corpus.liens.length} liens, {styles.size === 3 ? "des trois typologies" : `de ${styles.size} typologie${styles.size > 1 ? "s" : ""}`}.
+          {corpus.philosophes.length} philosophes, {corpus.idees.length} idées, {corpus.liens.length} liens.
+          Deux cartes : les personnes dans le temps et l’espace, et les idées qu’elles portent, selon l’ordre chronologique du cours.
         </p>
         <aside className="honest">
           <p>
-            Ce site montre la lecture que Michel Onfray donne de chaque penseur dans ses cours, pas une histoire neutre de la philosophie.
-            Les dates et les identifiants viennent de Wikidata et de Wikipédia. Les cours ne sont pas republiés : seulement de courtes citations.
-            Les incertitudes sont signalées.
+            Ce site présente la lecture de Michel Onfray, pas une histoire neutre de la philosophie.
+            Les citations reprennent les cours. Les dates civiles, quand elles sont données, viennent de Wikidata ou de Wikipédia.
           </p>
         </aside>
         <SearchBox entries={entries} large />
@@ -47,11 +42,19 @@ export default function HomePage() {
       <div className="paths">
         <Link className="path" href="/frise">
           <span>Frise</span>
-          <small>Années Wikidata, barres d’incertitude, filtres par courant et par corpus.</small>
+          <small>Les philosophes dans le temps, par périodes.</small>
+        </Link>
+        <Link className="path" href="/carte">
+          <span>Carte</span>
+          <small>Les mêmes personnes, par région, lorsque la région est connue.</small>
+        </Link>
+        <Link className="path" href="/idees">
+          <span>Idées</span>
+          <small>{corpus.idees.length} idées, et la manière dont chacun les aborde.</small>
         </Link>
         <Link className="path" href="/graphe">
-          <span>Graphe</span>
-          <small>Trois traits jamais fusionnés : plein, tireté, pointillés gris.</small>
+          <span>Influences</span>
+          <small>Trois traits jamais fusionnés : plein, tireté, pointillés.</small>
         </Link>
       </div>
       {people.length === 0 ? (

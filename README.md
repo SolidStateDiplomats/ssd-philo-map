@@ -17,11 +17,11 @@ Build de production : `npm run build`. Contrôles : `npm run validate`, `npm tes
 
 ## Fichier de données
 
-Le site ne lit que [`data/philo.json`](data/philo.json) au build. Pas de jeton Notion, pas d’appel réseau vers Notion.
+Le site lit au build `data/philo.json`, `data/idees.json`, `data/citations.json` et `data/liens.json` (contrat 1.1.0). Aucun appel réseau vers la source des fiches.
 
 Le contrat est `data/philo.schema.json` et `src/lib/types.ts`, expliqué dans [`data/README.md`](data/README.md). Champs de tête obligatoires : `generatedFrom`, `generatedAt`, `schemaVersion` (`1.0.0`).
 
-**Le fichier est généré, jamais édité à la main.** Notion reste la source de vérité. Le script `scripts/snapshot/generate_philo_snapshot.py` le reconstruit depuis un dump en lecture seule ; le mode d’emploi est `scripts/snapshot/NOTES.md`. L’instantané commité a `"fixture": false` : pas de bandeau « Données d’exemple ». L’ancienne copie d’exemple est `data/philo.fixture.json`, réservée aux tests et à `npm run dev:fixture`.
+**Les JSON sont générés, jamais édités à la main.** Le script `scripts/snapshot/generate_philo_snapshot.py` les reconstruit depuis un dump en lecture seule ; le mode d’emploi est `scripts/snapshot/NOTES.md`. L’instantané commité a `"fixture": false`. `data/philo.fixture.json` est l’ancienne fixture 1.0.0, seulement pour les tests et `npm run dev:fixture`.
 
 Le site montre **la lecture d’Onfray**, telle qu’elle ressort des cours. Ce n’est pas une histoire neutre de la philosophie. Les dates et les identifiants viennent de Wikidata et de Wikipédia. Aucun portrait n’est renseigné : les fiches affichent un médaillon d’initiales, pas une image.
 

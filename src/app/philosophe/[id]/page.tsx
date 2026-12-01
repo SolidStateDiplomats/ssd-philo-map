@@ -1,11 +1,11 @@
-import { ConfidenceBadge, StatutBadge } from "@/components/Badges";
 import { External } from "@/components/External";
 import { ForceGraph } from "@/components/ForceGraph";
 import { Portrait } from "@/components/Portrait";
 import { findPhilosophe, getCorpus } from "@/lib/corpus";
-import { formatConsultation, formatLife, formatLieux, formatMinutage, formatSecondes } from "@/lib/format";
+import { formatAnnee, formatConsultation, formatLife, formatLieux, formatMinutage, formatSecondes } from "@/lib/format";
 import { toGraph } from "@/lib/graph-model";
-import { primarySchool } from "@/lib/schools";
+import { maniereLabel, publicNote, roleLabel, valeurLabel } from "@/lib/labels";
+import type { CitationLongue, Philosophe, Position } from "@/lib/types";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
@@ -25,175 +25,222 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!person) return { title: "Philosophe" };
   return {
     title: person.nom,
-    description: person.resume || `Fiche de ${person.nom} dans la lecture d’Onfray.`,
+    description: (person.presentation || person.resume || `Fiche de ${person.nom}, selon la lecture d’Onfray.`).slice(0, 180),
   };
 }
 
 export default async function PhilosophePage({ params }: PageProps) {
   const { id } = await params;
-  const corpus = getCorpus();
   const person = findPhilosophe(id);
   if (!person) notFound();
+  return person.refondu ? <Refondu person={person} /> : <Classique person={person} />;
+}
+
+function Refondu({ person }: { person: Philosophe }) {
+  const corpus = getCorpus();
   const graph = toGraph(corpus.philosophes, corpus.liens, corpus.seances);
   const related = graph.links.filter((link) => link.de === person.id || link.vers === person.id);
   const ids = new Set<string>([person.id, ...related.flatMap((link) => [link.de, link.vers])]);
   const nodes = graph.nodes.filter((node) => ids.has(node.id));
-  const school = primarySchool(person.ecole);
-  const life = formatLife(person);
-  const lieux = formatLieux(person);
+  const positions = [...(person.positions ?? [])].sort((a, b) => (a.ordre ?? 0) - (b.ordre ?? 0));
+  const quotes = (person.citationIds ?? [])
+    .map((id) => corpus.citations.find((citation) => citation.id === id))
+    .filter((citation): citation is CitationLongue => Boolean(citation));
+  const byPosition = new Map(
+    corpus.philosophes.flatMap((item) => (item.positions ?? []).map((position) => [position.id, { person: item, position }])),
+  );
 
   return (
     <article className="wrap">
       <header className="hero">
-        <p className="eyebrow">Lecture d’Onfray · dates Wikidata</p>
+        <p className="eyebrow">Lecture d’Onfray</p>
+        <h1>{person.nom}</h1>
+        {person.nomNormalise !== person.nom ? <p className="lede">{person.nomNormalise}</p> : null}
+        <p>
+          {person.periode ?? ""}
+          {person.regionPrincipale ? ` · ${person.regionPrincipale}` : ""}
+        </p>
+        {person.paysPrincipal ? <p>{person.paysPrincipal}</p> : null}
+        <p>{formatLife(person)}</p>
+        {person.wikidataUrl || person.wikipediaUrl ? (
+          <p>
+            {person.wikidataUrl && person.wikidataQid ? <External href={person.wikidataUrl}>Wikidata {person.wikidataQid}</External> : null}
+            {person.wikipediaUrl ? <> · <External href={person.wikipediaUrl}>Wikipédia</External></> : null}
+            {person.source && person.dateConsultation ? ` · ${person.source}, consulté le ${formatConsultation(person.dateConsultation)}` : null}
+          </p>
+        ) : null}
+      </header>
+      <div className="portrait-col">
+        <Portrait nom={person.nom} portrait={person.portrait} priority />
+      </div>
+      {person.residences && person.residences.length > 0 ? (
+        <p>Résidences, dans l’ordre : {person.residences.join(" — ")}.</p>
+      ) : null}
+      <section>
+        <h2>Présentation</h2>
+        {person.presentation ? <p>{person.presentation}</p> : null}
+        {person.projetPhilosophique ? <p>{person.projetPhilosophique}</p> : null}
+      </section>
+      <section>
+        <h2>Contexte</h2>
+        {person.contexte ? <p>{person.contexte}</p> : null}
+      </section>
+      <section>
+        <h2>Idées et manière de les traiter</h2>
+        <div className="cards">
+          {positions.map((position) => (
+            <PositionCard key={position.id} position={position} byPosition={byPosition} idees={corpus.idees} />
+          ))}
+        </div>
+      </section>
+      <section>
+        <h2>Jugement d’Onfray</h2>
+        {person.jugementOnfray ? <p>{person.jugementOnfray}</p> : null}
+      </section>
+      <section>
+        <h2>Citations</h2>
+        {quotes.map((citation) => (
+          <figure className="quote" key={citation.id}>
+            <blockquote>{citation.texte}</blockquote>
+            <figcaption>
+              {citation.contexte ? `${citation.contexte} ` : ""}
+              {citation.seance?.titre ?? ""}
+              {citation.seance?.volume != null ? ` · vol. ${citation.seance.volume}` : ""}
+              {citation.seance?.numero != null ? ` · n° ${citation.seance.numero}` : ""}
+              {citation.minutageDebut ? ` · ${citation.minutageDebut}${citation.minutageFin ? `–${citation.minutageFin}` : ""}` : ""}
+            </figcaption>
+          </figure>
+        ))}
+      </section>
+      <section>
+        <h2>Liens d’influence</h2>
+        {related.length === 0 ? <p className="empty">Aucun lien publié depuis ou vers cette fiche.</p> : (
+          <ForceGraph nodes={nodes} links={related} focusId={person.id} compact />
+        )}
+      </section>
+      <section>
+        <h2>Séances</h2>
+        {person.rolesParSeance.length === 0 ? <p className="empty">Aucune séance détaillée.</p> : (
+          <ul className="plain-list">
+            {person.rolesParSeance.map((role) => (
+              <li key={role.seanceId}>
+                {role.role} · {role.corpus}
+                {role.ordre != null ? ` · n° ${role.ordre}` : ""} · {role.titre}
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+    </article>
+  );
+}
+
+function PositionCard({
+  position,
+  byPosition,
+  idees,
+}: {
+  position: Position;
+  byPosition: Map<string, { person: Philosophe; position: Position }>;
+  idees: { id: string; slug: string; nom: string }[];
+}) {
+  const idee = idees.find((item) => item.id === position.ideeId);
+  const repond = position.repondA ? byPosition.get(position.repondA) : undefined;
+  return (
+    <article className="card">
+      <h3>{idee ? <a href={`/idees/${idee.slug}`}>{idee.nom}</a> : position.ideeId}</h3>
+      <p>{position.these}</p>
+      <p>{maniereLabel(position.maniere)}{position.manierePrecision ? ` — ${position.manierePrecision}` : ""}</p>
+      <p>
+        Rôle : {roleLabel(position.role)} · <span className={`valeur valeur-${position.valeur === "adhère" ? "adhere" : position.valeur}`}>{valeurLabel(position.valeur)}</span>
+      </p>
+      {position.regardOnfray ? <p>{position.regardOnfray}</p> : null}
+      {repond ? (
+        <p>
+          Répond à <a href={`/philosophe/${repond.person.id}`}>{repond.person.nom}</a>
+        </p>
+      ) : null}
+    </article>
+  );
+}
+
+function Classique({ person }: { person: Philosophe }) {
+  const corpus = getCorpus();
+  const graph = toGraph(corpus.philosophes, corpus.liens, corpus.seances);
+  const related = graph.links.filter((link) => link.de === person.id || link.vers === person.id);
+  const ids = new Set<string>([person.id, ...related.flatMap((link) => [link.de, link.vers])]);
+  const nodes = graph.nodes.filter((node) => ids.has(node.id));
+  const lieux = formatLieux(person);
+  return (
+    <article className="wrap">
+      <header className="hero">
+        <p className="eyebrow">Lecture d’Onfray</p>
         <h1>{person.nom}</h1>
         {person.nomNormalise !== person.nom ? <p className="lede">{person.nomNormalise}</p> : null}
       </header>
       <div className="identity">
         <Portrait nom={person.nom} portrait={person.portrait} priority />
         <div>
-          <p>
-            {life}
-            {lieux ? ` · ${lieux}` : ""}
-          </p>
-          <p className="meta">
-            {person.naissance || person.mort
-              ? `Précision naissance : ${person.naissance?.precision ?? "non renseignée"} · mort : ${person.mort?.precision ?? "non renseignée"}.`
-              : "Pas de dates dans cet instantané."}
-          </p>
-          {person.ecole.length > 0 ? (
-            <>
-              <ul className="schools">
-                {person.ecole.map((item) => (
-                  <li key={item} style={{ borderColor: item === school.name ? school.color : undefined }}>{item}</li>
-                ))}
-              </ul>
-              <p className="meta">Courant selon le classement du projet, pas une étiquette historique unique.</p>
-            </>
-          ) : (
-            <p className="meta">Courant non renseigné.</p>
-          )}
+          <p>{formatLife(person)}{lieux ? ` · ${lieux}` : ""}</p>
+          {person.ecole.length > 0 ? <p>{person.ecole.join(", ")}</p> : null}
           {person.variantes.length > 0 ? <p>Graphies : {person.variantes.join(", ")}.</p> : null}
-          <p>
-            Rôle dans le corpus : {person.roleCorpus}. Présence : {person.presenceCorpus.join(", ")}.
-            {person.nFichesLiees != null
-              ? ` ${person.nFichesLiees} fiches liées dans Notion ; cette page en détaille ${person.rolesParSeance.length}.`
-              : ""}
-          </p>
-          <div className="badges">
-            <ConfidenceBadge value={person.confiance} scope="personnage" />
-            {corpus.preview ? <StatutBadge value={person.statut} /> : null}
-          </div>
-          {person.wikidataUrl || person.wikipediaUrl || person.source ? (
-            <p className="sources">
-              {person.wikidataUrl && person.wikidataQid ? (
-                <>
-                  <External href={person.wikidataUrl}>Wikidata {person.wikidataQid}</External>
-                  {" · "}
-                </>
-              ) : null}
-              {person.wikipediaUrl ? (
-                <>
-                  <External href={person.wikipediaUrl}>Wikipédia</External>
-                  {" · "}
-                </>
-              ) : null}
-              {person.source ? (
-                <span>
-                  Source des dates et de l’identifiant : {person.source}
-                  {person.dateConsultation ? `, consultée le ${formatConsultation(person.dateConsultation)}` : ""}.
-                </span>
-              ) : null}
-            </p>
-          ) : null}
-          {person.notionUrl ? (
-            <p>
-              <External href={person.notionUrl}>Fiche Notion</External>
-            </p>
-          ) : null}
-          {person.notesIncertitude ? <p className="note">{person.notesIncertitude}</p> : null}
+          <p>Rôle dans le corpus : {person.roleCorpus}. Présence : {person.presenceCorpus.join(", ")}.</p>
+          {person.wikidataUrl && person.wikidataQid ? <p><External href={person.wikidataUrl}>Wikidata {person.wikidataQid}</External></p> : null}
+          {person.wikipediaUrl ? <p><External href={person.wikipediaUrl}>Wikipédia</External></p> : null}
         </div>
       </div>
-
-      <div className="prose">
-        <section aria-labelledby="resume">
-          <h2 id="resume">Résumé selon les fiches</h2>
-          {person.resume ? <p>{person.resume}</p> : <p className="empty">Pas de résumé dans cet instantané.</p>}
-        </section>
-        <section aria-labelledby="pensee">
-          <h2 id="pensee">Pensée selon Onfray</h2>
-          {person.penseeSelonOnfray ? <p>{person.penseeSelonOnfray}</p> : <p className="empty">Pas de développement dans cet instantané.</p>}
-        </section>
-        <section aria-labelledby="jugements">
-          <h2 id="jugements">Jugements d’Onfray</h2>
-          {person.jugements ? <p>{person.jugements}</p> : <p className="empty">Aucun jugement distinct n’est consigné dans cette fiche.</p>}
-        </section>
-        <section aria-labelledby="citations">
-          <h2 id="citations">Citations</h2>
-          {person.citations.length === 0 ? <p className="empty">Aucune citation dans cet instantané.</p> : null}
-          {person.citations.map((citation) => {
-            const minutage = formatMinutage(citation.minutage);
-            const secondes = formatSecondes(citation.secondes);
-            return (
-              <figure className="quote" key={`${citation.seanceId ?? citation.seance}-${citation.texte.slice(0, 24)}`}>
-                <blockquote>{citation.texte}</blockquote>
-                <figcaption>
-                  {citation.corpus ? `${citation.corpus} · ` : ""}
-                  {citation.ordre != null ? `ordre ${citation.ordre} · ` : ""}
-                  {citation.seance}
-                  {citation.notionUrl ? (
-                    <>
-                      {" · "}
-                      <External href={citation.notionUrl}>Notion</External>
-                    </>
-                  ) : null}
-                  {minutage ? ` · ${minutage}` : ""}
-                  {secondes ? ` (${secondes})` : ""}
-                  {citation.typologie ? ` · ${citation.typologie}` : ""}
-                  {minutage ? ". Pas de fichier audio sur ce site." : ""}
-                  {citation.formeAsr ? <span className="meta"> Forme ASR : « {citation.formeAsr} ».</span> : null}
-                  {citation.note ? <span className="meta"> {citation.note}</span> : null}
-                </figcaption>
-              </figure>
-            );
-          })}
-        </section>
-        <section aria-labelledby="seances">
-          <h2 id="seances">Rôle par séance</h2>
-          {person.rolesParSeance.length === 0 ? <p className="empty">Aucune séance détaillée dans cet instantané.</p> : null}
-          <ul className="plain-list">
-            {person.rolesParSeance.map((role) => (
-              <li key={role.seanceId}>
-                <strong>{role.role}</strong>
-                {" · "}
-                {role.corpus}
-                {role.ordre != null ? ` · ordre ${role.ordre}` : ""}
-                {" · "}
-                {role.titre}
-                {role.notionUrl ? (
-                  <>
-                    {" · "}
-                    <External href={role.notionUrl}>Notion</External>
-                  </>
-                ) : null}
-              </li>
-            ))}
-          </ul>
-        </section>
-        <section aria-labelledby="incertitudes">
-          <h2 id="incertitudes">Incertitudes</h2>
-          {person.incertitudes ? <p>{person.incertitudes}</p> : <p className="empty">Aucune incertitude consignée.</p>}
-        </section>
-        <section aria-labelledby="voisins">
-          <h2 id="voisins">Liens</h2>
-          <p className="meta">Mêmes codes que le graphe général : plein, tireté, pointillés gris.</p>
-          {related.length === 0 ? (
-            <p className="empty">Aucun lien publié depuis ou vers cette fiche.</p>
-          ) : (
-            <ForceGraph nodes={nodes} links={related} focusId={person.id} compact />
-          )}
-        </section>
-      </div>
+      <section>
+        <h2>Résumé selon les fiches</h2>
+        {person.resume ? <p>{person.resume}</p> : null}
+      </section>
+      <section>
+        <h2>Pensée selon Onfray</h2>
+        {person.penseeSelonOnfray ? <p>{person.penseeSelonOnfray}</p> : null}
+      </section>
+      <section>
+        <h2>Jugements d’Onfray</h2>
+        {person.jugements ? <p>{person.jugements}</p> : null}
+      </section>
+      <section>
+        <h2>Citations</h2>
+        {person.citations.map((citation) => {
+          const minutage = formatMinutage(citation.minutage);
+          const secondes = formatSecondes(citation.secondes);
+          const note = publicNote(citation.note);
+          return (
+            <figure className="quote" key={`${citation.seance}-${citation.texte.slice(0, 32)}`}>
+              <blockquote>{citation.texte}</blockquote>
+              <figcaption>
+                {citation.corpus ? `${citation.corpus} · ` : ""}
+                {citation.ordre != null ? `n° ${citation.ordre} · ` : ""}
+                {citation.seance}
+                {minutage ? ` · ${minutage}` : ""}
+                {secondes ? ` (${secondes})` : ""}
+                {note ? ` ${note}` : ""}
+              </figcaption>
+            </figure>
+          );
+        })}
+      </section>
+      <section>
+        <h2>Séances</h2>
+        <ul className="plain-list">
+          {person.rolesParSeance.map((role) => (
+            <li key={role.seanceId}>{role.role} · {role.corpus}{role.ordre != null ? ` · n° ${role.ordre}` : ""} · {role.titre}</li>
+          ))}
+        </ul>
+      </section>
+      <section>
+        <h2>Liens d’influence</h2>
+        {related.length === 0 ? <p className="empty">Aucun lien publié depuis ou vers cette fiche.</p> : (
+          <ForceGraph nodes={nodes} links={related} focusId={person.id} compact />
+        )}
+      </section>
     </article>
   );
+}
+
+export function anneeCourte(annee: number | null | undefined): string {
+  if (annee == null) return "";
+  return formatAnnee(annee);
 }

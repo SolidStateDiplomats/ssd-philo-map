@@ -87,7 +87,7 @@ test("un lien Onfray sans citation est refusé", () => {
     [person("a", "À revoir"), person("b", "À revoir")],
     [link({ id: "nu", de: "a", vers: "b", statut: "À revoir", typologie: "Onfray explicite" })],
   );
-  const broken = data.liens[0];
+  const broken = data.liens?.[0];
   assert.ok(broken);
   delete broken.citation;
   assert.throws(() => assertIntegrity(data), /citation/);

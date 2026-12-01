@@ -320,6 +320,7 @@ legend { padding: 0 0.3rem; color: var(--gold-deep); font-size: 0.82rem; letter-
   align-items: start;
   margin-top: 1.2rem;
 }
+.portrait-col { max-width: 18rem; }
 .portrait-frame {
   position: relative;
   aspect-ratio: 3 / 4;
@@ -368,11 +369,22 @@ figcaption { color: var(--muted); font-size: 0.88rem; margin-top: 0.4rem; }
 .note { color: var(--ink-soft); }
 .empty { color: var(--muted); }
 
+.map-layout { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(16rem, 22rem); gap: 0.9rem; align-items: start; }
+.map-frame { height: 520px; background: var(--stone); border: 1px solid var(--line); }
+.leaflet-container img { max-width: none; }
+.valeur { font-size: 0.78rem; letter-spacing: 0.04em; text-transform: uppercase; }
+.valeur-adhere { color: var(--olive); }
+.valeur-nuance { color: var(--gold-deep); }
+.valeur-critique { color: var(--terracotta-deep); }
+.matrix { overflow-x: auto; }
+.matrix table { border-collapse: collapse; min-width: 720px; }
+.matrix th, .matrix td { border: 1px solid var(--line); padding: 0.35rem 0.45rem; vertical-align: top; background: var(--marble); }
+.matrix th { font-weight: 600; }
 .chrono, .plain-list { padding-left: 1.1rem; }
 .chrono li, .plain-list li { margin: 0.25rem 0; }
 
 @media (max-width: 860px) {
-  .graph-layout, .identity { grid-template-columns: 1fr; }
+  .graph-layout, .identity, .map-layout { grid-template-columns: 1fr; }
   .site-header { padding-top: 0.7rem; }
 }
 

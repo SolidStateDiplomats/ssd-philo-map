@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.1.0",
+  "generatedFrom": "Export lecture seule des bases Philosophes, Idées, Positions, Citations, Liens d'influence, et catalogues de séances Contre-Histoire et Brève encyclopédie. Instantané schemaVersion 1.1.0, uniquement Statut = Validé, et seulement les fiches exploitables (refondues ou résumé non vide).",
+  "generatedAt": "2026-12-01T09:15:21+01:00",
+  "fixture": false,
+  "liens": [
+    {
+      "id": "lien-augustin-descartes-1401",
+      "de": "augustin",
+      "vers": "descartes",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "reprise de concept",
+        "procède de"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "le cogito de Descartes a beaucoup à voir avec le cogito d'Augustin",
+      "citation": "le cogito de Descartes a beaucoup à voir avec le cogito d'Augustin, ce qu'on dit rarement, « Je pense, virgule, je suis » nous dit Augustin, ça ressemble quand même assez étrangement au « Je pense, donc je suis ».",
+      "commentaire": "Séance 1401. Onfray rattache explicitement le cogito cartésien au cogito augustinien. Les deux fiches sont Validé.",
+      "seanceContreHistoire": {
+        "id": "ch-1401",
+        "titre": "Physiologie de la philosophie",
+        "ordre": 1401,
+        "volume": 14
+      },
+      "minutage": {
+        "debut": "36:17",
+        "fin": "36:23"
+      },
+      "secondes": {
+        "debut": 2177.0
+      }
+    },
+    {
+      "id": "lien-democrite-epicure-202",
+      "de": "democrite",
+      "vers": "epicure",
+      "typologie": "Onfray implicite (suggéré)",
+      "sousType": [
+        "lecteur"
+      ],
+      "confiance": "basse",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "peut lire / peut s'en inspirer",
+      "citation": "Épicure peut lire les travaux de Leucippe, il peut lire les travaux de Démocrite et il peut s'en inspirer.",
+      "commentaire": "Même passage que Leucippe → Épicure. Lien distinct du lien historique externe Wikidata Démocrite → Épicure.",
+      "seanceContreHistoire": {
+        "id": "ch-202",
+        "titre": "Une philosophie cochonne ？",
+        "ordre": 202,
+        "volume": 2
+      },
+      "minutage": {
+        "debut": "15:00",
+        "fin": "15:06"
+      },
+      "secondes": {
+        "debut": 900.442
+      }
+    },
+    {
+      "id": "lien-democrite-epicure-historique",
+      "de": "democrite",
+      "vers": "epicure",
+      "typologie": "Historique externe",
+      "sousType": [
+        "lecteur"
+      ],
+      "confiance": "moyenne",
+      "statut": "Validé",
+      "sourceDuFait": "Wikidata",
+      "marqueur": "Wikidata P737 (influencé par)",
+      "commentaire": "Q43216 (Épicure) est donné comme influencé par Q41980 (Démocrite), également par Aristippe de Cyrène (Q189506) et Pyrrhon d'Élis (Q192313). Consulté le 30 nov. 2026. Ligne distincte du lien Onfray implicite de la séance 202. Confiance moyenne : doxographie ancienne ; Onfray lui-même souligne qu'on ne peut pas savoir ce qu'Épicure doit précisément à Démocrite."
+    },
+    {
+      "id": "lien-descartes-spinoza-2605",
+      "de": "descartes",
+      "vers": "spinoza",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "lecteur",
+        "procède de"
+      ],
+      "confiance": "moyenne",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "néo-cartésien / part de Descartes",
+      "citation": "C'est un néo-cartésien Spinoza, c'est quelqu'un qui part de Descartes mais qui déborde de Spinoza.",
+      "commentaire": "Séance 2605, via la lecture de Robert Misrahi. Formulation un peu heurtée (« déborde de Spinoza ») conservée verbatim ; le cours pose Spinoza comme partant de Descartes et le débordant. Confiance moyenne. Minutage à aligner. Les deux fiches sont Validé.",
+      "seanceContreHistoire": {
+        "id": "ch-2605",
+        "titre": "Un château philosophique",
+        "ordre": 2605,
+        "volume": 26
+      }
+    },
+    {
+      "id": "lien-epicure-jeremy-bentham-205",
+      "de": "epicure",
+      "vers": "jeremy-bentham",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "enracinement"
+      ],
+      "confiance": "moyenne",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "s'enracine dans",
+      "citation": "l'utilitarisme anglo-saxon, Stuart Mill, Bentham, etc., s'enracine dans la pensée d'Épicure",
+      "commentaire": "Onfray cite Guyau (La morale d'Épicure et ses rapports avec les doctrines contemporaines), via Helvétius notamment.",
+      "seanceContreHistoire": {
+        "id": "ch-205",
+        "titre": "La philosophie du jardin",
+        "ordre": 205,
+        "volume": 2
+      },
+      "minutage": {
+        "debut": "53:53",
+        "fin": "54:00"
+      },
+      "secondes": {
+        "debut": 3233.373
+      }
+    },
+    {
+      "id": "lien-epicure-la-mettrie-112",
+      "de": "epicure",
+      "vers": "la-mettrie",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "lecteur"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "grands lecteurs d'Épicure",
+      "citation": "Si Spinoza procède de Montaigne, si L'Amétrie procède de Spinoza, ces trois-là sont des grands lecteurs d'Épicure.",
+      "commentaire": "Lecture revendiquée, même phrase que la chaîne Montaigne–Spinoza–La Mettrie.",
+      "seanceContreHistoire": {
+        "id": "ch-112",
+        "titre": "Les enjeux de l’épicurisme",
+        "ordre": 112,
+        "volume": 1
+      },
+      "minutage": {
+        "debut": "28:39",
+        "fin": "28:47"
+      },
+      "secondes": {
+        "debut": 1719.714
+      },
+      "formeAsr": "L'Amétrie"
+    },
+    {
+      "id": "lien-epicure-la-mettrie-707",
+      "de": "epicure",
+      "vers": "la-mettrie",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "tradition revendiquée"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "tradition philosophique qui est celle d'Épicure, de Montaigne et de Gassendi",
+      "citation": "au nom d'une autre tradition philosophique, qui est celle d'Épicure, de Montaigne et de Gassendi, contre les idées de Platon",
+      "commentaire": "Tradition revendiquée dans la séance consacrée à La Mettrie. Ligne distincte de celle de 112 (lecteurs).",
+      "seanceContreHistoire": {
+        "id": "ch-707",
+        "titre": "La Mettrie alias Monsieur Machine",
+        "ordre": 707,
+        "volume": 7
+      },
+      "minutage": {
+        "debut": "25:57",
+        "fin": "26:02"
+      },
+      "secondes": {
+        "debut": 1557.327
+      }
+    },
+    {
+      "id": "lien-epicure-lucrece-204",
+      "de": "epicure",
+      "vers": "lucrece",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "disciple",
+        "procède de"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "disciple d'un disciple d'Épicure / prototype de l'épicurien romain",
+      "citation": "n'étaient pas des disciples d'Épicure, mais disciples d'un disciple d'Épicure qui était Lucrèce. Et Lucrèce, c'est le prototype de l'épicurien romain.",
+      "commentaire": "Séance ENCY 204 (Cosmos). Onfray fait de Lucrèce le disciple d’un disciple d’Épicure et le prototype de l’épicurien romain. Séance 208 (Divin Lucrèce !) développe le même fil. Les deux fiches sont Validé.",
+      "seanceContreHistoire": {
+        "id": "enc-204",
+        "titre": "Le surgissement des animaux non humains - Questions du public",
+        "ordre": 204,
+        "volume": 2
+      },
+      "minutage": {
+        "debut": "8:48",
+        "fin": "8:55"
+      },
+      "secondes": {
+        "debut": 528.708
+      }
+    },
+    {
+      "id": "lien-epicure-montaigne-112",
+      "de": "epicure",
+      "vers": "montaigne",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "lecteur"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "grands lecteurs d'Épicure",
+      "citation": "Si Spinoza procède de Montaigne, si L'Amétrie procède de Spinoza, ces trois-là sont des grands lecteurs d'Épicure.",
+      "commentaire": "Onfray ajoute qu'il y a des preuves chez Montaigne.",
+      "seanceContreHistoire": {
+        "id": "ch-112",
+        "titre": "Les enjeux de l’épicurisme",
+        "ordre": 112,
+        "volume": 1
+      },
+      "minutage": {
+        "debut": "28:39",
+        "fin": "28:47"
+      },
+      "secondes": {
+        "debut": 1719.714
+      }
+    },
+    {
+      "id": "lien-epicure-nietzsche-1210",
+      "de": "epicure",
+      "vers": "nietzsche",
+      "typologie": "Onfray implicite (suggéré)",
+      "sousType": [
+        "autre"
+      ],
+      "confiance": "moyenne",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "est utile pour comprendre la perspective de Nietzsche",
+      "citation": "le cours que nous avions jadis fait sur Épicure est utile pour comprendre la perspective de Nietzsche",
+      "commentaire": "Rapprochement de programme d'Onfray, pas une filiation d'archive. Relancé par les titres et thèmes des séances 1405 et 1408.",
+      "seanceContreHistoire": {
+        "id": "ch-1210",
+        "titre": "Vers Nietzsche",
+        "ordre": 1210,
+        "volume": 12
+      },
+      "minutage": {
+        "debut": "0:55",
+        "fin": "1:01"
+      },
+      "secondes": {
+        "debut": 55.252
+      }
+    },
+    {
+      "id": "lien-epicure-schopenhauer-1201",
+      "de": "epicure",
+      "vers": "schopenhauer",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "reprise de concept",
+        "enracinement"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "thèse que […] on a déjà rencontré chez Épicure",
+      "citation": "le bonheur existe négativement et c'est une thèse que souvenez-vous on a déjà rencontré chez Épicure",
+      "commentaire": "Séance 1201. Onfray rattache explicitement la thèse schopenhauerienne du bonheur négatif à Épicure. Les deux fiches sont Validé.",
+      "seanceContreHistoire": {
+        "id": "ch-1201",
+        "titre": "Une ontologie noire",
+        "ordre": 1201,
+        "volume": 12
+      },
+      "minutage": {
+        "debut": "9:50",
+        "fin": "9:55"
+      },
+      "secondes": {
+        "debut": 590.277
+      }
+    },
+    {
+      "id": "lien-epicure-spinoza-112",
+      "de": "epicure",
+      "vers": "spinoza",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "lecteur"
+      ],
+      "confiance": "moyenne",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "grands lecteurs d'Épicure",
+      "citation": "Si Spinoza procède de Montaigne, si L'Amétrie procède de Spinoza, ces trois-là sont des grands lecteurs d'Épicure.",
+      "commentaire": "Onfray dit dans la même phrase qu'ils sont de grands lecteurs, mais précise ensuite que le nom d'Épicure n'apparaît pas chez Spinoza et que l'épicurisme y est « latent ». Preuve à montrer, selon lui.",
+      "seanceContreHistoire": {
+        "id": "ch-112",
+        "titre": "Les enjeux de l’épicurisme",
+        "ordre": 112,
+        "volume": 1
+      },
+      "minutage": {
+        "debut": "28:39",
+        "fin": "28:47"
+      },
+      "secondes": {
+        "debut": 1719.714
+      }
+    },
+    {
+      "id": "lien-freud-wilhelm-reich-1711",
+      "de": "freud",
+      "vers": "wilhelm-reich",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "lecteur",
+        "procède de"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "Freudisme hérétique / Reich quitte Freud / Sexpol",
+      "citation": "Reich quitte Freud, il part pour Berlin, et là il crée Sexpol",
+      "commentaire": "Séance 1711 (49:26–49:30). Filiation puis rupture : Reich procède de Freud (« Freudisme hérétique », vol. 17 / séance 1707) puis le quitte pour fonder Sexpol à Berlin. Les deux fiches sont Validé.",
+      "seanceContreHistoire": {
+        "id": "ch-1711",
+        "titre": "Une politique de la libido",
+        "ordre": 1711,
+        "volume": 17
+      },
+      "minutage": {
+        "debut": "49:26",
+        "fin": "49:30"
+      },
+      "secondes": {
+        "debut": 2966.613
+      }
+    },
+    {
+      "id": "lien-hegel-epicure-2106",
+      "de": "hegel",
+      "vers": "epicure",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "contre-modèle"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "citation": "Épicure est impossible à intégrer dans le schéma hegelien de la réalisation de l'histoire",
+      "commentaire": "Séance 2106. Minutage à aligner (JSON STT par morceaux, vol. 21). Le système hégélien, selon Onfray, exclut Épicure (et Aristippe) comme « immoralistes ».",
+      "seanceContreHistoire": {
+        "id": "ch-2106",
+        "titre": "Marcuse et l'hédonisme marxiste",
+        "ordre": 2106,
+        "volume": 21
+      }
+    },
+    {
+      "id": "lien-hegel-marx-2106",
+      "de": "hegel",
+      "vers": "marx",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "disciple",
+        "procède de"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "citation": "Marx lui-même aura été un hégélien, hégélien de gauche.",
+      "commentaire": "Séance 2106 (Marcuse et l'hédonisme marxiste). Minutage à aligner (JSON STT par morceaux, vol. 21). Les Manuscrits de 1844 sont aussi dits néo-hégéliens dans la même séance.",
+      "seanceContreHistoire": {
+        "id": "ch-2106",
+        "titre": "Marcuse et l'hédonisme marxiste",
+        "ordre": 2106,
+        "volume": 21
+      }
+    },
+    {
+      "id": "lien-heidegger-descartes-1904",
+      "de": "heidegger",
+      "vers": "descartes",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "contre-modèle"
+      ],
+      "confiance": "moyenne",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "comme si Descartes n'avait pas existé",
+      "citation": "ces deux penseurs-là, ces deux pensées-là, proposent une vision du monde qui est une vision du monde qui fait comme si Descartes n'avait pas existé.",
+      "commentaire": "Séance 1904. Onfray expose la thèse de Politzer : Heidegger (et Freud) penseraient après Descartes comme avant lui, « comme si Descartes n'avait pas existé ». Confiance moyenne (cadre rapporté via Politzer). Minutage à aligner (JSON par morceaux). Les deux fiches sont Validé.",
+      "seanceContreHistoire": {
+        "id": "ch-1904",
+        "titre": "Deux obscurantismes du XXe siècle",
+        "ordre": 1904,
+        "volume": 19
+      }
+    },
+    {
+      "id": "lien-heidegger-sartre-2007",
+      "de": "heidegger",
+      "vers": "sartre",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "lecteur"
+      ],
+      "confiance": "moyenne",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "citation": "Sartre, c'est un La Rochefoucauld ou un Chamfort qui aurait lu Heidegger.",
+      "commentaire": "Séance 2007. Minutage à aligner (JSON STT par morceaux, vol. 20). Formule de style plus que démonstration développée : confiance moyenne.",
+      "seanceContreHistoire": {
+        "id": "ch-2007",
+        "titre": "Une passionaria de l'existentialisme",
+        "ordre": 2007,
+        "volume": 20
+      }
+    },
+    {
+      "id": "lien-helvetius-jeremy-bentham-801",
+      "de": "helvetius",
+      "vers": "jeremy-bentham",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "reprise de concept"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "cette pensée-là, elle est déjà chez Helvétius",
+      "citation": "toute politique digne de ce nom doit viser le bonheur du plus grand nombre, le plus grand bonheur du plus grand nombre. C'est la formule qu'on retrouvera très précisément sous la plume de Jeremy Bentham et Stuart Mill […] cette pensée-là, elle est déjà chez Helvétius.",
+      "commentaire": "Séance 801. Onfray présente la formule utilitariste comme déjà présente chez Helvétius, avant Bentham et Mill. Les deux fiches sont Validé.",
+      "seanceContreHistoire": {
+        "id": "ch-801",
+        "titre": "Helvétius, percepteur gauchiste",
+        "ordre": 801,
+        "volume": 8
+      },
+      "minutage": {
+        "debut": "14:56",
+        "fin": "15:18"
+      },
+      "secondes": {
+        "debut": 896.0
+      }
+    },
+    {
+      "id": "lien-helvetius-kant-802",
+      "de": "helvetius",
+      "vers": "kant",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "contre-modèle",
+        "polémique"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "ne le croit pas / utilitarisme anti-kantien",
+      "citation": "Kant pense que la pureté est possible, qu'il faut faire le bien pour faire le bien, parce que c'est le bien, Helvétius ne le croit pas.",
+      "commentaire": "Séance 802, « L’utilitarisme anti-kantien ». Lien attesté verbatim. Statut « À revoir » : la fiche Helvétius n’est pas encore remplie/validée (lot 1 restant).",
+      "seanceContreHistoire": {
+        "id": "ch-802",
+        "titre": "L’utilitarisme anti-kantien",
+        "ordre": 802,
+        "volume": 8
+      },
+      "minutage": {
+        "debut": "38:52",
+        "fin": "38:59"
+      },
+      "secondes": {
+        "debut": 2332.041
+      }
+    },
+    {
+      "id": "lien-kant-schopenhauer-1110",
+      "de": "kant",
+      "vers": "schopenhauer",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "lecteur",
+        "contre-modèle"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "alternative au kantisme / se réclame du kantisme",
+      "citation": "la pensée de Schopenhauer est une alternative au kantisme, même s'il se réclame du kantisme.",
+      "commentaire": "Séance 1110. Schopenhauer se réclame de Kant tout en offrant une alternative. Les deux fiches sont Validé.",
+      "seanceContreHistoire": {
+        "id": "ch-1110",
+        "titre": "Schopenhauer, construction d'un pessimiste",
+        "ordre": 1110,
+        "volume": 11
+      },
+      "minutage": {
+        "debut": "14:36",
+        "fin": "14:41"
+      },
+      "secondes": {
+        "debut": 876.665
+      }
+    },
+    {
+      "id": "lien-montaigne-la-mettrie-707",
+      "de": "montaigne",
+      "vers": "la-mettrie",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "tradition revendiquée"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "tradition philosophique qui est celle d'Épicure, de Montaigne et de Gassendi",
+      "citation": "au nom d'une autre tradition philosophique, qui est celle d'Épicure, de Montaigne et de Gassendi, contre les idées de Platon",
+      "seanceContreHistoire": {
+        "id": "ch-707",
+        "titre": "La Mettrie alias Monsieur Machine",
+        "ordre": 707,
+        "volume": 7
+      },
+      "minutage": {
+        "debut": "25:57",
+        "fin": "26:02"
+      },
+      "secondes": {
+        "debut": 1557.327
+      }
+    },
+    {
+      "id": "lien-montaigne-schopenhauer-1204",
+      "de": "montaigne",
+      "vers": "schopenhauer",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "enracinement",
+        "procède de"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "inscrire […] dans un lignage qui est celui de Montaigne",
+      "citation": "il est à inscrire, Schopenhauer, dans un lignage qui est celui de Montaigne, qui est celui de Nietzsche un petit peu plus tard.",
+      "commentaire": "Séance 1204. ASR : petite pause après « lignage ». Les deux fiches sont Validé.",
+      "seanceContreHistoire": {
+        "id": "ch-1204",
+        "titre": "L’optimisme du pessimiste",
+        "ordre": 1204,
+        "volume": 12
+      },
+      "minutage": {
+        "debut": "26:30",
+        "fin": "26:35"
+      },
+      "secondes": {
+        "debut": 1590.455
+      }
+    },
+    {
+      "id": "lien-montaigne-spinoza-112",
+      "de": "montaigne",
+      "vers": "spinoza",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "procède de"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "procède de",
+      "citation": "Si Spinoza procède de Montaigne, si L'Amétrie procède de Spinoza, ces trois-là sont des grands lecteurs d'Épicure.",
+      "commentaire": "Énoncé dirigé dans la séance 112.",
+      "seanceContreHistoire": {
+        "id": "ch-112",
+        "titre": "Les enjeux de l’épicurisme",
+        "ordre": 112,
+        "volume": 1
+      },
+      "minutage": {
+        "debut": "28:39",
+        "fin": "28:47"
+      },
+      "secondes": {
+        "debut": 1719.714
+      }
+    },
+    {
+      "id": "lien-nietzsche-albert-camus-2001",
+      "de": "nietzsche",
+      "vers": "albert-camus",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "lecteur"
+      ],
+      "confiance": "moyenne",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "nietzschéen de gauche",
+      "citation": "Je pose cette hypothèse, je vais tâcher de vérifier avec vous, que Camus était un nietzschéen de gauche.",
+      "commentaire": "Séance 2001, « Un nietzschéen de gauche ». Onfray pose l’hypothèse et la développe dans le volume. Confiance moyenne : formulation hypothétique (« je pose cette hypothèse »), mais le lien est explicite. Minutage à aligner (JSON STT par morceaux, vol. 20). Les deux fiches sont Validé.",
+      "seanceContreHistoire": {
+        "id": "ch-2001",
+        "titre": "Un nietzschéen de gauche",
+        "ordre": 2001,
+        "volume": 20
+      }
+    },
+    {
+      "id": "lien-nietzsche-freud-1804",
+      "de": "nietzsche",
+      "vers": "freud",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "reprise de concept"
+      ],
+      "confiance": "moyenne",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "citation": "Cette idée n'est pas de Freud, c'est une idée de Nietzsche.",
+      "commentaire": "Séance 1804. Onfray attribue à Nietzsche une idée que l'on croit souvent freudienne ; Nietzsche est aussi l'exergue de l'année Freud (1501). Confiance moyenne : le propos vise une idée précise, non toute l'œuvre de Freud.",
+      "seanceContreHistoire": {
+        "id": "ch-1804",
+        "titre": "Psychopathologie de Sigmund Freud",
+        "ordre": 1804,
+        "volume": 18
+      },
+      "minutage": {
+        "debut": "4:01",
+        "fin": "4:04"
+      },
+      "secondes": {
+        "debut": 242.0
+      }
+    },
+    {
+      "id": "lien-nietzsche-gilles-deleuze-1408",
+      "de": "nietzsche",
+      "vers": "gilles-deleuze",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "lecteur"
+      ],
+      "confiance": "moyenne",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "lecture de l'éternel retour / Nietzsche revu et corrigé / nietzschéogochisme",
+      "citation": "Petit intermède, contre Gilles Deleuze, qui a proposé une lecture de l'éternel retour qui me semble-t-il est fautive",
+      "commentaire": "Séance 1408 (alignée). Onfray critique la lecture deleuzienne de l'éternel retour, ce qui atteste néanmoins Deleuze comme lecteur de Nietzsche (« Nietzsche revu et corrigé », 44:23). En 2011 : « Deleuze, c'est une espèce de nietzschéogochisme de 68 » (à aligner). Confiance moyenne. Les deux fiches sont Validé.",
+      "seanceContreHistoire": {
+        "id": "ch-1408",
+        "titre": "Le tétrapharmakon nietzschéen",
+        "ordre": 1408,
+        "volume": 14
+      },
+      "minutage": {
+        "debut": "41:52",
+        "fin": "41:57"
+      },
+      "secondes": {
+        "debut": 2512.927
+      }
+    },
+    {
+      "id": "lien-platon-democrite-104",
+      "de": "platon",
+      "vers": "democrite",
+      "typologie": "Onfray implicite (suggéré)",
+      "sousType": [
+        "contre-modèle"
+      ],
+      "confiance": "moyenne",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "couple / opposition",
+      "citation": "couple Platon-Démocrite, de cette opposition entre le matérialisme et l'idéalisme",
+      "commentaire": "Opposition structurante du cours, pas une filiation. La fiche porte aussi « aumônisme » (probablement monisme).",
+      "seanceContreHistoire": {
+        "id": "ch-104",
+        "titre": "Démocrite et le corps eudémoniste",
+        "ordre": 104,
+        "volume": 1
+      },
+      "minutage": {
+        "debut": "49:02",
+        "fin": "49:07"
+      },
+      "secondes": {
+        "debut": 2942.155
+      }
+    },
+    {
+      "id": "lien-platon-la-mettrie-707",
+      "de": "platon",
+      "vers": "la-mettrie",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "contre-modèle",
+        "polémique"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "contre les idées de Platon",
+      "citation": "au nom d'une autre tradition philosophique, qui est celle d'Épicure, de Montaigne et de Gassendi, contre les idées de Platon",
+      "commentaire": "Opposition / contre-modèle, pas une filiation.",
+      "seanceContreHistoire": {
+        "id": "ch-707",
+        "titre": "La Mettrie alias Monsieur Machine",
+        "ordre": 707,
+        "volume": 7
+      },
+      "minutage": {
+        "debut": "25:57",
+        "fin": "26:02"
+      },
+      "secondes": {
+        "debut": 1557.327
+      }
+    },
+    {
+      "id": "lien-proudhon-albert-camus-2003",
+      "de": "proudhon",
+      "vers": "albert-camus",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "lecteur",
+        "reprise de concept"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "défend les thèses de Proudhon",
+      "citation": "défend les thèses de Proudhon",
+      "commentaire": "Séance 2003, « Un socialisme libertaire ». Onfray refuse de faire de Camus un simple social-démocrate et rappelle qu’il « défend les thèses de Proudhon » (ASR : « Baconine » pour Bakounine dans le même passage). Minutage à aligner (JSON STT par morceaux, vol. 20). Les deux fiches sont Validé.",
+      "seanceContreHistoire": {
+        "id": "ch-2003",
+        "titre": "Un socialisme libertaire",
+        "ordre": 2003,
+        "volume": 20
+      }
+    },
+    {
+      "id": "lien-sartre-albert-camus-1910",
+      "de": "sartre",
+      "vers": "albert-camus",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "polémique",
+        "contre-modèle"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "citation": "la haine de Sartre à l'endroit de Camus",
+      "commentaire": "Séance 1910 (Camus, l'anti-Sartre). Minutage à aligner (JSON STT par morceaux, vol. 19). Onfray fait de Sartre l'anti-modèle de Camus, avec une hypothèse biographique sur cette haine.",
+      "seanceContreHistoire": {
+        "id": "ch-1910",
+        "titre": "Camus, l'anti-Sartre",
+        "ordre": 1910,
+        "volume": 19
+      }
+    },
+    {
+      "id": "lien-sartre-simone-de-beauvoir-2005",
+      "de": "sartre",
+      "vers": "simone-de-beauvoir",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "contre-modèle"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "sous la coupe de Jean-Paul Sartre / amours nécessaires et contingentes",
+      "citation": "On verra comment elle est vraiment, cette féministe, sous la coupe de Jean-Paul Sartre.",
+      "commentaire": "Séance 2005. Onfray lit Beauvoir comme prise dans le pacte sartrien des amours nécessaires et contingentes. Minutage à aligner (JSON STT par morceaux, vol. 20). Les deux fiches sont Validé.",
+      "seanceContreHistoire": {
+        "id": "ch-2005",
+        "titre": "Beauvoir nécessaire et contingente",
+        "ordre": 2005,
+        "volume": 20
+      }
+    },
+    {
+      "id": "lien-schopenhauer-hegel-1202",
+      "de": "schopenhauer",
+      "vers": "hegel",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "polémique",
+        "contre-modèle"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "citation": "Hegel, c'est essentiellement ça, nous dira Schopenhauer, c'est un chrétien qui nous cache qu'il l'est",
+      "commentaire": "Séance 1202. Onfray rapporte et utilise le réquisitoire de Schopenhauer contre Hegel et la « philosophie des professeurs ». Les formules les plus insultantes sont de Schopenhauer, non d'Onfray en son nom propre.",
+      "seanceContreHistoire": {
+        "id": "ch-1202",
+        "titre": "Contre la philosophie des professeurs",
+        "ordre": 1202,
+        "volume": 12
+      },
+      "minutage": {
+        "debut": "10:41",
+        "fin": "10:45"
+      },
+      "secondes": {
+        "debut": 641.0
+      }
+    },
+    {
+      "id": "lien-schopenhauer-nietzsche-1201",
+      "de": "schopenhauer",
+      "vers": "nietzsche",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "lecteur",
+        "procède de"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "Schopenhauer éducateur / tout ce qu'il doit à Schopenhauer",
+      "citation": "une considération inactuelle est consacrée à Schopenhauer éducateur, c'est le titre de son texte. Et il dit tout ce qu'il doit à Schopenhauer.",
+      "commentaire": "Séance 1201 (relance en 1204 : lignage Montaigne–Schopenhauer–Nietzsche). Onfray rappelle que Nietzsche écrit Schopenhauer éducateur, puis qu’il le « brûle » plus tard. Les deux fiches sont Validé.",
+      "seanceContreHistoire": {
+        "id": "ch-1201",
+        "titre": "Une ontologie noire",
+        "ordre": 1201,
+        "volume": 12
+      },
+      "minutage": {
+        "debut": "5:18",
+        "fin": "5:25"
+      },
+      "secondes": {
+        "debut": 318.053
+      }
+    },
+    {
+      "id": "lien-spinoza-la-mettrie-112",
+      "de": "spinoza",
+      "vers": "la-mettrie",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "procède de"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "procède de",
+      "citation": "Si Spinoza procède de Montaigne, si L'Amétrie procède de Spinoza, ces trois-là sont des grands lecteurs d'Épicure.",
+      "commentaire": "Graphie L'Amétrie dans la fiche 112.",
+      "seanceContreHistoire": {
+        "id": "ch-112",
+        "titre": "Les enjeux de l’épicurisme",
+        "ordre": 112,
+        "volume": 1
+      },
+      "minutage": {
+        "debut": "28:39",
+        "fin": "28:47"
+      },
+      "secondes": {
+        "debut": 1719.714
+      },
+      "formeAsr": "L'Amétrie"
+    }
+  ]
+}

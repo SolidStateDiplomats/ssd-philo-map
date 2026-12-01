@@ -70,7 +70,7 @@ export function toGraph(philosophes: Philosophe[], liens: Lien[], seances: Seanc
       confiance: link.confiance,
       citation: link.citation,
       seanceTitre: ref?.titre,
-      seanceUrl: ref?.notionUrl,
+      seanceUrl: undefined,
       corpus,
       ordre: ref?.ordre,
       volume: ref?.volume ?? seance?.volume,
