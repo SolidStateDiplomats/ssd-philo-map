@@ -1,3 +1,4 @@
+import { Apparitions } from "@/components/Apparitions";
 import { External } from "@/components/External";
 import { ForceGraph } from "@/components/ForceGraph";
 import { Portrait } from "@/components/Portrait";
@@ -62,6 +63,7 @@ function Refondu({ person }: { person: Philosophe }) {
         </p>
         {person.paysPrincipal ? <p>{person.paysPrincipal}</p> : null}
         <p>{formatLife(person)}</p>
+        <Apparitions kind="philosophe" id={person.id} />
         {person.wikidataUrl || person.wikipediaUrl ? (
           <p>
             {person.wikidataUrl && person.wikidataQid ? <External href={person.wikidataUrl}>Wikidata {person.wikidataQid}</External> : null}
@@ -182,6 +184,7 @@ function Classique({ person }: { person: Philosophe }) {
         <Portrait nom={person.nom} portrait={person.portrait} priority />
         <div>
           <p>{formatLife(person)}{lieux ? ` · ${lieux}` : ""}</p>
+          <Apparitions kind="philosophe" id={person.id} />
           {person.ecole.length > 0 ? <p>{person.ecole.join(", ")}</p> : null}
           {person.variantes.length > 0 ? <p>Graphies : {person.variantes.join(", ")}.</p> : null}
           <p>Rôle dans le corpus : {person.roleCorpus}. Présence : {person.presenceCorpus.join(", ")}.</p>

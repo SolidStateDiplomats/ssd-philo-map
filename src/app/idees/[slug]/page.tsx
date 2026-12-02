@@ -1,3 +1,4 @@
+import { Apparitions } from "@/components/Apparitions";
 import { findIdee, getCorpus } from "@/lib/corpus";
 import { formatAnnee } from "@/lib/format";
 import { maniereLabel, roleLabel, valeurLabel } from "@/lib/labels";
@@ -39,6 +40,7 @@ export default async function IdeePage({ params }: PageProps) {
         <h1>{idee.nom}</h1>
         {idee.domaines && idee.domaines.length > 0 ? <p>{idee.domaines.join(", ")}</p> : null}
         {idee.premiereApparition != null ? <p>Première apparition : {formatAnnee(idee.premiereApparition)}</p> : null}
+        <Apparitions kind="idee" id={idee.id} />
       </header>
       <section>
         <h2>Définition selon Onfray</h2>

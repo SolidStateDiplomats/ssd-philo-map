@@ -8,17 +8,20 @@
   "scripts": {
     "dev": "next dev",
     "dev:fixture": "PHILO_FIXTURE=1 next dev",
-    "prebuild": "tsx scripts/validate-philo.ts",
+    "prebuild": "tsx scripts/validate-philo.ts && tsx scripts/check-scenes.ts",
     "build": "next build",
     "postbuild": "tsx scripts/check-public.ts",
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "next typegen && tsc --noEmit",
-    "validate": "tsx scripts/validate-philo.ts",
+    "validate": "tsx scripts/validate-philo.ts && tsx scripts/check-scenes.ts",
+    "scenes": "python3 scripts/snapshot/generate_scenes.py --manques scripts/snapshot/manques_pour_saga.md",
     "test": "tsx --test src/lib/*.test.ts"
   },
   "dependencies": {
     "@fontsource/cormorant-garamond": "^5.2.8",
+    "@fontsource/fraunces": "^5.3.0",
+    "@fontsource/literata": "^5.3.0",
     "@fontsource/source-sans-3": "^5.2.8",
     "ajv": "^8.17.1",
     "ajv-formats": "^3.0.1",

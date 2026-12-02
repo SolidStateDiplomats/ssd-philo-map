@@ -55,6 +55,10 @@ Publication : philosophe **Validé**. Lien publié seulement si le lien **et** l
 
 Lier le dépôt à Vercel. Le framework Next.js est détecté : aucune configuration à ajouter. `PREVIEW_ALL` est facultative. Les polices (Cormorant Garamond, Source Sans 3) sont dans les paquets npm, pas chargées depuis un CDN au build.
 
+## Odyssée
+
+L’accueil est la porte du voyage : la première scène, ou la reprise de la scène en cours. Le fil reste sur `/odyssee` et `/odyssee/[id]`. Frise, carte, idées et influences s’ouvrent depuis la navigation et les portes latérales. Le mode d’emploi est [`scripts/snapshot/ODYSSEE.md`](scripts/snapshot/ODYSSEE.md). Ajouter une scène : déposer les sources, puis `npm run scenes`. Le site se reconstruit depuis `data/scenes.json`. Les images sont dans `public/scenes/<id>/`.
+
 ## CI
 
-`.github/workflows/ci.yml` enchaîne validation du JSON, tests, lint, typecheck et build.
+`.github/workflows/ci.yml` enchaîne validation du JSON, contrôle des scènes (schéma, absence d’URL et de minutage, contrastes, images sous 300 Ko, identifiants publiés), tests, lint, typecheck et build.

@@ -1,0 +1,33 @@
+{
+  "numero": 1,
+  "titre": "Archéologie de la philosophie antique",
+  "statut": "Publiée",
+  "volume_ch": 1,
+  "seance_titre": "Archéologie de la philosophie antique",
+  "philosophes_phares": [
+    "Platon",
+    "Démocrite",
+    "Pierre Hadot"
+  ],
+  "autres_philosophes": [
+    "Hegel",
+    "Socrate",
+    "Diogène Laërce",
+    "Nietzsche",
+    "Épicure",
+    "Leucippe",
+    "Aristote",
+    "Aristippe de Cyrène",
+    "Antiphon",
+    "Pythagore",
+    "Parménide"
+  ],
+  "idees": [
+    "Idéalisme",
+    "Atomisme",
+    "Vie philosophique",
+    "Matérialisme",
+    "Arrière-mondes",
+    "Jardin"
+  ]
+}

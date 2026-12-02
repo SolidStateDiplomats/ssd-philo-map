@@ -1,0 +1,41 @@
+{
+  "_aide": "Copier en scene_NNN.json. derive=true tant que la valeur vient de Phi-Chronos ; Saga la remplace, puis derive=false. Retirer ce champ _aide.",
+  "derive": {
+    "epoque": true,
+    "region": true,
+    "ambiance": true,
+    "palette": true,
+    "image": true
+  },
+  "epoque": {
+    "libelle": "…",
+    "anneeDebut": -500,
+    "anneeFin": -400
+  },
+  "region": {
+    "nom": "…",
+    "pays": "…",
+    "lieu": "…",
+    "lat": 0.0,
+    "lon": 0.0
+  },
+  "ambiance": "Une à deux phrases : lumière, matière, saison, gestes (sert aussi de base au prompt d'image).",
+  "palette": {
+    "mode": "clair",
+    "fond": "#F5EEDC",
+    "fondSecondaire": "#EAF2F0",
+    "texte": "#12304A",
+    "texteDiscret": "#3E5A70",
+    "accent": "#0B7A99",
+    "accent2": "#B87A0A",
+    "ciel": [
+      "#BFE3EE",
+      "#F5EEDC"
+    ]
+  },
+  "image": {
+    "statut": "a_generer",
+    "prompt": "Prompt directeur de la scène (style, sujet, palette), sans texte ni visage réaliste.",
+    "alt": "Description accessible de l'image (≥ 10 caractères)."
+  }
+}

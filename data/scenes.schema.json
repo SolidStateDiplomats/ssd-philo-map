@@ -1,0 +1,238 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Données data/scenes.json (contrat 1.2.0, Odyssée des scènes)",
+  "description": "Scènes publiées (Fiches découvertes, statut Publiée). Jamais éditées à la main : produites par scripts/snapshot/generate_scenes.py. Aucune URL ni mention de l'espace de travail, aucun minutage, aucune durée de lecture, aucune source visible. Les champs marqués dans `derive` sont déduits du texte par Phi-Chronos et remplaçables par Phi-Saga.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "generatedFrom", "generatedAt", "scenes", "index"],
+  "properties": {
+    "schemaVersion": { "const": "1.2.0" },
+    "generatedFrom": { "type": "string", "minLength": 1 },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "fixture": { "type": "boolean" },
+    "scenes": { "type": "array", "items": { "$ref": "#/$defs/scene" } },
+    "index": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["philosophes", "idees"],
+      "description": "Retour vers les scènes : pour chaque philosophe ou idée publié, les identifiants de scènes (par ordre du fil) qui le traitent.",
+      "properties": {
+        "philosophes": { "type": "object", "additionalProperties": { "type": "array", "items": { "type": "string" } } },
+        "idees": { "type": "object", "additionalProperties": { "type": "array", "items": { "type": "string" } } }
+      }
+    }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "segment": {
+      "oneOf": [
+        { "type": "object", "additionalProperties": false, "required": ["type", "texte"],
+          "properties": { "type": { "const": "texte" }, "texte": { "type": "string", "minLength": 1 } } },
+        { "type": "object", "additionalProperties": false, "required": ["type", "texte"],
+          "properties": { "type": { "const": "italique" }, "texte": { "type": "string", "minLength": 1 } } },
+        { "type": "object", "additionalProperties": false, "required": ["type", "texte", "libelle", "id", "cliquable"],
+          "description": "Philosophe cité. Cliquable seulement s'il est publié (id non nul).",
+          "properties": {
+            "type": { "const": "philosophe" },
+            "texte": { "type": "string", "minLength": 1 },
+            "libelle": { "type": "string", "minLength": 1 },
+            "id": { "oneOf": [ { "$ref": "#/$defs/id" }, { "type": "null" } ] },
+            "cliquable": { "type": "boolean" }
+          } }
+      ]
+    },
+    "bloc": {
+      "oneOf": [
+        { "type": "object", "additionalProperties": false, "required": ["type", "texte", "role"],
+          "properties": {
+            "type": { "const": "intertitre" },
+            "texte": { "type": "string", "minLength": 1 },
+            "role": { "enum": ["corps", "voix", "reste"] }
+          } },
+        { "type": "object", "additionalProperties": false, "required": ["type", "texte", "segments"],
+          "properties": {
+            "type": { "const": "paragraphe" },
+            "texte": { "type": "string", "minLength": 1 },
+            "segments": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/segment" } }
+          } },
+        { "type": "object", "additionalProperties": false, "required": ["type", "paragraphes"],
+          "description": "Citation d'Onfray, verbatim, sans source ni minutage affichés.",
+          "properties": {
+            "type": { "const": "citation" },
+            "paragraphes": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } }
+          } },
+        { "type": "object", "additionalProperties": false, "required": ["type", "pistes"],
+          "properties": {
+            "type": { "const": "portes" },
+            "pistes": {
+              "type": "array", "minItems": 1,
+              "items": {
+                "type": "object", "additionalProperties": false,
+                "required": ["texte", "segments", "philosopheIds", "ideeIds"],
+                "properties": {
+                  "texte": { "type": "string", "minLength": 1 },
+                  "segments": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/segment" } },
+                  "philosopheIds": { "type": "array", "items": { "$ref": "#/$defs/id" } },
+                  "ideeIds": { "type": "array", "items": { "$ref": "#/$defs/id" } }
+                }
+              }
+            }
+          } }
+      ]
+    },
+    "couleur": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+    "plan": {
+      "type": "object", "additionalProperties": false,
+      "required": ["role", "fichier", "largeur", "hauteur", "transparent", "prompt"],
+      "properties": {
+        "role": { "enum": ["fond", "milieu", "premierPlan"] },
+        "fichier": { "type": "string", "pattern": "^scenes/[a-z0-9-]+/[a-z0-9-]+\\.webp$" },
+        "largeur": { "type": "integer", "minimum": 1 },
+        "hauteur": { "type": "integer", "minimum": 1 },
+        "transparent": { "type": "boolean" },
+        "vitesse": { "type": "number", "minimum": 0, "maximum": 1, "description": "Facteur de défilement parallax (0 = fixe, 1 = vitesse de la page)." },
+        "prompt": { "type": "string", "minLength": 10 }
+      }
+    },
+    "fichierImage": {
+      "type": "object", "additionalProperties": false,
+      "required": ["fichier", "largeur", "hauteur"],
+      "properties": {
+        "fichier": { "type": "string", "pattern": "^scenes/[a-z0-9-]+/[a-z0-9-]+\\.webp$" },
+        "largeur": { "type": "integer", "minimum": 1 },
+        "hauteur": { "type": "integer", "minimum": 1 },
+        "prompt": { "type": "string" },
+        "methode": { "type": "string" }
+      }
+    },
+    "scene": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "numero", "ordre", "titre", "accroche", "accrocheSegments", "blocs", "question", "questionSegments",
+                   "volume", "seance", "philosophesPhares", "autresPhilosophes", "idees",
+                   "epoque", "region", "ambiance", "palette", "image", "derive"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "numero": { "type": "integer", "minimum": 1 },
+        "ordre": { "type": "integer", "minimum": 1, "description": "Rang dans le fil principal (1 à 294)." },
+        "titre": { "type": "string", "minLength": 1 },
+        "accroche": { "type": "string", "minLength": 1, "description": "Premier paragraphe, sans citation d'Onfray." },
+        "accrocheSegments": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/segment" } },
+        "blocs": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/bloc" } },
+        "question": { "type": "string", "minLength": 1 },
+        "questionSegments": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/segment" } },
+        "volume": { "type": "integer", "minimum": 1 },
+        "seance": {
+          "oneOf": [
+            { "type": "null" },
+            { "type": "object", "additionalProperties": false, "required": ["id", "volume", "numero", "titre"],
+              "properties": {
+                "id": { "type": "string", "pattern": "^(ch|enc)-[0-9]+$" },
+                "volume": { "type": "integer", "minimum": 1 },
+                "numero": { "type": "integer", "minimum": 1 },
+                "titre": { "type": "string", "minLength": 1 }
+              } }
+          ]
+        },
+        "philosophesPhares": { "type": "array", "items": { "$ref": "#/$defs/id" }, "description": "Philosophes phares publiés (cliquables). Un phare non publié figure dans autresPhilosophes avec phare=true." },
+        "autresPhilosophes": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["libelle", "id", "cliquable", "phare"],
+            "properties": {
+              "libelle": { "type": "string", "minLength": 1 },
+              "id": { "oneOf": [ { "$ref": "#/$defs/id" }, { "type": "null" } ] },
+              "cliquable": { "type": "boolean" },
+              "phare": { "type": "boolean" }
+            }
+          }
+        },
+        "idees": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["libelle", "id", "cliquable"],
+            "properties": {
+              "libelle": { "type": "string", "minLength": 1 },
+              "id": { "oneOf": [ { "$ref": "#/$defs/id" }, { "type": "null" } ] },
+              "cliquable": { "type": "boolean" }
+            }
+          }
+        },
+        "epoque": {
+          "type": "object", "additionalProperties": false,
+          "required": ["libelle", "anneeDebut", "anneeFin"],
+          "properties": {
+            "libelle": { "type": "string", "minLength": 1 },
+            "anneeDebut": { "type": "integer", "description": "Négatif avant notre ère." },
+            "anneeFin": { "type": "integer" }
+          }
+        },
+        "region": {
+          "type": "object", "additionalProperties": false,
+          "required": ["nom", "pays", "lieu", "lat", "lon"],
+          "description": "Coordonnées indicatives (centre approximatif du lieu), non cartographiques.",
+          "properties": {
+            "nom": { "type": "string", "minLength": 1 },
+            "pays": { "type": "string", "minLength": 1 },
+            "lieu": { "type": "string", "minLength": 1 },
+            "lat": { "type": "number", "minimum": -90, "maximum": 90 },
+            "lon": { "type": "number", "minimum": -180, "maximum": 180 }
+          }
+        },
+        "ambiance": { "type": "string", "minLength": 10 },
+        "palette": {
+          "type": "object", "additionalProperties": false,
+          "required": ["mode", "fond", "fondSecondaire", "texte", "texteDiscret", "accent", "accent2", "ciel", "contrastes"],
+          "properties": {
+            "mode": { "enum": ["clair", "sombre"] },
+            "fond": { "$ref": "#/$defs/couleur" },
+            "fondSecondaire": { "$ref": "#/$defs/couleur" },
+            "texte": { "$ref": "#/$defs/couleur" },
+            "texteDiscret": { "$ref": "#/$defs/couleur" },
+            "accent": { "$ref": "#/$defs/couleur" },
+            "accent2": { "$ref": "#/$defs/couleur" },
+            "ciel": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "$ref": "#/$defs/couleur" } },
+            "contrastes": {
+              "type": "object", "additionalProperties": false,
+              "required": ["texteSurFond", "texteSurFondSecondaire", "texteDiscretSurFond", "accentSurFond", "accent2SurFond"],
+              "description": "Rapports de contraste WCAG calculés par le générateur (texte ≥ 4,5 ; accent ≥ 3).",
+              "properties": {
+                "texteSurFond": { "type": "number", "minimum": 4.5 },
+                "texteSurFondSecondaire": { "type": "number", "minimum": 4.5 },
+                "texteDiscretSurFond": { "type": "number", "minimum": 4.5 },
+                "accentSurFond": { "type": "number", "minimum": 3 },
+                "accent2SurFond": { "type": "number", "minimum": 3 }
+              }
+            }
+          }
+        },
+        "image": {
+          "type": "object", "additionalProperties": false,
+          "required": ["statut", "prompt", "alt", "legende"],
+          "properties": {
+            "statut": { "enum": ["genere", "a_generer"] },
+            "prompt": { "type": "string", "minLength": 20 },
+            "alt": { "type": "string", "minLength": 10 },
+            "legende": { "const": "Illustration générée par IA" },
+            "large": { "$ref": "#/$defs/fichierImage" },
+            "plans": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "$ref": "#/$defs/plan" } },
+            "profondeur": { "$ref": "#/$defs/fichierImage" }
+          }
+        },
+        "derive": {
+          "type": "object", "additionalProperties": false,
+          "required": ["epoque", "region", "ambiance", "palette", "image"],
+          "description": "true = valeur déduite du texte par Phi-Chronos (pilote), à remplacer par Phi-Saga ; false = fournie par Saga.",
+          "properties": {
+            "epoque": { "type": "boolean" },
+            "region": { "type": "boolean" },
+            "ambiance": { "type": "boolean" },
+            "palette": { "type": "boolean" },
+            "image": { "type": "boolean" }
+          }
+        }
+      }
+    }
+  }
+}

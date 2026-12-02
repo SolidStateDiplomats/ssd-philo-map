@@ -1,0 +1,2343 @@
+{
+  "schemaVersion": "1.2.0",
+  "generatedFrom": "Fiches découvertes (Publiée) + éditorial Phi-Chronos ; références : Export lecture seule des bases Philosophes, Idées, Positions, Citations, Liens d'influence, et catalogues de séances Contre-Histoire et Brève encyclopédie. Instantané schemaVersion 1.1.0, uniquement Statut = Validé, et seulement les fiches exploitables (refondues ou résumé non vide).",
+  "generatedAt": "2026-12-02T22:40:25+01:00",
+  "fixture": false,
+  "scenes": [
+    {
+      "id": "scene-001",
+      "numero": 1,
+      "ordre": 1,
+      "titre": "Archéologie de la philosophie antique",
+      "accroche": "Et si la première leçon de philosophie n’était pas une doctrine, mais un chantier ? Avant même d’ouvrir le grand livre des sages, il faudrait demander : qui a gardé les pages ? qui les a perdues ? qui a décidé que telle voix méritait deux mille pages, et telle autre une poignée de fragments ? Venez voir. On commence par la poussière, par ce que le temps a voulu taire — et par le plaisir, déjà, de chercher ensemble ce qui reste vivant sous les ruines.",
+      "accrocheSegments": [
+        {
+          "type": "texte",
+          "texte": "Et si la première leçon de philosophie n’était pas une doctrine, mais un chantier ? Avant même d’ouvrir le grand livre des sages, il faudrait demander : qui a gardé les pages ? qui les a perdues ? qui a décidé que telle voix méritait deux mille pages, et telle autre une poignée de fragments ? Venez voir. On commence par la poussière, par ce que le temps a voulu taire — et par le plaisir, déjà, de chercher ensemble ce qui reste vivant sous les ruines."
+        }
+      ],
+      "blocs": [
+        {
+          "type": "intertitre",
+          "texte": "Ce que la terre a gardé, ce que les livres ont choisi",
+          "role": "corps"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Onfray n’ouvre pas le chemin par un nom sacré. Il l’ouvre par une question d’archéologue. Vingt-cinq siècles nous séparent des premiers textes grecs : ce n’est pas une distance neutre, c’est un filtre. La transmission n’est pas un accident. C’est déjà une histoire philosophique : la manière dont les corpus nous parviennent décide, longtemps à l’avance, de ce que nous appellerons « la » philosophie.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Onfray n’ouvre pas le chemin par un nom sacré. Il l’ouvre par une question d’archéologue. Vingt-cinq siècles nous séparent des premiers textes grecs : ce n’est pas une distance neutre, c’est un filtre. La transmission n’est pas un accident. C’est déjà une histoire philosophique : la manière dont les corpus nous parviennent décide, longtemps à l’avance, de ce que nous appellerons « la » philosophie."
+            }
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il l’écrit ainsi :",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Il l’écrit ainsi :"
+            }
+          ]
+        },
+        {
+          "type": "citation",
+          "paragraphes": [
+            "L'historiographie, une polémologie. L'historiographie relève de l’art de la guerre. Pas étonnant, dès lors, qu’alentour règne l’ambiance des secrets-défense. La discipline participe donc de la polémologie : comment envisager le combat, mesurer les rapports de force, mettre au point une stratégie, une tactique pour y parvenir, gérer les informations, taire, passer sous silence, souligner l’évidence, feindre, et tout ce qui suppose des affrontements à même de déterminer vainqueur et vaincu? L'histoire est faible avec les gagnants et sans pitié à l’égard des perdants."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "D’un côté, l’archéologie des sites : à Herculanum, dans la villa des Pisons, une bibliothèque épicurienne a dormi sous les cendres du Vésuve ; en Égypte, à Nag Hammadi, des jarres ont rendu des traités gnostiques presque oubliés. De l’autre, l’archéologie des livres : on fouille Diogène Laërce, les compilations, les citations d’Aristote, et l’on ramène des pépites arrachées à leur contexte. C’est ainsi qu’on a, bien plus tard, « sorti de terre » le corpus dit présocratique — un bricolage savant, déjà orienté.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "D’un côté, l’archéologie des sites : à Herculanum, dans la villa des Pisons, une bibliothèque épicurienne a dormi sous les cendres du Vésuve ; en Égypte, à Nag Hammadi, des jarres ont rendu des traités gnostiques presque oubliés. De l’autre, l’archéologie des livres : on fouille "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Diogène Laërce",
+              "libelle": "Diogène Laërce",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": ", les compilations, les citations d’"
+            },
+            {
+              "type": "philosophe",
+              "texte": "Aristote",
+              "libelle": "Aristote",
+              "id": "aristote",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": ", et l’on ramène des pépites arrachées à leur contexte. C’est ainsi qu’on a, bien plus tard, « sorti de terre » le corpus dit présocratique — un bricolage savant, déjà orienté."
+            }
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le déséquilibre, ensuite, n’a rien d’innocent :",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Le déséquilibre, ensuite, n’a rien d’innocent :"
+            }
+          ]
+        },
+        {
+          "type": "citation",
+          "paragraphes": [
+            "Vingt-cinq siècles d’histoire séparent la philosophie grecque la plus ancienne du temps où nous la lisons, autant dire que les conditions et circonstances de sa transmission méritent à elles seules un ouvrage. A l’évidence, certaines œuvres ne se retrouveront pas, définitivement perdues ou tout juste connues par un nom, une mention, une référence. D’autres, malheureusement, nous ont été transmises dans leur quasi-totalité – ainsi des dialogues de Platon dont l’influence et les ravages pendant ces deux derniers millénaires pourraient donner naissance à une encyclopédie des nuisances... Une poignée de fragments d’un penseur qui semble majeur – Leucippe – contre deux mille pages consacrées à célébrer la haine du monde terrestre – Platon – : voilà comment une civilisation s’oriente vers la lumière ou l’obscurité."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le mot « présocratique » est déjà un récit. On nous dit : avant Socrate. Or plusieurs de ces penseurs sont ses contemporains, parfois même lui survivent. Et faire commencer la philosophie avec les seuls Grecs est, pour Onfray, une invention européenne : les Grecs ne descendent pas du ciel. Ils procèdent d’une tradition — l’Inde et ses gymnosophistes, la Chine, la Mésopotamie, l’Égypte — trop souvent laissée hors champ.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Le mot « présocratique » est déjà un récit. On nous dit : avant "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Socrate",
+              "libelle": "Socrate",
+              "id": "socrate",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": ". Or plusieurs de ces penseurs sont ses contemporains, parfois même lui survivent. Et faire commencer la philosophie avec les seuls Grecs est, pour Onfray, une invention européenne : les Grecs ne descendent pas du ciel. Ils procèdent d’une tradition — l’Inde et ses gymnosophistes, la Chine, la Mésopotamie, l’Égypte — trop souvent laissée hors champ."
+            }
+          ]
+        },
+        {
+          "type": "intertitre",
+          "texte": "Les voix qui répondent",
+          "role": "voix"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Au centre de cette première scène, un couple de feu. Platon n’est pas un astre tombé hors de l’histoire. Il écrit pour, il écrit contre. Sa grande adversaire, trop rarement nommée, c’est la philosophie de Démocrite : le matérialisme, l’atomisme, une pensée de ce monde-ci. Onfray rappelle un fait que les histoires officielles aiment glisser sous le tapis, et que Diogène Laërce avait pourtant conservé :",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Au centre de cette première scène, un couple de feu. "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Platon",
+              "libelle": "Platon",
+              "id": "platon",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": " n’est pas un astre tombé hors de l’histoire. Il écrit pour, il écrit contre. Sa grande adversaire, trop rarement nommée, c’est la philosophie de "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Démocrite",
+              "libelle": "Démocrite",
+              "id": "democrite",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": " : le matérialisme, l’atomisme, une pensée de ce monde-ci. Onfray rappelle un fait que les histoires officielles aiment glisser sous le tapis, et que "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Diogène Laërce",
+              "libelle": "Diogène Laërce",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": " avait pourtant conservé :"
+            }
+          ]
+        },
+        {
+          "type": "citation",
+          "paragraphes": [
+            "Pour quelles raisons Platon ne cite-t-il jamais Démocrite dans son œuvre complète, alors que tout son travail peut se lire comme une machine de guerre lancée contre le matérialisme? Comment expliquer qu’on n’exploite jamais l’information donnée par Diogène Laërce rapportant le furieux désir de l’auteur du *Phédon* de détruire dans un autodafé toutes les œuvres de... Démocrite justement?"
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Voilà le geste. L’idéalisme ne se contente pas de proposer un autre ciel : il organise le silence. Platon ne discute pas Démocrite ; il l’efface, et compose pourtant comme si cette pensée-là était l’ennemi à abattre. Autour d’eux, d’autres voix sont mises à l’écart : Aristippe, les cyniques, les sophistes, Antiphon. Pythagore et Parménide resteront du côté de la lignée qui l’emporte. Leucippe, presque sans textes, attend déjà au seuil de la scène suivante.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Voilà le geste. L’idéalisme ne se contente pas de proposer un autre ciel : il organise le silence. "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Platon",
+              "libelle": "Platon",
+              "id": "platon",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": " ne discute pas "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Démocrite",
+              "libelle": "Démocrite",
+              "id": "democrite",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": " ; il l’efface, et compose pourtant comme si cette pensée-là était l’ennemi à abattre. Autour d’eux, d’autres voix sont mises à l’écart : "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Aristippe",
+              "libelle": "Aristippe de Cyrène",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": ", les cyniques, les sophistes, "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Antiphon",
+              "libelle": "Antiphon",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": ". "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Pythagore",
+              "libelle": "Pythagore",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": " et "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Parménide",
+              "libelle": "Parménide",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": " resteront du côté de la lignée qui l’emporte. "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Leucippe",
+              "libelle": "Leucippe",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": ", presque sans textes, attend déjà au seuil de la scène suivante."
+            }
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Plus tard, un autre grand ordonnateur répond à sa manière. Hegel fait de l’histoire de la philosophie une discipline à part entière — et la plie d’avance à une thèse. Les anecdotes, le corps, la vie du philosophe ? Sans intérêt. Ce qui compte, c’est l’odyssée de l’Esprit. Tout le passé prépare une seule philosophie, la sienne, selon un plan. Onfray le nomme le fourrier de ce monde-là :",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Plus tard, un autre grand ordonnateur répond à sa manière. "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Hegel",
+              "libelle": "Hegel",
+              "id": "hegel",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": " fait de l’histoire de la philosophie une discipline à part entière — et la plie d’avance à une thèse. Les anecdotes, le corps, la vie du philosophe ? Sans intérêt. Ce qui compte, c’est l’odyssée de l’Esprit. Tout le passé prépare une seule philosophie, la sienne, selon un plan. Onfray le nomme le fourrier de ce monde-là :"
+            }
+          ]
+        },
+        {
+          "type": "citation",
+          "paragraphes": [
+            "Hegel, le fourrier de ce monde-là, consacre une énergie folle à affirmer dans ses *Leçons sur l’histoire de la philosophie* données à l’Université – le lieu ad hoc – qu’il n’y en existe qu’une (la sienne évidemment!), que toutes celles du passé la préparent car elles évoluent organiquement selon un plan – un genre de philodicée! –, que cette construction affirme la toute-puissance de la Raison dans l’Histoire, certes, mais la Raison se superpose aussi à d’autres mots : le Concept, l’Idée ou... Dieu!"
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Deux « fautifs », dit Onfray, ont détourné la philosophie d’elle-même : le christianisme, puis l’idéalisme allemand. Nous vivons encore sous un régime platonicien d’écriture, et sous un régime allemand où l’on nous a fait croire que la vérité habitait le concept, le discours fermé. Nietzsche le dit à sa façon, que Onfray reprend avec allégresse : le christianisme, un platonisme à l’usage de la populace. Toute tradition, pourtant, suppose une contre-tradition. C’est ce revers que cette saga se propose d’aller voir.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Deux « fautifs », dit Onfray, ont détourné la philosophie d’elle-même : le christianisme, puis l’idéalisme allemand. Nous vivons encore sous un régime platonicien d’écriture, et sous un régime allemand où l’on nous a fait croire que la vérité habitait le concept, le discours fermé. "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Nietzsche",
+              "libelle": "Nietzsche",
+              "id": "nietzsche",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": " le dit à sa façon, que Onfray reprend avec allégresse : le christianisme, un platonisme à l’usage de la populace. Toute tradition, pourtant, suppose une contre-tradition. C’est ce revers que cette saga se propose d’aller voir."
+            }
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une voix contemporaine répond autrement. Pierre Hadot a passé plus d’un quart de siècle sur un seul fragment : Onfray salue ce labeur d’archéologue, puis rapporte ceci :",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Une voix contemporaine répond autrement. "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Pierre Hadot",
+              "libelle": "Pierre Hadot",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": " a passé plus d’un quart de siècle sur un seul fragment : Onfray salue ce labeur d’archéologue, puis rapporte ceci :"
+            }
+          ]
+        },
+        {
+          "type": "citation",
+          "paragraphes": [
+            "Il dit ça, ça s’est terminé d’une certaine manière, cette façon de considérer la philosophie comme un art de vivre, comme une pratique existentielle, ça s’est terminé avec le christianisme, avec l’apparition du christianisme. C’est-à-dire que dès que le christianisme a voulu se constituer comme une pensée, d’une certaine manière, dès qu’il a voulu confisquer la philosophie, il a commencé, le christianisme, par faire savoir que la philosophie, c’était d’abord de la discussion théorique, sur des points extrêmement pointus."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Socrate, ici, n’est plus seulement le pivot d’une périodisation : il rappelle que la philosophie passe par l’échange, le discours, la maïeutique — l’art d’accoucher les esprits — et pas seulement par le commentaire de texte. Épicure, bientôt, donnera à cette exigence la forme d’un jardin.",
+          "segments": [
+            {
+              "type": "philosophe",
+              "texte": "Socrate",
+              "libelle": "Socrate",
+              "id": "socrate",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": ", ici, n’est plus seulement le pivot d’une périodisation : il rappelle que la philosophie passe par l’échange, le discours, la maïeutique — l’art d’accoucher les esprits — et pas seulement par le commentaire de texte. "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Épicure",
+              "libelle": "Épicure",
+              "id": "epicure",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": ", bientôt, donnera à cette exigence la forme d’un jardin."
+            }
+          ]
+        },
+        {
+          "type": "intertitre",
+          "texte": "Ce qu’il nous reste à penser",
+          "role": "reste"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Que faire, nous, de cette première scène ? D’abord ceci, qui est déjà une liberté : refuser de prendre le manuel pour le monde. Si l’histoire officielle est celle des vainqueurs, lire n’est jamais un geste innocent. Cela n’invite pas au mépris des textes — Hadot lui-même passe une vie sur une phrase — mais à une autre attention : chercher, derrière l’Idée, le corps ; derrière le système, la vie qu’il rend possible ou qu’il interdit ; derrière le concept, le plaisir, la matière, l’ici-bas. En vouloir une philosophie qui ne vise qu’elle-même, un discours admirable et clos ? Ou en vouloir une qui aide à vivre, ici, parmi les choses prochaines ? Le chemin qui s’ouvre est celui des vaincus, des fragments, des sagesses de la joie. Il n’efface pas Platon : il le replace dans le combat où il s’est lui-même inscrit.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Que faire, nous, de cette première scène ? D’abord ceci, qui est déjà une liberté : refuser de prendre le manuel pour le monde. Si l’histoire officielle est celle des vainqueurs, lire n’est jamais un geste innocent. Cela n’invite pas au mépris des textes — "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Hadot",
+              "libelle": "Pierre Hadot",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": " lui-même passe une vie sur une phrase — mais à une autre attention : chercher, derrière l’Idée, le corps ; derrière le système, la vie qu’il rend possible ou qu’il interdit ; derrière le concept, le plaisir, la matière, l’ici-bas. En vouloir une philosophie qui ne vise qu’elle-même, un discours admirable et clos ? Ou en vouloir une qui aide à vivre, ici, parmi les choses prochaines ? Le chemin qui s’ouvre est celui des vaincus, des fragments, des sagesses de la joie. Il n’efface pas "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Platon",
+              "libelle": "Platon",
+              "id": "platon",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": " : il le replace dans le combat où il s’est lui-même inscrit."
+            }
+          ]
+        },
+        {
+          "type": "portes",
+          "pistes": [
+            {
+              "texte": "L’idéalisme et ses arrière-mondes, querelle qui traversera tout le voyage.",
+              "segments": [
+                {
+                  "type": "texte",
+                  "texte": "L’idéalisme et ses arrière-mondes, querelle qui traversera tout le voyage."
+                }
+              ],
+              "philosopheIds": [],
+              "ideeIds": [
+                "arriere-mondes",
+                "idealisme"
+              ]
+            },
+            {
+              "texte": "L’atomisme de Leucippe, tout proche, et le rire matériel de Démocrite.",
+              "segments": [
+                {
+                  "type": "texte",
+                  "texte": "L’atomisme de "
+                },
+                {
+                  "type": "philosophe",
+                  "texte": "Leucippe",
+                  "libelle": "Leucippe",
+                  "id": null,
+                  "cliquable": false
+                },
+                {
+                  "type": "texte",
+                  "texte": ", tout proche, et le rire matériel de "
+                },
+                {
+                  "type": "philosophe",
+                  "texte": "Démocrite",
+                  "libelle": "Démocrite",
+                  "id": "democrite",
+                  "cliquable": true
+                },
+                {
+                  "type": "texte",
+                  "texte": "."
+                }
+              ],
+              "philosopheIds": [
+                "democrite"
+              ],
+              "ideeIds": [
+                "atomisme"
+              ]
+            },
+            {
+              "texte": "La vie philosophique comme art de vivre, avec Hadot et, bientôt, le Jardin.",
+              "segments": [
+                {
+                  "type": "texte",
+                  "texte": "La vie philosophique comme art de vivre, avec "
+                },
+                {
+                  "type": "philosophe",
+                  "texte": "Hadot",
+                  "libelle": "Pierre Hadot",
+                  "id": null,
+                  "cliquable": false
+                },
+                {
+                  "type": "texte",
+                  "texte": " et, bientôt, le Jardin."
+                }
+              ],
+              "philosopheIds": [],
+              "ideeIds": [
+                "jardin"
+              ]
+            },
+            {
+              "texte": "Le christianisme comme confiscation de la philosophie, que l’on retrouvera.",
+              "segments": [
+                {
+                  "type": "texte",
+                  "texte": "Le christianisme comme confiscation de la philosophie, que l’on retrouvera."
+                }
+              ],
+              "philosopheIds": [],
+              "ideeIds": []
+            },
+            {
+              "texte": "Les sophistes, trop longtemps réduits à des vendeurs de relativité, et Antiphon, que Onfray promet déjà de réparer.",
+              "segments": [
+                {
+                  "type": "texte",
+                  "texte": "Les sophistes, trop longtemps réduits à des vendeurs de relativité, et "
+                },
+                {
+                  "type": "philosophe",
+                  "texte": "Antiphon",
+                  "libelle": "Antiphon",
+                  "id": null,
+                  "cliquable": false
+                },
+                {
+                  "type": "texte",
+                  "texte": ", que Onfray promet déjà de réparer."
+                }
+              ],
+              "philosopheIds": [],
+              "ideeIds": []
+            }
+          ]
+        }
+      ],
+      "question": "Si l’histoire qu’on nous a racontée est celle des vainqueurs, par où commencer, aujourd’hui, une vie philosophique qui ne soit pas seulement le commentaire de leurs livres ?",
+      "questionSegments": [
+        {
+          "type": "texte",
+          "texte": "Si l’histoire qu’on nous a racontée est celle des vainqueurs, par où commencer, aujourd’hui, une vie philosophique qui ne soit pas seulement le commentaire de leurs livres ?"
+        }
+      ],
+      "volume": 1,
+      "seance": {
+        "id": "ch-101",
+        "volume": 1,
+        "numero": 1,
+        "titre": "Archéologie de la philosophie antique"
+      },
+      "philosophesPhares": [
+        "platon",
+        "democrite"
+      ],
+      "autresPhilosophes": [
+        {
+          "libelle": "Pierre Hadot",
+          "id": null,
+          "cliquable": false,
+          "phare": true
+        },
+        {
+          "libelle": "Hegel",
+          "id": "hegel",
+          "cliquable": true,
+          "phare": false
+        },
+        {
+          "libelle": "Socrate",
+          "id": "socrate",
+          "cliquable": true,
+          "phare": false
+        },
+        {
+          "libelle": "Diogène Laërce",
+          "id": null,
+          "cliquable": false,
+          "phare": false
+        },
+        {
+          "libelle": "Nietzsche",
+          "id": "nietzsche",
+          "cliquable": true,
+          "phare": false
+        },
+        {
+          "libelle": "Épicure",
+          "id": "epicure",
+          "cliquable": true,
+          "phare": false
+        },
+        {
+          "libelle": "Leucippe",
+          "id": null,
+          "cliquable": false,
+          "phare": false
+        },
+        {
+          "libelle": "Aristote",
+          "id": "aristote",
+          "cliquable": true,
+          "phare": false
+        },
+        {
+          "libelle": "Aristippe de Cyrène",
+          "id": null,
+          "cliquable": false,
+          "phare": false
+        },
+        {
+          "libelle": "Antiphon",
+          "id": null,
+          "cliquable": false,
+          "phare": false
+        },
+        {
+          "libelle": "Pythagore",
+          "id": null,
+          "cliquable": false,
+          "phare": false
+        },
+        {
+          "libelle": "Parménide",
+          "id": null,
+          "cliquable": false,
+          "phare": false
+        }
+      ],
+      "idees": [
+        {
+          "libelle": "Idéalisme",
+          "id": "idealisme",
+          "cliquable": true
+        },
+        {
+          "libelle": "Atomisme",
+          "id": "atomisme",
+          "cliquable": true
+        },
+        {
+          "libelle": "Vie philosophique",
+          "id": null,
+          "cliquable": false
+        },
+        {
+          "libelle": "Matérialisme",
+          "id": "materialisme",
+          "cliquable": true
+        },
+        {
+          "libelle": "Arrière-mondes",
+          "id": "arriere-mondes",
+          "cliquable": true
+        },
+        {
+          "libelle": "Jardin",
+          "id": "jardin",
+          "cliquable": true
+        }
+      ],
+      "epoque": {
+        "libelle": "Aube de la philosophie grecque, relue depuis les fouilles (VIe–Ve siècle av. J.-C.)",
+        "anneeDebut": -600,
+        "anneeFin": -450
+      },
+      "region": {
+        "nom": "Campanie",
+        "pays": "Italie",
+        "lieu": "Herculanum, au pied du Vésuve",
+        "lat": 40.806,
+        "lon": 14.348
+      },
+      "ambiance": "Chantier de fouilles au crépuscule : cendres, poussière, rouleaux carbonisés et jarres exhumées ; la braise du Vésuve à l'horizon, une lampe qui éclaire ce que le temps a voulu taire.",
+      "palette": {
+        "mode": "sombre",
+        "fond": "#1C1612",
+        "fondSecondaire": "#2A211B",
+        "texte": "#F3E8D6",
+        "texteDiscret": "#CDBFA8",
+        "accent": "#E8833A",
+        "accent2": "#8DB3A6",
+        "ciel": [
+          "#2A1C17",
+          "#8A3F22"
+        ],
+        "contrastes": {
+          "texteSurFond": 14.77,
+          "texteSurFondSecondaire": 13.01,
+          "texteDiscretSurFond": 9.9,
+          "accentSurFond": 6.6,
+          "accent2SurFond": 7.79
+        }
+      },
+      "image": {
+        "statut": "genere",
+        "prompt": "Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9. Gravure lavée sépia, suie et braise orange : le Vésuve et ses cendres, les ruines d'Herculanum, les jarres de Nag Hammadi et les rouleaux carbonisés d'un chantier de fouilles.",
+        "alt": "Le Vésuve fumant au crépuscule au-dessus de la baie de Naples ; au premier plan, des jarres de terre cuite, des rouleaux de papyrus carbonisés et une lanterne devant des ruines romaines.",
+        "large": {
+          "fichier": "scenes/scene-001/large.webp",
+          "largeur": 1600,
+          "hauteur": 900,
+          "methode": "composite des trois plans"
+        },
+        "plans": [
+          {
+            "role": "fond",
+            "fichier": "scenes/scene-001/fond.webp",
+            "largeur": 1600,
+            "hauteur": 900,
+            "transparent": false,
+            "vitesse": 0.1,
+            "prompt": "Ciel de cendres gris au crépuscule sur la baie de Naples, le Vésuve en silhouette avec un mince panache de fumée et une lueur de braise orange à l'horizon, rivage en ruines très lointain, flocons de cendre. Gravure lavée sépia, suie, gris fumée et orange braise. Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
+          },
+          {
+            "role": "milieu",
+            "fichier": "scenes/scene-001/milieu.webp",
+            "largeur": 1600,
+            "hauteur": 900,
+            "transparent": true,
+            "vitesse": 0.45,
+            "prompt": "Ruines d'une villa romaine d'Herculanum : colonne brisée, colonnade à arcades à demi enterrée, pan de mur effondré, gravure sépia et suie, liseré orange braise, dans la moitié basse du cadre, sur un aplat uni magenta pur (#FF00FF), sans dégradé ni sol ni ciel, tout le vide reste magenta ; détourage par clé chromatique (scripts/images/make_layers.py). Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
+          },
+          {
+            "role": "premierPlan",
+            "fichier": "scenes/scene-001/premier-plan.webp",
+            "largeur": 1600,
+            "hauteur": 900,
+            "transparent": true,
+            "vitesse": 0.9,
+            "prompt": "Au bord inférieur : grandes jarres d'argile de Nag Hammadi, rouleaux de papyrus carbonisés, pinceau d'archéologue et petite lanterne à lueur orange, silhouettes de suie à reflets sépia, sur un aplat uni magenta pur (#FF00FF), sans dégradé ni sol ni ciel, tout le vide reste magenta ; détourage par clé chromatique (scripts/images/make_layers.py). Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
+          }
+        ],
+        "legende": "Illustration générée par IA"
+      },
+      "derive": {
+        "epoque": true,
+        "region": true,
+        "ambiance": true,
+        "palette": true,
+        "image": true
+      }
+    },
+    {
+      "id": "scene-002",
+      "numero": 2,
+      "ordre": 2,
+      "titre": "Leucippe et la joie authentique",
+      "accroche": "La scène précédente nous a laissés au seuil, les mains pleines de poussière et d’oublis. Voici le premier nom qui attendait là, presque effacé : Leucippe. Pas un système intact, pas deux mille pages : une poignée de phrases, une physique, et l’audace de viser la joie. Venez. On va entrer dans le rai de lumière.",
+      "accrocheSegments": [
+        {
+          "type": "texte",
+          "texte": "La scène précédente nous a laissés au seuil, les mains pleines de poussière et d’oublis. Voici le premier nom qui attendait là, presque effacé : "
+        },
+        {
+          "type": "philosophe",
+          "texte": "Leucippe",
+          "libelle": "Leucippe",
+          "id": null,
+          "cliquable": false
+        },
+        {
+          "type": "texte",
+          "texte": ". Pas un système intact, pas deux mille pages : une poignée de phrases, une physique, et l’audace de viser la joie. Venez. On va entrer dans le rai de lumière."
+        }
+      ],
+      "blocs": [
+        {
+          "type": "intertitre",
+          "texte": "Ce que la terre a presque perdu, et ce qu’un rai de lumière révèle",
+          "role": "corps"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Onfray tient Leucippe pour le premier nom cohérent d’une lignée : celle qui fait de la joie, du bonheur, d’une certaine idée du plaisir, le but du sage. Premier ? Il le dit avec prudence. Ailleurs, d’autres commencements existent : l’Inde, la Chine, l’Égypte, la Chaldée, les gymnosophistes. Sextus Empiricus nomme même un Phénicien, Mochos, à qui l’on prête l’invention de l’atome — et l’on ne sait presque rien de lui. Le « miracle grec » est une fable. Mais avec Leucippe, enfin, un nom et des fragments permettent d’avancer.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Onfray tient "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Leucippe",
+              "libelle": "Leucippe",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": " pour le premier nom cohérent d’une lignée : celle qui fait de la joie, du bonheur, d’une certaine idée du plaisir, le but du sage. Premier ? Il le dit avec prudence. Ailleurs, d’autres commencements existent : l’Inde, la Chine, l’Égypte, la Chaldée, les gymnosophistes. "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Sextus Empiricus",
+              "libelle": "Sextus Empiricus",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": " nomme même un Phénicien, "
+            },
+            {
+              "type": "italique",
+              "texte": "Mochos"
+            },
+            {
+              "type": "texte",
+              "texte": ", à qui l’on prête l’invention de l’atome — et l’on ne sait presque rien de lui. Le « miracle grec » est une fable. Mais avec "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Leucippe",
+              "libelle": "Leucippe",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": ", enfin, un nom et des fragments permettent d’avancer."
+            }
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "On ne sait pas grand-chose de sa vie. On a dit Milet, on a dit aussi Abdère, ou Élée : l’Asie mineure, en tout cas. Il reste si peu que le silence autour de lui étonne : on a pu passer des années sur Héraclite ou Parménide, dont le corpus n’est pas plus riche, et presque rien sur lui. Et pourtant, d’une Grande Cosmologie perdue procèdent, dit Onfray, toutes les théories atomistes de l’Antiquité.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "On ne sait pas grand-chose de sa vie. On a dit Milet, on a dit aussi Abdère, ou Élée : l’Asie mineure, en tout cas. Il reste si peu que le silence autour de lui étonne : on a pu passer des années sur "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Héraclite",
+              "libelle": "Héraclite",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": " ou "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Parménide",
+              "libelle": "Parménide",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": ", dont le corpus n’est pas plus riche, et presque rien sur lui. Et pourtant, d’une "
+            },
+            {
+              "type": "italique",
+              "texte": "Grande Cosmologie"
+            },
+            {
+              "type": "texte",
+              "texte": " perdue procèdent, dit Onfray, toutes les théories atomistes de l’Antiquité."
+            }
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La formule, d’abord, est d’une simplicité radicale :",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "La formule, d’abord, est d’une simplicité radicale :"
+            }
+          ]
+        },
+        {
+          "type": "citation",
+          "paragraphes": [
+            "Dans le monde de Leucippe, il n’existe que des atomes, du vide et des mouvements effectués par les premiers dans le second. Rien d’autre. Cette seule formule contient tout le radicalisme d’une pensée qui, soit congédie les dieux, dépourvus de potentialités spirituelles, interdit les âmes défaites de leurs prétentions éthérées et immortelles et rend impossible l’existence des arrière-mondes, au-delà, à côté ou ailleurs, soit transforme les dieux, les âmes et les autres mondes en réalités tangibles, perceptibles, concrètes et rien de moins qu’immanentes. Avec cette seule option, simple, claire et nette, Leucippe arrime les hommes au réel immanent et à sa seule dimension matérielle."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Des atomes en nombre illimité, de formes diverses — crochus, ronds, lisses —, qui s’agencent dans le vide. Le vide, c’est le non-être, et pourtant il est, puisque sans lui rien ne pourrait se mouvoir. Point de hasard : le destin et la nécessité se confondent dans l’agencement de la matière. L’âme, si elle existe, est matérielle ; quand nous mourons, l’agencement se défait, les atomes demeurent. De chaque chose s’échappent des pellicules, des simulacres, qui entrent en nous par les yeux, le nez, les oreilles. La vérité est dans les phénomènes, nulle part ailleurs.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Des atomes en nombre illimité, de formes diverses — crochus, ronds, lisses —, qui s’agencent dans le vide. Le vide, c’est le non-être, et pourtant il est, puisque sans lui rien ne pourrait se mouvoir. Point de hasard : le destin et la nécessité se confondent dans l’agencement de la matière. L’âme, si elle existe, est matérielle ; quand nous mourons, l’agencement se défait, les atomes demeurent. De chaque chose s’échappent des pellicules, des "
+            },
+            {
+              "type": "italique",
+              "texte": "simulacres"
+            },
+            {
+              "type": "texte",
+              "texte": ", qui entrent en nous par les yeux, le nez, les oreilles. La vérité est dans les phénomènes, nulle part ailleurs."
+            }
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "D’où vient cette physique ? D’une image, presque d’un poème :",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "D’où vient cette physique ? D’une image, presque d’un poème :"
+            }
+          ]
+        },
+        {
+          "type": "citation",
+          "paragraphes": [
+            "La tradition affirme que cette option physique, cette métaphysique immanente et matérielle, procède d’une observation simple et poétique : la danse des particules en suspension dans un rai de lumière. Dans l’été grec, à la faveur d’une pièce sombre gardant la fraîcheur autant que faire se peut, un jet de lumière blanche trace par l’entrebâillement d’une porte ou d’une fenêtre ; il faut imaginer le philosophe méditant, pensant, réfléchissant devant les grains de poussière dans un rayon de soleil – puis posant les bases d’un matérialisme atomiste qui résiste aux découvertes scientifiques grâce auxquelles on force de plus en plus et de mieux en mieux les secrets de la matière."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La physique, ici, n’est pas un détour : elle ouvre une éthique. Si tout est matière, les dieux, s’il y en a, sont matériels eux aussi, simulacres parmi les simulacres, faits de la même étoffe que les songes, les parfums, la chaleur de l’agora. Ils ne peuvent plus juger, se venger, envoyer des catastrophes. Onfray le dit d’une phrase qui sonne comme une délivrance :",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "La physique, ici, n’est pas un détour : elle ouvre une éthique. Si tout est matière, les dieux, s’il y en a, sont matériels eux aussi, simulacres parmi les simulacres, faits de la même étoffe que les songes, les parfums, la chaleur de l’agora. Ils ne peuvent plus juger, se venger, envoyer des catastrophes. Onfray le dit d’une phrase qui sonne comme une délivrance :"
+            }
+          ]
+        },
+        {
+          "type": "citation",
+          "paragraphes": [
+            "Les dieux s’effacent doucement et laissent la place aux hommes : le matérialisme de Leucippe prépare l’éviction du divin et rend possible le sacre de l’humain."
+          ]
+        },
+        {
+          "type": "intertitre",
+          "texte": "Les voix qui répondent",
+          "role": "voix"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Cette place laissée aux hommes, d’autres s’en emparent — ou la refusent. Platon, bientôt, réactivera le dualisme : une âme immatérielle d’un côté, un corps de l’autre, et le ciel des idées. Ce que Leucippe rend impensable, l’idéalisme le rétablira, et le christianisme après lui. La scène précédente nous l’avait fait pressentir : l’histoire officielle n’aime pas cette physique-là.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Cette place laissée aux hommes, d’autres s’en emparent — ou la refusent. "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Platon",
+              "libelle": "Platon",
+              "id": "platon",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": ", bientôt, réactivera le dualisme : une âme immatérielle d’un côté, un corps de l’autre, et le ciel des idées. Ce que "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Leucippe",
+              "libelle": "Leucippe",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": " rend impensable, l’idéalisme le rétablira, et le christianisme après lui. La scène précédente nous l’avait fait pressentir : l’histoire officielle n’aime pas cette physique-là."
+            }
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Épicure, lui, est de la même famille — et c’est précisément pourquoi son silence pèse. Onfray rappelle, d’après Diogène Laërce, un doute qui ressemble à une stratégie :",
+          "segments": [
+            {
+              "type": "philosophe",
+              "texte": "Épicure",
+              "libelle": "Épicure",
+              "id": "epicure",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": ", lui, est de la même famille — et c’est précisément pourquoi son silence pèse. Onfray rappelle, d’après "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Diogène Laërce",
+              "libelle": "Diogène Laërce",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": ", un doute qui ressemble à une stratégie :"
+            }
+          ]
+        },
+        {
+          "type": "citation",
+          "paragraphes": [
+            "Selon Diogène Laërce – dans ses Vies, doctrines et sentences des philosophes illustres –, Epicure, langue de vipère de première classe si l’on en juge par les propos rapportés sur son compte, a douté de l’existence de Leucippe – Hermarque reprenant ce bobard. On sait que le philosophe du Jardin aimait se présenter comme le seul et unique inventeur, solitaire et génial, de son système. A ce titre il ne reconnaissait aucune influence, surtout pas celles qui sont déterminantes, comme toujours en pareil cas. Saluer Démocrite suffisait, l’ombre de Leucippe n’était pas nécessaire..."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Voilà une réponse de successeur : reconnaître Démocrite, effacer Leucippe, et se poser en inventeur unique du Jardin. Onfray n’en conclut pas que Leucippe n’a pas existé : sans visage, il n’est pas sans œuvre. Il se peut même qu’Épicure ait lu, et largement repris, un livre qu’on lui prête, Sur l’intellect. Le Jardin, que nous retrouverons, pousse déjà dans cette terre-là.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Voilà une réponse de successeur : reconnaître "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Démocrite",
+              "libelle": "Démocrite",
+              "id": "democrite",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": ", effacer "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Leucippe",
+              "libelle": "Leucippe",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": ", et se poser en inventeur unique du Jardin. Onfray n’en conclut pas que "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Leucippe",
+              "libelle": "Leucippe",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": " n’a pas existé : sans visage, il n’est pas sans œuvre. Il se peut même qu’"
+            },
+            {
+              "type": "philosophe",
+              "texte": "Épicure",
+              "libelle": "Épicure",
+              "id": "epicure",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": " ait lu, et largement repris, un livre qu’on lui prête, "
+            },
+            {
+              "type": "italique",
+              "texte": "Sur l’intellect"
+            },
+            {
+              "type": "texte",
+              "texte": ". Le Jardin, que nous retrouverons, pousse déjà dans cette terre-là."
+            }
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une autre voix, plus tardive, nous a transmis le mot de la joie — et l’a peut-être teinté des couleurs de son propre ciel. Clément d’Alexandrie, père de l’Église, platonicien, écrit plus de cinq siècles après. Il rapporte, via un péripatéticien nommé Lykos, que Leucippe (le texte dit aussi « Leucime ») pensait ceci : la joie authentique est le but de l’âme, et on l’obtient dans la relation et la contemplation des choses belles. Le butin est maigre, et le jugement, dit Onfray, paraît bien platonicien. Qu’est-ce qu’une joie authentique, avant la théorie des Idées ? Que sont les « choses belles » ? Onfray entend pourtant, derrière ces mots que le christianisme a rendus presque inaudibles, autre chose que l’encens : une sensibilité qui célèbre la vie plutôt qu’elle ne la déteste. L’éthique grecque, quelles que soient les écoles, vise le bonheur, l’autonomie, une vie philosophique. L’hédonisme et l’eudémonisme, plaisir et bonheur, ne sont pas deux mondes séparés : le plaisir peut procurer du bonheur ; le bonheur n’exclut pas le plaisir.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Une autre voix, plus tardive, nous a transmis le mot de la joie — et l’a peut-être teinté des couleurs de son propre ciel. "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Clément d’Alexandrie",
+              "libelle": "Clément d'Alexandrie",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": ", père de l’Église, platonicien, écrit plus de cinq siècles après. Il rapporte, via un péripatéticien nommé "
+            },
+            {
+              "type": "italique",
+              "texte": "Lykos"
+            },
+            {
+              "type": "texte",
+              "texte": ", que "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Leucippe",
+              "libelle": "Leucippe",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": " (le texte dit aussi « Leucime ») pensait ceci : la joie authentique est le but de l’âme, et on l’obtient dans la relation et la contemplation des choses belles. Le butin est maigre, et le jugement, dit Onfray, paraît bien platonicien. Qu’est-ce qu’une joie authentique, avant la théorie des Idées ? Que sont les « choses belles » ? Onfray entend pourtant, derrière ces mots que le christianisme a rendus presque inaudibles, autre chose que l’encens : une sensibilité qui célèbre la vie plutôt qu’elle ne la déteste. L’éthique grecque, quelles que soient les écoles, vise le bonheur, l’autonomie, une vie philosophique. L’hédonisme et l’eudémonisme, plaisir et bonheur, ne sont pas deux mondes séparés : le plaisir peut procurer du bonheur ; le bonheur n’exclut pas le plaisir."
+            }
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Démocrite, tout proche, prendra la suite — le plaisir pris à soi-même, le rire matériel. Lucrèce, plus tard, déploiera les simulacres. Mais c’est déjà Leucippe qui a ouvert la voie.",
+          "segments": [
+            {
+              "type": "philosophe",
+              "texte": "Démocrite",
+              "libelle": "Démocrite",
+              "id": "democrite",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": ", tout proche, prendra la suite — le plaisir pris à soi-même, le rire matériel. "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Lucrèce",
+              "libelle": "Lucrèce",
+              "id": "lucrece",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": ", plus tard, déploiera les simulacres. Mais c’est déjà "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Leucippe",
+              "libelle": "Leucippe",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": " qui a ouvert la voie."
+            }
+          ]
+        },
+        {
+          "type": "intertitre",
+          "texte": "Ce qu’il nous reste à penser",
+          "role": "reste"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Que faire de si peu ? Précisément ceci, qui répond à notre entrée en matière : on peut commencer une vie philosophique sans attendre le grand livre des vainqueurs. Une physique pauvre en apparence — des atomes, du vide, des mouvements — suffit à déplacer le centre : plus d’arrière-monde pour nous juger, plus d’âme détachée du corps, plus de dieux à apaiser. L’existence se déroule sous nos yeux, ici. Et le but, s’il en est un, s’appelle une joie.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Que faire de si peu ? Précisément ceci, qui répond à notre entrée en matière : on peut commencer une vie philosophique sans attendre le grand livre des vainqueurs. Une physique pauvre en apparence — des atomes, du vide, des mouvements — suffit à déplacer le centre : plus d’arrière-monde pour nous juger, plus d’âme détachée du corps, plus de dieux à apaiser. L’existence se déroule sous nos yeux, ici. Et le but, s’il en est un, s’appelle une joie."
+            }
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Onfray conclut ainsi :",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Onfray conclut ainsi :"
+            }
+          ]
+        },
+        {
+          "type": "citation",
+          "paragraphes": [
+            "... on conclura tout de même, en ce qui concerne Leucippe de Milet, qu’il invente une physique à l’aide de laquelle il donne à l’homme une place prépondérante, centrale, et qu’il rend ainsi possible une éthique immanente, concrète, à l’aide de laquelle l’existence de tout un chacun se déroule sous ses yeux propres et non sous ceux de la divinité. Puis qu’en ligne de mire de toute vie réussie on peut élire la joie, elle-même parente intime du plaisir."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il nous reste à tenir ensemble ces deux bouts du fil : ne pas trahir le fragment, si mince, et ne pas le laisser tomber. La joie d’ici-bas n’a pas besoin d’un autre ciel pour être vraie. Encore faut-il oser la viser.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Il nous reste à tenir ensemble ces deux bouts du fil : ne pas trahir le fragment, si mince, et ne pas le laisser tomber. La joie d’ici-bas n’a pas besoin d’un autre ciel pour être vraie. Encore faut-il oser la viser."
+            }
+          ]
+        },
+        {
+          "type": "portes",
+          "pistes": [
+            {
+              "texte": "Démocrite, tout proche, et le plaisir pris à soi-même.",
+              "segments": [
+                {
+                  "type": "philosophe",
+                  "texte": "Démocrite",
+                  "libelle": "Démocrite",
+                  "id": "democrite",
+                  "cliquable": true
+                },
+                {
+                  "type": "texte",
+                  "texte": ", tout proche, et le plaisir pris à soi-même."
+                }
+              ],
+              "philosopheIds": [
+                "democrite"
+              ],
+              "ideeIds": []
+            },
+            {
+              "texte": "Les simulacres, qui iront jusqu’à Lucrèce.",
+              "segments": [
+                {
+                  "type": "texte",
+                  "texte": "Les simulacres, qui iront jusqu’à "
+                },
+                {
+                  "type": "philosophe",
+                  "texte": "Lucrèce",
+                  "libelle": "Lucrèce",
+                  "id": "lucrece",
+                  "cliquable": true
+                },
+                {
+                  "type": "texte",
+                  "texte": "."
+                }
+              ],
+              "philosopheIds": [
+                "lucrece"
+              ],
+              "ideeIds": [
+                "simulacres"
+              ]
+            },
+            {
+              "texte": "Le Jardin d’Épicure, qui devra plus qu’il ne l’avoue à cette physique.",
+              "segments": [
+                {
+                  "type": "texte",
+                  "texte": "Le Jardin d’"
+                },
+                {
+                  "type": "philosophe",
+                  "texte": "Épicure",
+                  "libelle": "Épicure",
+                  "id": "epicure",
+                  "cliquable": true
+                },
+                {
+                  "type": "texte",
+                  "texte": ", qui devra plus qu’il ne l’avoue à cette physique."
+                }
+              ],
+              "philosopheIds": [
+                "epicure"
+              ],
+              "ideeIds": [
+                "jardin"
+              ]
+            },
+            {
+              "texte": "L’hédonisme et l’eudémonisme, cette querelle de mots autour d’une même faim de vivre.",
+              "segments": [
+                {
+                  "type": "texte",
+                  "texte": "L’hédonisme et l’eudémonisme, cette querelle de mots autour d’une même faim de vivre."
+                }
+              ],
+              "philosopheIds": [],
+              "ideeIds": [
+                "eudemonisme",
+                "hedonisme"
+              ]
+            },
+            {
+              "texte": "Les dieux matériels, et le dualisme que Platon va opposer à tout cela.",
+              "segments": [
+                {
+                  "type": "texte",
+                  "texte": "Les dieux matériels, et le dualisme que "
+                },
+                {
+                  "type": "philosophe",
+                  "texte": "Platon",
+                  "libelle": "Platon",
+                  "id": "platon",
+                  "cliquable": true
+                },
+                {
+                  "type": "texte",
+                  "texte": " va opposer à tout cela."
+                }
+              ],
+              "philosopheIds": [
+                "platon"
+              ],
+              "ideeIds": [
+                "dieux-materiels",
+                "dualisme"
+              ]
+            }
+          ]
+        }
+      ],
+      "question": "Si une physique d’atomes et de vide peut fonder une éthique, quelle joie, aujourd’hui, pourrions-nous encore dire authentique — sans la demander à un autre monde ?",
+      "questionSegments": [
+        {
+          "type": "texte",
+          "texte": "Si une physique d’atomes et de vide peut fonder une éthique, quelle joie, aujourd’hui, pourrions-nous encore dire authentique — sans la demander à un autre monde ?"
+        }
+      ],
+      "volume": 1,
+      "seance": {
+        "id": "ch-102",
+        "volume": 1,
+        "numero": 2,
+        "titre": "Leucippe et la joie authentique"
+      },
+      "philosophesPhares": [
+        "epicure"
+      ],
+      "autresPhilosophes": [
+        {
+          "libelle": "Leucippe",
+          "id": null,
+          "cliquable": false,
+          "phare": true
+        },
+        {
+          "libelle": "Clément d'Alexandrie",
+          "id": null,
+          "cliquable": false,
+          "phare": true
+        },
+        {
+          "libelle": "Démocrite",
+          "id": "democrite",
+          "cliquable": true,
+          "phare": false
+        },
+        {
+          "libelle": "Platon",
+          "id": "platon",
+          "cliquable": true,
+          "phare": false
+        },
+        {
+          "libelle": "Diogène Laërce",
+          "id": null,
+          "cliquable": false,
+          "phare": false
+        },
+        {
+          "libelle": "Sextus Empiricus",
+          "id": null,
+          "cliquable": false,
+          "phare": false
+        },
+        {
+          "libelle": "Pythagore",
+          "id": null,
+          "cliquable": false,
+          "phare": false
+        },
+        {
+          "libelle": "Socrate",
+          "id": "socrate",
+          "cliquable": true,
+          "phare": false
+        },
+        {
+          "libelle": "Lucrèce",
+          "id": "lucrece",
+          "cliquable": true,
+          "phare": false
+        },
+        {
+          "libelle": "Héraclite",
+          "id": null,
+          "cliquable": false,
+          "phare": false
+        },
+        {
+          "libelle": "Parménide",
+          "id": null,
+          "cliquable": false,
+          "phare": false
+        }
+      ],
+      "idees": [
+        {
+          "libelle": "Atomisme",
+          "id": "atomisme",
+          "cliquable": true
+        },
+        {
+          "libelle": "Matérialisme",
+          "id": "materialisme",
+          "cliquable": true
+        },
+        {
+          "libelle": "Joie",
+          "id": null,
+          "cliquable": false
+        },
+        {
+          "libelle": "Hédonisme",
+          "id": "hedonisme",
+          "cliquable": true
+        },
+        {
+          "libelle": "Eudémonisme",
+          "id": "eudemonisme",
+          "cliquable": true
+        },
+        {
+          "libelle": "Simulacres",
+          "id": "simulacres",
+          "cliquable": true
+        },
+        {
+          "libelle": "Dieux matériels",
+          "id": "dieux-materiels",
+          "cliquable": true
+        },
+        {
+          "libelle": "Immanence",
+          "id": null,
+          "cliquable": false
+        },
+        {
+          "libelle": "Arrière-mondes",
+          "id": "arriere-mondes",
+          "cliquable": true
+        },
+        {
+          "libelle": "Jardin",
+          "id": "jardin",
+          "cliquable": true
+        }
+      ],
+      "epoque": {
+        "libelle": "Ve siècle av. J.-C., l'Ionie de Leucippe",
+        "anneeDebut": -480,
+        "anneeFin": -420
+      },
+      "region": {
+        "nom": "Ionie (Asie mineure)",
+        "pays": "Turquie actuelle",
+        "lieu": "Milet",
+        "lat": 37.53,
+        "lon": 27.278
+      },
+      "ambiance": "Plein été grec, mer Égée éclatante, pierre blanche ; sous un portique, un rai de lumière dorée où dansent des grains de poussière, les atomes avant la lettre.",
+      "palette": {
+        "mode": "clair",
+        "fond": "#F5EEDC",
+        "fondSecondaire": "#EAF2F0",
+        "texte": "#12304A",
+        "texteDiscret": "#3E5A70",
+        "accent": "#0B7A99",
+        "accent2": "#B87A0A",
+        "ciel": [
+          "#BFE3EE",
+          "#F5EEDC"
+        ],
+        "contrastes": {
+          "texteSurFond": 11.73,
+          "texteSurFondSecondaire": 11.93,
+          "texteDiscretSurFond": 6.25,
+          "accentSurFond": 4.26,
+          "accent2SurFond": 3.11
+        }
+      },
+      "image": {
+        "statut": "genere",
+        "prompt": "Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9. Gouache plate lumineuse : mer Égée turquoise, ville blanche de Milet, portique de pierre traversé d'un rai de lumière doré chargé de poussière, rameau d'olivier, amphore et tablette de cire.",
+        "alt": "Un portique grec en pierre claire ouvert sur la mer Égée turquoise et la ville blanche de Milet ; un rayon de lumière dorée traverse les colonnes, une branche d'olivier, une amphore et une tablette de cire au premier plan.",
+        "large": {
+          "fichier": "scenes/scene-002/large.webp",
+          "largeur": 1600,
+          "hauteur": 900,
+          "methode": "composite des trois plans"
+        },
+        "plans": [
+          {
+            "role": "fond",
+            "fichier": "scenes/scene-002/fond.webp",
+            "largeur": 1600,
+            "hauteur": 900,
+            "transparent": false,
+            "vitesse": 0.1,
+            "prompt": "Mer Égée lumineuse turquoise et bleu profond, ciel d'été avec nuages blancs, ville de pierre blanche sur un promontoire lointain, brume dorée à l'horizon. Gouache plate stylisée, azur, ivoire et or. Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
+          },
+          {
+            "role": "milieu",
+            "fichier": "scenes/scene-002/milieu.webp",
+            "largeur": 1600,
+            "hauteur": 900,
+            "transparent": true,
+            "vitesse": 0.45,
+            "prompt": "Portique grec ouvert d'un atelier de Milet : quatre colonnes doriques simples, architrave de pierre, banc bas ; un unique rai de lumière dorée tombe en biais du haut gauche, chargé de minuscules grains de poussière en suspension ; gouache plate ivoire, ocre et bleu, sur un aplat uni magenta pur (#FF00FF), sans dégradé ni sol ni ciel, tout le vide reste magenta ; détourage par clé chromatique (scripts/images/make_layers.py). Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
+          },
+          {
+            "role": "premierPlan",
+            "fichier": "scenes/scene-002/premier-plan.webp",
+            "largeur": 1600,
+            "hauteur": 900,
+            "transparent": true,
+            "vitesse": 0.9,
+            "prompt": "Premier plan : rameau d'olivier feuillu entrant par le coin haut gauche, amphore d'argile et tablette de cire avec stylet dans le coin bas droit, silhouettes bleu marine et sarcelle à reflets or, sur un aplat uni magenta pur (#FF00FF), sans dégradé ni sol ni ciel, tout le vide reste magenta ; détourage par clé chromatique (scripts/images/make_layers.py). Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
+          }
+        ],
+        "legende": "Illustration générée par IA"
+      },
+      "derive": {
+        "epoque": true,
+        "region": true,
+        "ambiance": true,
+        "palette": true,
+        "image": true
+      }
+    },
+    {
+      "id": "scene-003",
+      "numero": 3,
+      "ordre": 3,
+      "titre": "Portrait de Démocrite",
+      "accroche": "La scène précédente nous a laissé une question de joie, et un nom au seuil : Démocrite. Avant d’ouvrir l’éthique que sa physique rend possible, il faut un visage. Pas un traité encore : un homme d’Abdère, contemporain de Platon, que l’on a trop vite rangé parmi les « présocratiques ». Venez. On va d’abord le regarder vivre.",
+      "accrocheSegments": [
+        {
+          "type": "texte",
+          "texte": "La scène précédente nous a laissé une question de joie, et un nom au seuil : "
+        },
+        {
+          "type": "philosophe",
+          "texte": "Démocrite",
+          "libelle": "Démocrite",
+          "id": "democrite",
+          "cliquable": true
+        },
+        {
+          "type": "texte",
+          "texte": ". Avant d’ouvrir l’éthique que sa physique rend possible, il faut un visage. Pas un traité encore : un homme d’Abdère, contemporain de "
+        },
+        {
+          "type": "philosophe",
+          "texte": "Platon",
+          "libelle": "Platon",
+          "id": "platon",
+          "cliquable": true
+        },
+        {
+          "type": "texte",
+          "texte": ", que l’on a trop vite rangé parmi les « présocratiques ». Venez. On va d’abord le regarder vivre."
+        }
+      ],
+      "blocs": [
+        {
+          "type": "intertitre",
+          "texte": "Ce que le nom « présocratique » a voulu cacher",
+          "role": "corps"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Onfray commence par un malentendu. On range Démocrite parmi les présocratiques, comme si l’étiquette allait de soi. Or le mot est sans ambiguïté : avant Socrate. Les dates, elles, disent autre chose. Démocrite n’est pas un précurseur perdu dans la brume d’avant : il est, très exactement, le contemporain de Platon.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Onfray commence par un malentendu. On range "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Démocrite",
+              "libelle": "Démocrite",
+              "id": "democrite",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": " parmi les présocratiques, comme si l’étiquette allait de soi. Or le mot est sans ambiguïté : avant "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Socrate",
+              "libelle": "Socrate",
+              "id": "socrate",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": ". Les dates, elles, disent autre chose. "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Démocrite",
+              "libelle": "Démocrite",
+              "id": "democrite",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": " n’est pas un précurseur perdu dans la brume d’avant : il est, très exactement, le contemporain de "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Platon",
+              "libelle": "Platon",
+              "id": "platon",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il l’écrit ainsi :",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Il l’écrit ainsi :"
+            }
+          ]
+        },
+        {
+          "type": "citation",
+          "paragraphes": [
+            "Démocrite n’est pas plus présocratique que Platon lui-même. Au regard des dates, il mérite d’ailleurs plutôt l’épithète de postsocratique! Son activité coïncide très exactement avec celle de Platon (427-347 av. J.-C). Son œuvre s’épanouit d’ailleurs dans un temps semblable et sur des positions théoriques radicalement opposées : Démocrite ne croit qu’aux atomes et au vide, il congédie doucement les dieux puis fait place nette pour les hommes, il célèbre le réel concret et immanent, il invite à une existence jubilatoire; pour sa part, Platon enseigne les idées, les concepts purs évoluant dans un monde céleste, il sacrifie à une puissance démiurgique et donne aux dieux le pouvoir architectonique sur le monde, il enseigne à se détourner du sensible au profit du seul intelligible, enfin il transforme l’existence en perpétuelle occasion de renoncement. Deux hommes, deux mondes, deux lignages s’opposent terme à terme."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Deux lignages, et déjà deux régimes : les vainqueurs et les vaincus. Les premiers iront jusqu’à dénier aux seconds le nom même de philosophe. Voici l’anecdote, conservée par Aristoxène :",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Deux lignages, et déjà deux régimes : les vainqueurs et les vaincus. Les premiers iront jusqu’à dénier aux seconds le nom même de philosophe. Voici l’anecdote, conservée par "
+            },
+            {
+              "type": "italique",
+              "texte": "Aristoxène"
+            },
+            {
+              "type": "texte",
+              "texte": " :"
+            }
+          ]
+        },
+        {
+          "type": "citation",
+          "paragraphes": [
+            "Le combat date, et une anecdote le résume superbement : l’histoire est rapportée par Aristoxène dans ses Mémoires historiques, où l’on apprend que Platon a envisagé de collecter les œuvres de Démocrite afin d’y mettre le feu! Un philosophe auteur d’un autodafé contre un autre philosophe, le fait mérite d’être souligné...",
+            "Deux pythagoriciens – les options métaphysiques n’interdisaient pas la proximité des hommes... –, Amyclas et Clinias, l’en ont dissuadé. Non pas qu’ils trouvaient l’idée impensable, le geste indéfendable ou le projet détestable, mais ils estimaient que les livres de Démocrite existaient en un trop grand nombre d’exemplaires pour envisager réellement de rayer son nom de la planète philosophique... Platon, qui voulait exclure les poètes de sa société idéale, ne manquait pas de cohérence et de suite dans les idées en poursuivant de sa vindicte un philosophe dont le tort consistait à ne pas penser comme lui !"
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour achever autrement le dessein, Platon s’y prend, dit Onfray, avec une petitesse : dans les deux mille pages de ses dialogues, le nom de Démocrite n’apparaît pas une seule fois, encore moins ses thèses. Aristippe de Cyrène, les cyniques, connaîtront le même silence. Ce n’est pas qu’ils n’ont pas existé : c’est qu’on peut effacer un matérialiste sans même lui accorder le débat.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Pour achever autrement le dessein, "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Platon",
+              "libelle": "Platon",
+              "id": "platon",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": " s’y prend, dit Onfray, avec une petitesse : dans les deux mille pages de ses dialogues, le nom de "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Démocrite",
+              "libelle": "Démocrite",
+              "id": "democrite",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": " n’apparaît pas une seule fois, encore moins ses thèses. "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Aristippe de Cyrène",
+              "libelle": "Aristippe de Cyrène",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": ", les cyniques, connaîtront le même silence. Ce n’est pas qu’ils n’ont pas existé : c’est qu’on peut effacer un matérialiste sans même lui accorder le débat."
+            }
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pourtant Démocrite a survécu. Soixante-dix titres, une réputation immense — la lecture publique de son Grand système du monde avait fait date —, et, aujourd’hui encore, près de vingt pour cent du corpus dit présocratique, contre six pour Héraclite et trois pour Parménide. La bibliographie, elle, reste désespérément maigre. On ne vit pas impunément, écrit Onfray, sous le régime philosophique platonicien.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Pourtant "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Démocrite",
+              "libelle": "Démocrite",
+              "id": "democrite",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": " a survécu. Soixante-dix titres, une réputation immense — la lecture publique de son "
+            },
+            {
+              "type": "italique",
+              "texte": "Grand système du monde"
+            },
+            {
+              "type": "texte",
+              "texte": " avait fait date —, et, aujourd’hui encore, près de vingt pour cent du corpus dit présocratique, contre six pour "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Héraclite",
+              "libelle": "Héraclite",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": " et trois pour "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Parménide",
+              "libelle": "Parménide",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": ". La bibliographie, elle, reste désespérément maigre. On ne vit pas impunément, écrit Onfray, sous le régime philosophique platonicien."
+            }
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Qui est l’homme ? Natif d’Abdère, en Thrace : ce n’est pas Athènes. Les Athéniens tenaient les Thraces pour des esprits un peu lourds. Le père laisse un héritage ; Démocrite en prend sa part, avec ses trois frères, et la brûle en voyage. L’Inde et ses gymnosophistes, les mages chaldéens, les prêtres d’Égypte : de ce passage naît, dit Onfray, la première pensée matérialiste constituée comme telle. Au retour, l’argent ne l’intéresse plus que comme moyen d’une vie plus simple. On le voit dans une cabane, au fond d’un jardin, ou marchant dans les cimetières. Des statues s’élèvent à son effigie.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Qui est l’homme ? Natif d’Abdère, en Thrace : ce n’est pas Athènes. Les Athéniens tenaient les Thraces pour des esprits un peu lourds. Le père laisse un héritage ; "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Démocrite",
+              "libelle": "Démocrite",
+              "id": "democrite",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": " en prend sa part, avec ses trois frères, et la brûle en voyage. L’Inde et ses gymnosophistes, les mages chaldéens, les prêtres d’Égypte : de ce passage naît, dit Onfray, la première pensée matérialiste constituée comme telle. Au retour, l’argent ne l’intéresse plus que comme moyen d’une vie plus simple. On le voit dans une cabane, au fond d’un jardin, ou marchant dans les cimetières. Des statues s’élèvent à son effigie."
+            }
+          ]
+        },
+        {
+          "type": "intertitre",
+          "texte": "Les voix qui répondent",
+          "role": "voix"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le couple est posé. Platon ne discute pas : il rêve le feu, puis le silence. Amyclas et Clinias ont au moins sauvé les livres. Ce n’est pas un débat. C’est un sursis.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Le couple est posé. "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Platon",
+              "libelle": "Platon",
+              "id": "platon",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": " ne discute pas : il rêve le feu, puis le silence. "
+            },
+            {
+              "type": "italique",
+              "texte": "Amyclas"
+            },
+            {
+              "type": "texte",
+              "texte": " et "
+            },
+            {
+              "type": "italique",
+              "texte": "Clinias"
+            },
+            {
+              "type": "texte",
+              "texte": " ont au moins sauvé les livres. Ce n’est pas un débat. C’est un sursis."
+            }
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Socrate, lui, est le pivot de l’étiquette, et l’occasion manquée du portrait. On prétend que Démocrite, déjà célèbre, se rendit à Athènes, assista à ce qu’Onfray appelle un happening de Socrate sur l’agora, et repartit sans se faire reconnaître. Deux contemporains, deux voies, et pas de dialogue. L’histoire officielle a fait de l’un le commencement de la philosophie ; de l’autre, elle a fait un avant-propos.",
+          "segments": [
+            {
+              "type": "philosophe",
+              "texte": "Socrate",
+              "libelle": "Socrate",
+              "id": "socrate",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": ", lui, est le pivot de l’étiquette, et l’occasion manquée du portrait. On prétend que "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Démocrite",
+              "libelle": "Démocrite",
+              "id": "democrite",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": ", déjà célèbre, se rendit à Athènes, assista à ce qu’Onfray appelle un happening de "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Socrate",
+              "libelle": "Socrate",
+              "id": "socrate",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": " sur l’agora, et repartit sans se faire reconnaître. Deux contemporains, deux voies, et pas de dialogue. L’histoire officielle a fait de l’un le commencement de la philosophie ; de l’autre, elle a fait un avant-propos."
+            }
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "D’autres voix composent le visage. Dans un port, Démocrite remarque l’intelligence d’un portefaix : il l’achète, le fait secrétaire, et cet homme deviendra Protagoras, l’affirmateur de l’homme mesure de toute chose. Voilà déjà une filiation entre le matérialisme abdéritain et la sophistique. Plus tard, en compagnie d’Hippocrate, il salue le soir une jeune fille, et le lendemain une dame : la nuit a changé les simulacres. Tertullien, père de l’Église, racontera qu’à la fin de sa vie le philosophe se serait brûlé les yeux avec un bouclier tourné vers le soleil, pour n’être plus troublé par l’image des femmes. Onfray n’y voit pas une confession : une critique chrétienne de la théorie des simulacres, et peut-être le geste d’un sage qui se soustrait au visible pour mieux voir.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "D’autres voix composent le visage. Dans un port, "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Démocrite",
+              "libelle": "Démocrite",
+              "id": "democrite",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": " remarque l’intelligence d’un portefaix : il l’achète, le fait secrétaire, et cet homme deviendra "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Protagoras",
+              "libelle": "Protagoras",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": ", l’affirmateur de l’homme mesure de toute chose. Voilà déjà une filiation entre le matérialisme abdéritain et la sophistique. Plus tard, en compagnie d’"
+            },
+            {
+              "type": "italique",
+              "texte": "Hippocrate"
+            },
+            {
+              "type": "texte",
+              "texte": ", il salue le soir une jeune fille, et le lendemain une dame : la nuit a changé les simulacres. "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Tertullien",
+              "libelle": "Tertullien",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": ", père de l’Église, racontera qu’à la fin de sa vie le philosophe se serait brûlé les yeux avec un bouclier tourné vers le soleil, pour n’être plus troublé par l’image des femmes. Onfray n’y voit pas une confession : une critique chrétienne de la théorie des simulacres, et peut-être le geste d’un sage qui se soustrait au visible pour mieux voir."
+            }
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Jusqu’à la mort. On lui prête, dit Onfray, plus de cent ans. Sa sœur lui demande de différer un peu son trépas, le temps de sacrifier aux dieux selon le calendrier. Lui qui ne croit guère à ces fictions accepte, par élégance.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Jusqu’à la mort. On lui prête, dit Onfray, plus de cent ans. Sa sœur lui demande de différer un peu son trépas, le temps de sacrifier aux dieux selon le calendrier. Lui qui ne croit guère à ces fictions accepte, par élégance."
+            }
+          ]
+        },
+        {
+          "type": "citation",
+          "paragraphes": [
+            "Pour ce faire, Démocrite, qui ne croyait probablement guère aux fictions de sa sœur... se contente du parfum de quelques petits pains placés à portée de nez. L'exploit olfactif lui permet de survivre trois jours, le temps nécessaire aux ablutions familiales et à la mise en règle de sa sœur avec le ciel. Appétit modeste mais sagesse immense, il rend son dernier souffle non sans avoir précisé ses dernières volontés : que son cadavre soit conservé dans du miel..."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le miel, Onfray n’y croit pas tout à fait : trop contradictoire, peut-être, avec une physique où les atomes suffisent, et où survivre dans un pissenlit est encore une survie. Qu’importe : l’anecdote n’est pas un potin. Elle enseigne une vie philosophique. Diogène Laërce en a conservé des milliers, que l’on dédaigne trop souvent. Onfray les prend au sérieux : un matérialiste vit sa pensée jusqu’au dernier souffle, et jusque dans la courtoisie envers ceux qui ne partagent pas sa physique.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Le miel, Onfray n’y croit pas tout à fait : trop contradictoire, peut-être, avec une physique où les atomes suffisent, et où survivre dans un pissenlit est encore une survie. Qu’importe : l’anecdote n’est pas un potin. Elle enseigne une vie philosophique. "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Diogène Laërce",
+              "libelle": "Diogène Laërce",
+              "id": null,
+              "cliquable": false
+            },
+            {
+              "type": "texte",
+              "texte": " en a conservé des milliers, que l’on dédaigne trop souvent. Onfray les prend au sérieux : un matérialiste vit sa pensée jusqu’au dernier souffle, et jusque dans la courtoisie envers ceux qui ne partagent pas sa physique."
+            }
+          ]
+        },
+        {
+          "type": "intertitre",
+          "texte": "Ce qu’il nous reste à penser",
+          "role": "reste"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Nous avions demandé quelle joie authentique une physique d’atomes pouvait encore fonder, sans la demander à un autre monde. Le portrait ne referme pas la question : il lui donne un corps. Avant même le traité d’éthique — ce sera pour la scène suivante, le plaisir pris à soi-même, le rire —, Démocrite a déjà une manière d’habiter : voyager vraiment, se taire à Athènes, former un portefaix, rire d’un simulacre, et retenir encore trois jours sa mort par le seul parfum du pain, pour laisser à sa sœur le temps de ses rites.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Nous avions demandé quelle joie authentique une physique d’atomes pouvait encore fonder, sans la demander à un autre monde. Le portrait ne referme pas la question : il lui donne un corps. Avant même le traité d’éthique — ce sera pour la scène suivante, le plaisir pris à soi-même, le rire —, "
+            },
+            {
+              "type": "philosophe",
+              "texte": "Démocrite",
+              "libelle": "Démocrite",
+              "id": "democrite",
+              "cliquable": true
+            },
+            {
+              "type": "texte",
+              "texte": " a déjà une manière d’habiter : voyager vraiment, se taire à Athènes, former un portefaix, rire d’un simulacre, et retenir encore trois jours sa mort par le seul parfum du pain, pour laisser à sa sœur le temps de ses rites."
+            }
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Cette joie-là n’attend pas un ciel. Elle ne méprise pas non plus ceux qui en ont un. Elle se prend ici, dans le sensible, dans l’ironie, dans une élégance toute matérielle.",
+          "segments": [
+            {
+              "type": "texte",
+              "texte": "Cette joie-là n’attend pas un ciel. Elle ne méprise pas non plus ceux qui en ont un. Elle se prend ici, dans le sensible, dans l’ironie, dans une élégance toute matérielle."
+            }
+          ]
+        },
+        {
+          "type": "portes",
+          "pistes": [
+            {
+              "texte": "Le plaisir pris à soi-même, et le rire de Démocrite, que la scène suivante ouvrira.",
+              "segments": [
+                {
+                  "type": "texte",
+                  "texte": "Le plaisir pris à soi-même, et le rire de "
+                },
+                {
+                  "type": "philosophe",
+                  "texte": "Démocrite",
+                  "libelle": "Démocrite",
+                  "id": "democrite",
+                  "cliquable": true
+                },
+                {
+                  "type": "texte",
+                  "texte": ", que la scène suivante ouvrira."
+                }
+              ],
+              "philosopheIds": [
+                "democrite"
+              ],
+              "ideeIds": []
+            },
+            {
+              "texte": "Les simulacres, déjà à l’œuvre dans l’odeur et le regard, qui iront jusqu’à Lucrèce.",
+              "segments": [
+                {
+                  "type": "texte",
+                  "texte": "Les simulacres, déjà à l’œuvre dans l’odeur et le regard, qui iront jusqu’à "
+                },
+                {
+                  "type": "philosophe",
+                  "texte": "Lucrèce",
+                  "libelle": "Lucrèce",
+                  "id": "lucrece",
+                  "cliquable": true
+                },
+                {
+                  "type": "texte",
+                  "texte": "."
+                }
+              ],
+              "philosopheIds": [
+                "lucrece"
+              ],
+              "ideeIds": [
+                "simulacres"
+              ]
+            },
+            {
+              "texte": "Protagoras et la sophistique, nés au port.",
+              "segments": [
+                {
+                  "type": "philosophe",
+                  "texte": "Protagoras",
+                  "libelle": "Protagoras",
+                  "id": null,
+                  "cliquable": false
+                },
+                {
+                  "type": "texte",
+                  "texte": " et la sophistique, nés au port."
+                }
+              ],
+              "philosopheIds": [],
+              "ideeIds": []
+            },
+            {
+              "texte": "L’idéalisme de Platon, qui a rêvé le feu puis le silence.",
+              "segments": [
+                {
+                  "type": "texte",
+                  "texte": "L’idéalisme de "
+                },
+                {
+                  "type": "philosophe",
+                  "texte": "Platon",
+                  "libelle": "Platon",
+                  "id": "platon",
+                  "cliquable": true
+                },
+                {
+                  "type": "texte",
+                  "texte": ", qui a rêvé le feu puis le silence."
+                }
+              ],
+              "philosopheIds": [
+                "platon"
+              ],
+              "ideeIds": [
+                "idealisme"
+              ]
+            },
+            {
+              "texte": "La vie philosophique comme quotidien d’une pensée, et cette mort différée, qui est déjà une éthique.",
+              "segments": [
+                {
+                  "type": "texte",
+                  "texte": "La vie philosophique comme quotidien d’une pensée, et cette mort différée, qui est déjà une éthique."
+                }
+              ],
+              "philosopheIds": [],
+              "ideeIds": [
+                "mort"
+              ]
+            }
+          ]
+        }
+      ],
+      "question": "Si une vie matérialiste peut être courtoise jusqu’à la mort envers des fictions qu’elle ne partage pas, que devons-nous, aujourd’hui, à ceux qui n’habitent pas le même monde que le nôtre — sans pour autant leur céder le ciel ?",
+      "questionSegments": [
+        {
+          "type": "texte",
+          "texte": "Si une vie matérialiste peut être courtoise jusqu’à la mort envers des fictions qu’elle ne partage pas, que devons-nous, aujourd’hui, à ceux qui n’habitent pas le même monde que le nôtre — sans pour autant leur céder le ciel ?"
+        }
+      ],
+      "volume": 1,
+      "seance": {
+        "id": "ch-103",
+        "volume": 1,
+        "numero": 3,
+        "titre": "Portrait de Démocrite"
+      },
+      "philosophesPhares": [
+        "democrite",
+        "platon",
+        "socrate"
+      ],
+      "autresPhilosophes": [
+        {
+          "libelle": "Leucippe",
+          "id": null,
+          "cliquable": false,
+          "phare": false
+        },
+        {
+          "libelle": "Protagoras",
+          "id": null,
+          "cliquable": false,
+          "phare": false
+        },
+        {
+          "libelle": "Tertullien",
+          "id": null,
+          "cliquable": false,
+          "phare": false
+        },
+        {
+          "libelle": "Diogène Laërce",
+          "id": null,
+          "cliquable": false,
+          "phare": false
+        },
+        {
+          "libelle": "Héraclite",
+          "id": null,
+          "cliquable": false,
+          "phare": false
+        },
+        {
+          "libelle": "Parménide",
+          "id": null,
+          "cliquable": false,
+          "phare": false
+        },
+        {
+          "libelle": "Aristippe de Cyrène",
+          "id": null,
+          "cliquable": false,
+          "phare": false
+        },
+        {
+          "libelle": "Lucrèce",
+          "id": "lucrece",
+          "cliquable": true,
+          "phare": false
+        }
+      ],
+      "idees": [
+        {
+          "libelle": "Idéalisme",
+          "id": "idealisme",
+          "cliquable": true
+        },
+        {
+          "libelle": "Matérialisme",
+          "id": "materialisme",
+          "cliquable": true
+        },
+        {
+          "libelle": "Dualisme",
+          "id": "dualisme",
+          "cliquable": true
+        },
+        {
+          "libelle": "Monisme",
+          "id": "monisme",
+          "cliquable": true
+        },
+        {
+          "libelle": "Atomisme",
+          "id": "atomisme",
+          "cliquable": true
+        },
+        {
+          "libelle": "Vie philosophique",
+          "id": null,
+          "cliquable": false
+        },
+        {
+          "libelle": "Hédonisme",
+          "id": "hedonisme",
+          "cliquable": true
+        },
+        {
+          "libelle": "Idéal ascétique",
+          "id": "ideal-ascetique",
+          "cliquable": true
+        },
+        {
+          "libelle": "Simulacres",
+          "id": "simulacres",
+          "cliquable": true
+        },
+        {
+          "libelle": "Immanence",
+          "id": null,
+          "cliquable": false
+        },
+        {
+          "libelle": "Joie",
+          "id": null,
+          "cliquable": false
+        },
+        {
+          "libelle": "Mort",
+          "id": "mort",
+          "cliquable": true
+        }
+      ],
+      "epoque": {
+        "libelle": "Ve–IVe siècle av. J.-C., le temps de Démocrite et de Platon",
+        "anneeDebut": -460,
+        "anneeFin": -370
+      },
+      "region": {
+        "nom": "Thrace",
+        "pays": "Grèce actuelle",
+        "lieu": "Abdère, sur la côte thrace",
+        "lat": 40.955,
+        "lon": 24.985
+      },
+      "ambiance": "Heure dorée sur une colline de Thrace : un jardin et sa cabane de pierre, ruches et jarres de miel, stèles dans l'herbe, un voyageur qui marche vers la mer ; ton de linogravure, chaleureux et malicieux.",
+      "palette": {
+        "mode": "clair",
+        "fond": "#EBD9A8",
+        "fondSecondaire": "#F5E9C4",
+        "texte": "#2A1F0E",
+        "texteDiscret": "#5A4420",
+        "accent": "#9C3D12",
+        "accent2": "#4F6B2A",
+        "ciel": [
+          "#F2B35C",
+          "#EBD9A8"
+        ],
+        "contrastes": {
+          "texteSurFond": 11.55,
+          "texteSurFondSecondaire": 13.33,
+          "texteDiscretSurFond": 6.58,
+          "accentSurFond": 4.86,
+          "accent2SurFond": 4.33
+        }
+      },
+      "image": {
+        "statut": "genere",
+        "prompt": "Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9. Linogravure à l'encre noire et aplats miel, terre cuite et vert olive sur papier crème : colline de Thrace à l'heure dorée, cabane de pierre, ruches, jarres de miel, cyprès, stèles, voyageur de dos marchant vers la mer.",
+        "alt": "Linogravure d'une colline de Thrace au soleil couchant : une cabane de pierre avec des ruches et des jarres de miel, un cyprès, des stèles dans l'herbe et un voyageur de dos qui marche vers la mer.",
+        "large": {
+          "fichier": "scenes/scene-003/large.webp",
+          "largeur": 1600,
+          "hauteur": 900,
+          "methode": "image unique 16:9"
+        },
+        "profondeur": {
+          "fichier": "scenes/scene-003/profondeur.webp",
+          "largeur": 800,
+          "hauteur": 450,
+          "methode": "approximation par dégradé vertical et luminance (à remplacer par une carte de profondeur calculée)"
+        },
+        "legende": "Illustration générée par IA"
+      },
+      "derive": {
+        "epoque": true,
+        "region": true,
+        "ambiance": true,
+        "palette": true,
+        "image": true
+      }
+    }
+  ],
+  "index": {
+    "philosophes": {
+      "aristote": [
+        "scene-001"
+      ],
+      "democrite": [
+        "scene-001",
+        "scene-002",
+        "scene-003"
+      ],
+      "epicure": [
+        "scene-001",
+        "scene-002"
+      ],
+      "hegel": [
+        "scene-001"
+      ],
+      "lucrece": [
+        "scene-002",
+        "scene-003"
+      ],
+      "nietzsche": [
+        "scene-001"
+      ],
+      "platon": [
+        "scene-001",
+        "scene-002",
+        "scene-003"
+      ],
+      "socrate": [
+        "scene-001",
+        "scene-002",
+        "scene-003"
+      ]
+    },
+    "idees": {
+      "arriere-mondes": [
+        "scene-001",
+        "scene-002"
+      ],
+      "atomisme": [
+        "scene-001",
+        "scene-002",
+        "scene-003"
+      ],
+      "dieux-materiels": [
+        "scene-002"
+      ],
+      "dualisme": [
+        "scene-003"
+      ],
+      "eudemonisme": [
+        "scene-002"
+      ],
+      "hedonisme": [
+        "scene-002",
+        "scene-003"
+      ],
+      "ideal-ascetique": [
+        "scene-003"
+      ],
+      "idealisme": [
+        "scene-001",
+        "scene-003"
+      ],
+      "jardin": [
+        "scene-001",
+        "scene-002"
+      ],
+      "materialisme": [
+        "scene-001",
+        "scene-002",
+        "scene-003"
+      ],
+      "monisme": [
+        "scene-003"
+      ],
+      "mort": [
+        "scene-003"
+      ],
+      "simulacres": [
+        "scene-002",
+        "scene-003"
+      ]
+    }
+  }
+}

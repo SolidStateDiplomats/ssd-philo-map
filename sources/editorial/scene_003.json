@@ -1,0 +1,52 @@
+{
+  "derive": {
+    "epoque": true,
+    "region": true,
+    "ambiance": true,
+    "palette": true,
+    "image": true
+  },
+  "epoque": {
+    "libelle": "Ve–IVe siècle av. J.-C., le temps de Démocrite et de Platon",
+    "anneeDebut": -460,
+    "anneeFin": -370
+  },
+  "region": {
+    "nom": "Thrace",
+    "pays": "Grèce actuelle",
+    "lieu": "Abdère, sur la côte thrace",
+    "lat": 40.955,
+    "lon": 24.985
+  },
+  "ambiance": "Heure dorée sur une colline de Thrace : un jardin et sa cabane de pierre, ruches et jarres de miel, stèles dans l'herbe, un voyageur qui marche vers la mer ; ton de linogravure, chaleureux et malicieux.",
+  "palette": {
+    "mode": "clair",
+    "fond": "#EBD9A8",
+    "fondSecondaire": "#F5E9C4",
+    "texte": "#2A1F0E",
+    "texteDiscret": "#5A4420",
+    "accent": "#9C3D12",
+    "accent2": "#4F6B2A",
+    "ciel": [
+      "#F2B35C",
+      "#EBD9A8"
+    ]
+  },
+  "image": {
+    "statut": "genere",
+    "prompt": "Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9. Linogravure à l'encre noire et aplats miel, terre cuite et vert olive sur papier crème : colline de Thrace à l'heure dorée, cabane de pierre, ruches, jarres de miel, cyprès, stèles, voyageur de dos marchant vers la mer.",
+    "alt": "Linogravure d'une colline de Thrace au soleil couchant : une cabane de pierre avec des ruches et des jarres de miel, un cyprès, des stèles dans l'herbe et un voyageur de dos qui marche vers la mer.",
+    "large": {
+      "fichier": "scenes/scene-003/large.webp",
+      "largeur": 1600,
+      "hauteur": 900,
+      "methode": "image unique 16:9"
+    },
+    "profondeur": {
+      "fichier": "scenes/scene-003/profondeur.webp",
+      "largeur": 800,
+      "hauteur": 450,
+      "methode": "approximation par dégradé vertical et luminance (à remplacer par une carte de profondeur calculée)"
+    }
+  }
+}

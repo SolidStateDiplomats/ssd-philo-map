@@ -92,10 +92,12 @@ a:hover { color: var(--terracotta-deep); }
   flex-wrap: wrap;
   align-items: center;
   gap: 0.8rem 1.4rem;
-  width: min(1240px, calc(100% - 1.5rem));
-  margin: 0 auto;
-  padding: 1rem 0 0.9rem;
-  border-bottom: 1px solid var(--line);
+  width: auto;
+  margin: 0;
+  padding: 1rem max(0.75rem, calc((100% - 1240px) / 2)) 0.9rem;
+  background: #fbf8f2;
+  color: #1c1915;
+  border-bottom: 1px solid rgba(28, 25, 21, 0.14);
 }
 
 .logo { text-decoration: none; color: inherit; min-width: 12rem; }
@@ -118,7 +120,7 @@ a:hover { color: var(--terracotta-deep); }
 
 .nav { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; }
 .nav a {
-  color: var(--ink);
+  color: #1c1915;
   text-decoration: none;
   font-size: 1rem;
   border-bottom: 1px solid transparent;
@@ -129,8 +131,9 @@ a:hover { color: var(--terracotta-deep); }
 .site-footer {
   margin-top: 3rem;
   padding: 1.4rem 0 2rem;
-  border-top: 1px solid var(--line);
-  color: var(--muted);
+  background: #fbf8f2;
+  color: #5e564c;
+  border-top: 1px solid rgba(28, 25, 21, 0.14);
   font-size: 0.95rem;
 }
 .site-footer .wrap { display: flex; flex-wrap: wrap; gap: 0.6rem 1.5rem; justify-content: space-between; }
