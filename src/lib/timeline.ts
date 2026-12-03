@@ -1,4 +1,5 @@
 import { formatAxisYear, uncertaintyRadius } from "./format";
+import { BANDES_FRISE } from "./periodes";
 import type { PrecisionDate } from "./types";
 
 export interface TimelineInput {
@@ -31,6 +32,14 @@ export interface TimelineItemLayout {
   hollow: boolean;
 }
 
+export interface TimelineBand {
+  id: string;
+  nom: string;
+  annee: number;
+  x: number;
+  width: number;
+}
+
 export interface TimelineLayout {
   width: number;
   height: number;
@@ -39,6 +48,7 @@ export interface TimelineLayout {
   pxPerYear: number;
   axisY: number;
   ticks: TimelineTick[];
+  bands: TimelineBand[];
   items: TimelineItemLayout[];
 }
 
@@ -113,6 +123,20 @@ export function layoutTimeline(people: TimelineInput[]): TimelineLayout | null {
     };
   });
 
+  const bands: TimelineBand[] = [];
+  for (const bande of BANDES_FRISE) {
+    const start = Math.max(bande.from, minYear);
+    const end = Math.min(bande.to, maxYear);
+    if (end - start < 8) continue;
+    bands.push({
+      id: bande.id,
+      nom: bande.nom,
+      annee: (start + end) / 2,
+      x: xOf(start),
+      width: Math.max(0, xOf(end) - xOf(start)),
+    });
+  }
+
   const ticks: TimelineTick[] = [];
   const step = 100;
   for (let year = Math.ceil(minYear / step) * step; year <= maxYear; year += step) {
@@ -128,6 +152,7 @@ export function layoutTimeline(people: TimelineInput[]): TimelineLayout | null {
     pxPerYear: PX_PER_YEAR,
     axisY,
     ticks,
+    bands,
     items,
   };
 }

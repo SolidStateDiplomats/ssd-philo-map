@@ -13,10 +13,10 @@ const PUBLISHED: Philosophe["statut"] = "Validé";
  * Lien publié seulement si son statut est « Validé » et si les deux extrémités le sont.
  * En aperçu, tout le fichier est conservé dès que les deux extrémités existent.
  */
-export function selectPublished(data: PhiloSnapshot, preview: boolean): Published {
+export function selectPublished(data: PhiloSnapshot, preview: boolean, liensSource?: Lien[]): Published {
   const philosophes = data.philosophes.filter((person) => preview || person.statut === PUBLISHED);
   const ids = new Set(philosophes.map((person) => person.id));
-  const liens = data.liens.filter((link) => {
+  const liens = (liensSource ?? data.liens ?? []).filter((link) => {
     if (!ids.has(link.de) || !ids.has(link.vers)) return false;
     if (preview) return true;
     return link.statut === PUBLISHED;

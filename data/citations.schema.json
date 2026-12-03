@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Instantané data/citations.json",
+  "description": "Citations verbatim longues Validé. Minutage « à aligner » exporté comme null. Aucune URL Notion.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "generatedFrom",
+    "generatedAt",
+    "citations"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.1.0"
+    },
+    "generatedFrom": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "fixture": {
+      "type": "boolean"
+    },
+    "citations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "texte",
+          "contexte",
+          "locuteur",
+          "philosopheId",
+          "ideeIds",
+          "positionId",
+          "seance",
+          "minutageDebut",
+          "minutageFin"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "texte": {
+            "type": "string",
+            "minLength": 1
+          },
+          "contexte": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "locuteur": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "Onfray",
+              "philosophe cité",
+              null
+            ]
+          },
+          "philosopheId": {
+            "type": "string"
+          },
+          "ideeIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "positionId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "seance": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "volume": {
+                "type": "integer"
+              },
+              "numero": {
+                "type": "integer"
+              },
+              "titre": {
+                "type": "string"
+              }
+            }
+          },
+          "minutageDebut": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^(?:[0-9]{1,2}:)?[0-9]{1,2}:[0-9]{2}$"
+          },
+          "minutageFin": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^(?:[0-9]{1,2}:)?[0-9]{1,2}:[0-9]{2}$"
+          }
+        }
+      }
+    }
+  }
+}

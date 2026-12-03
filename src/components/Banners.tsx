@@ -3,12 +3,12 @@ export function Banners({ fixture, preview }: { fixture: boolean; preview: boole
     <>
       {fixture ? (
         <div className="banner banner-fixture" role="status">
-          <strong>Données d’exemple.</strong> Cet aperçu repose sur une fixture, pas sur l’instantané Notion.
+          <strong>Données d’exemple.</strong> Ces pages reposent sur un jeu d’essai, pas sur les fiches retenues pour le site.
         </div>
       ) : null}
       {preview ? (
         <div className="banner banner-preview" role="status">
-          <strong>Aperçu : données non validées.</strong> Les fiches et les liens affichés ne sont pas tous au statut « Validé ».
+          <strong>Aperçu.</strong> Certaines fiches affichées ne sont pas encore celles du site.
         </div>
       ) : null}
     </>

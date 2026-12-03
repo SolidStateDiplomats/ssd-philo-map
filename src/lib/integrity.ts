@@ -73,7 +73,7 @@ export function assertIntegrity(data: PhiloSnapshot): void {
     seanceIds.add(seance.id);
   }
   const linkIds = new Set<string>();
-  for (const link of data.liens) {
+  for (const link of data.liens ?? []) {
     if (linkIds.has(link.id)) errors.push(`Identifiant de lien en double : ${link.id}.`);
     linkIds.add(link.id);
     checkLink(link, ids, seanceIds, errors);

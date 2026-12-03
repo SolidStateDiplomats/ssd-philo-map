@@ -1,0 +1,35 @@
+{
+  "numero": 2,
+  "titre": "Leucippe et la joie authentique",
+  "statut": "Publiée",
+  "volume_ch": 1,
+  "seance_titre": "Leucippe et la joie authentique",
+  "philosophes_phares": [
+    "Leucippe",
+    "Épicure",
+    "Clément d'Alexandrie"
+  ],
+  "autres_philosophes": [
+    "Démocrite",
+    "Platon",
+    "Diogène Laërce",
+    "Sextus Empiricus",
+    "Pythagore",
+    "Socrate",
+    "Lucrèce",
+    "Héraclite",
+    "Parménide"
+  ],
+  "idees": [
+    "Atomisme",
+    "Matérialisme",
+    "Joie",
+    "Hédonisme",
+    "Eudémonisme",
+    "Simulacres",
+    "Dieux matériels",
+    "Immanence",
+    "Arrière-mondes",
+    "Jardin"
+  ]
+}

@@ -1,12 +1,12 @@
 import { Timeline, type TimelinePerson } from "@/components/Timeline";
 import { getCorpus } from "@/lib/corpus";
-import { formatLieux, formatLife, precisionLabel } from "@/lib/format";
+import { formatLieux, formatLife } from "@/lib/format";
 import { primarySchool } from "@/lib/schools";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Frise",
-  description: "Frise des philosophes selon les années Wikidata, avec barres d’incertitude.",
+  description: "Frise chronologique des philosophes, par périodes.",
 };
 
 export default function FrisePage() {
@@ -29,8 +29,8 @@ export default function FrisePage() {
       corpus: person.presenceCorpus,
       seances: person.rolesParSeance.length,
       fiches: person.nFichesLiees,
-      confiance: person.confiance,
-      precision: precisionLabel(person.naissance?.precision, person.mort?.precision),
+      periode: person.periode ?? null,
+      region: person.regionPrincipale ?? null,
     };
   });
   return (
@@ -39,12 +39,12 @@ export default function FrisePage() {
         <p className="eyebrow">Dates Wikidata, pas les dates dites en cours</p>
         <h1>Frise</h1>
         <p className="lede">
-          Chaque trait est une vie. La barre pâle s’allonge quand la précision n’est pas le jour.
-          Le filtre de corpus sépare la Contre-histoire (2002–2015) et la Brève encyclopédie (2016–2018).
+          Les bandes suivent l’ordre du cours : de l’Antiquité grecque au XXe siècle. La région n’est indiquée que lorsqu’elle est connue.
+          Le filtre de corpus sépare la Contre-histoire et la Brève encyclopédie.
         </p>
       </header>
       {people.length === 0 ? (
-        <p className="empty">Aucune fiche publiée. Les données présentes ne sont pas au statut « Validé ».</p>
+        <p className="empty">Aucune fiche à montrer pour le moment.</p>
       ) : (
         <Timeline people={people} />
       )}

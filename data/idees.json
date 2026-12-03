@@ -1,0 +1,772 @@
+{
+  "schemaVersion": "1.1.0",
+  "generatedFrom": "Export lecture seule des bases Philosophes, Idées, Positions, Citations, Liens d'influence, et catalogues de séances Contre-Histoire et Brève encyclopédie. Instantané schemaVersion 1.1.0, uniquement Statut = Validé, et seulement les fiches exploitables (refondues ou résumé non vide).",
+  "generatedAt": "2026-12-01T09:15:21+01:00",
+  "fixture": false,
+  "idees": [
+    {
+      "id": "arriere-mondes",
+      "slug": "arriere-mondes",
+      "nom": "Arrière-mondes",
+      "definition": "Monde au-delà du monde, où la vérité et le salut auraient leur siège : Idées platoniciennes, ciel chrétien, transcendance. La contre-histoire lui oppose une philosophie du réel unique, matériel, sans envers. Les dieux épicuriens, dans des intermondes, ne sont pas un arrière-monde : ils n’exercent aucune providence.",
+      "domaines": [
+        "métaphysique",
+        "religion"
+      ],
+      "premiereApparition": -380,
+      "evolution": "Installés par Platon, christianisés par Augustin, combattu par Épicure, La Mettrie et Nietzsche (transvaluation, ontologie matérialiste).",
+      "parentId": "idealisme",
+      "voisinesIds": [],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-platon-arriere-mondes"
+      ],
+      "philosopheIds": [
+        "platon"
+      ]
+    },
+    {
+      "id": "atheisme",
+      "slug": "atheisme",
+      "nom": "Athéisme",
+      "definition": "Chez Épicure, un « athéisme tranquille » (expression empruntée à Deleuze) : un athéisme qui n’a plus besoin de Dieu pour exister, et pour lequel le problème n’est plus de savoir s’il y a un Dieu. Les dieux, s’ils existent, ne sont pas à craindre. Onfray refuse d’identifier automatiquement matérialisme et athéisme : La Mettrie, « ultra du matérialisme », n’est pas athée, mais plutôt déiste.",
+      "domaines": [
+        "religion"
+      ],
+      "premiereApparition": -300,
+      "evolution": "Athéisme tranquille d’Épicure ; au XVIIIe siècle, distinction nette : Meslier et d’Holbach sont athées, La Mettrie et Helvétius sont déistes. Chez Nietzsche, la question de l’irreligion et du nihilisme européen reprend le dossier sans le confondre avec un simple athéisme de combat.",
+      "parentId": null,
+      "voisinesIds": [
+        "dieux-materiels",
+        "mort"
+      ],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-la-mettrie-atheisme",
+        "pos-helvetius-atheisme",
+        "pos-nietzsche-atheisme",
+        "pos-epicure-atheisme"
+      ],
+      "philosopheIds": [
+        "la-mettrie",
+        "helvetius",
+        "nietzsche",
+        "epicure"
+      ]
+    },
+    {
+      "id": "atomisme",
+      "slug": "atomisme",
+      "nom": "Atomisme",
+      "definition": "Doctrine selon laquelle le réel se compose d’atomes et de vide : rien d’autre n’existe. Chez Démocrite, ce n’est pas une hypothèse scientifique moderne, mais une physique philosophique qui réduit l’âme, le désir et le monde à des corpuscules en mouvement. Épicure prolonge cette physique sans que l’on puisse, d’après Onfray, mesurer exactement ce qu’il doit aux Abdéritains.",
+      "domaines": [
+        "métaphysique",
+        "nature",
+        "science"
+      ],
+      "premiereApparition": -430,
+      "evolution": "Formulée chez Leucippe et Démocrite (Ve siècle av. J.-C.), reprise et précisée par Épicure (IIIe siècle av. J.-C.), transmise surtout par Lucrèce. Au XVIIIe siècle, La Mettrie n’en reprend pas les atomes, le clinamen ou les particules : il invente, dit Onfray, un matérialisme nouveau, français, qui n’est plus une physique atomiste.",
+      "parentId": "materialisme",
+      "voisinesIds": [
+        "monisme",
+        "sensualisme",
+        "corps"
+      ],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-epicure-atomisme",
+        "pos-democrite-atomisme"
+      ],
+      "philosopheIds": [
+        "epicure",
+        "democrite"
+      ]
+    },
+    {
+      "id": "corps",
+      "slug": "corps",
+      "nom": "Corps",
+      "definition": "Le corps n’est pas la prison d’une âme immatérielle. Chez Démocrite, âme et corps sont de même nature, et le désir est déjà une affaire d’atomes. Chez Épicure, le corps pense dans une époque. Chez La Mettrie, le corps est une machine de désir et de plaisir. Chez Nietzsche, c’est le corps souffrant qui est l’occasion d’une pensée de la grande santé.",
+      "domaines": [
+        "corps",
+        "nature"
+      ],
+      "premiereApparition": -430,
+      "evolution": "Monisme corporel abdéritain ; physiologie épicurienne ; corps mécanisé et déchristianisé chez La Mettrie ; physiologie de la philosophie chez Nietzsche (volume 14).",
+      "parentId": null,
+      "voisinesIds": [],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-epicure-corps",
+        "pos-augustin-corps",
+        "pos-nietzsche-corps",
+        "pos-freud-corps",
+        "pos-la-mettrie-corps",
+        "pos-democrite-corps"
+      ],
+      "philosopheIds": [
+        "epicure",
+        "augustin",
+        "nietzsche",
+        "freud",
+        "la-mettrie",
+        "democrite"
+      ]
+    },
+    {
+      "id": "corps-machine",
+      "slug": "corps-machine",
+      "nom": "Corps-machine",
+      "definition": "Thèse de La Mettrie dans L'Homme-Machine : le corps humain est une machine, « franchement matériel », déchristianisé et mécanisé. L’Europe l’appelle « Monsieur Machine ». Médecin, La Mettrie fait « une belle leçon d'anatomie » : un corps de désir, de plaisir, de passion et de pulsion, qu’il s’agit de faire fonctionner du côté du plaisir.",
+      "domaines": [
+        "corps",
+        "science"
+      ],
+      "premiereApparition": 1747,
+      "evolution": "Refond le mécanisme après Descartes, mais en matérialiste déclaré. Onfray estime que, si Descartes n’avait pas eu à être prudent, il aurait été lamettrien, c’est-à-dire matérialiste. Cette machine n’est plus celle des atomes épicuriens : c’est un matérialisme d’anatomiste du XVIIIe siècle.",
+      "parentId": "corps",
+      "voisinesIds": [],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-la-mettrie-corps-machine"
+      ],
+      "philosopheIds": [
+        "la-mettrie"
+      ]
+    },
+    {
+      "id": "determinisme",
+      "slug": "determinisme",
+      "nom": "Déterminisme",
+      "definition": "Négation du libre-arbitre : l’homme n’est pas une exception dans l’ordre matériel. La Mettrie, dit Onfray, « dit clairement que le libre-arbitre n’existe pas ». Cette nécessité, poussée jusqu’au fatalisme, prépare aussi, en amont, certaines lectures de Sade et, plus tard, le rapprochement avec le monisme déterministe que le cours prête aux matérialistes français.",
+      "domaines": [
+        "métaphysique",
+        "éthique"
+      ],
+      "premiereApparition": 1748,
+      "evolution": "Affirmé avec force chez La Mettrie (Anti-Sénèque, L'Homme-Machine). Rappelé à propos de Sade (fatalisme) et de Schopenhauer (le libre-arbitre comme fiction). Chez Nietzsche, l’amor fati et l’éternel retour transforment la nécessité en objet d’adhésion, non en simple mécanisme.",
+      "parentId": "materialisme",
+      "voisinesIds": [
+        "remords",
+        "eternel-retour",
+        "corps-machine"
+      ],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-la-mettrie-determinisme",
+        "pos-freud-determinisme"
+      ],
+      "philosopheIds": [
+        "la-mettrie",
+        "freud"
+      ]
+    },
+    {
+      "id": "dieux-materiels",
+      "slug": "dieux-materiels",
+      "nom": "Dieux matériels",
+      "definition": "Les dieux épicuriens sont matériels et demeurent dans des « intermondes », non dans des arrière-mondes. Ils sont immortels et indifférents aux affaires humaines : pas de providence, rien à prier ni à craindre. Cette théologie immanente appartient à la physique matérialiste, pas à une métaphysique de la transcendance.",
+      "domaines": [
+        "religion",
+        "métaphysique"
+      ],
+      "premiereApparition": -300,
+      "evolution": "Thèse centrale de l’épicurisme, rappelée dans l’arc du volume 2 et plus tard (notamment 308). Elle prépare l’« athéisme tranquille » : les dieux peuvent exister sans gouverner le monde ni juger les hommes.",
+      "parentId": "atheisme",
+      "voisinesIds": [],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-epicure-dieux-materiels"
+      ],
+      "philosopheIds": [
+        "epicure"
+      ]
+    },
+    {
+      "id": "dualisme",
+      "slug": "dualisme",
+      "nom": "Dualisme",
+      "definition": "Thèse d’un dédoublement du réel : âme et corps, idée et chose, ciel et terre. Le dualisme platonicien, que saint Augustin retient « sur l’essentiel », s’oppose au monisme des matérialistes. Il prépare une haine du corps et une philosophie des arrière-mondes.",
+      "domaines": [
+        "métaphysique",
+        "corps",
+        "religion"
+      ],
+      "premiereApparition": -380,
+      "evolution": "Cœur du platonisme, conservé par Augustin dans la Cité de Dieu, transmis au christianisme (âme vénérable, corps prison). Les monistes — Démocrite, Épicure, Spinoza, La Mettrie — s’y opposent.",
+      "parentId": "idealisme",
+      "voisinesIds": [],
+      "opposeesIds": [
+        "monisme"
+      ],
+      "positionIds": [
+        "pos-platon-dualisme",
+        "pos-augustin-dualisme"
+      ],
+      "philosopheIds": [
+        "platon",
+        "augustin"
+      ]
+    },
+    {
+      "id": "eternel-retour",
+      "slug": "eternel-retour",
+      "nom": "Éternel retour",
+      "definition": "« Théorie majeure » sans laquelle, dit Onfray, « Nietzsche ne peut être véritablement compris », même si les textes en sont peu nombreux. Ce n’est pas un choix de ce que l’on voudrait voir se répéter : il faut consentir au destin tout entier, le désirer et le vouloir (amor fati). Le corps même de Nietzsche « puisse succomber à la révélation de l’éternel retour ».",
+      "domaines": [
+        "métaphysique",
+        "éthique"
+      ],
+      "premiereApparition": 1881,
+      "evolution": "Révélation du volume 14 (séance 1406), liée à la volonté de puissance et à l’hédonisme vitaliste : la souffrance, supportable chez Épicure, devient désirable parce qu’elle appartient au destin que l’on aime.",
+      "parentId": "vitalisme",
+      "voisinesIds": [],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-nietzsche-eternel-retour"
+      ],
+      "philosopheIds": [
+        "nietzsche"
+      ]
+    },
+    {
+      "id": "eudemonisme",
+      "slug": "eudemonisme",
+      "nom": "Eudémonisme",
+      "definition": "Morale de la joie attachée au corps : le but n’est pas une vertu abstraite, mais une vie heureuse, jusqu’au rire face au spectacle du monde. Chez Démocrite, Onfray parle d’un « corps eudémoniste » ; le rire n’est pas une anecdote, c’est une attitude philosophique.",
+      "domaines": [
+        "éthique",
+        "corps"
+      ],
+      "premiereApparition": -430,
+      "evolution": "Morale de la joie chez Démocrite ; chez Épicure, le bonheur devient possible une fois dissipées les craintes (dieux, mort, souffrance). Le rire de Démocrite est repris comme figure tardive du cours (volume 12).",
+      "parentId": null,
+      "voisinesIds": [
+        "hedonisme",
+        "corps"
+      ],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-democrite-eudemonisme"
+      ],
+      "philosopheIds": [
+        "democrite"
+      ]
+    },
+    {
+      "id": "grace",
+      "slug": "grace",
+      "nom": "Grâce",
+      "definition": "Chez Augustin, la grâce l’emporte sur le libre-arbitre : le dossier se joue « entre Pélage et Augustin, entre la liberté et la nécessité, entre le libre arbitre et la grâce », et il est tranché par des conciles. Cette théologie de la nécessité divine s’oppose à l’éthique épicurienne d’un bonheur accessible par la philosophie, et prépare des lectures déterministes d’un tout autre ordre.",
+      "domaines": [
+        "religion",
+        "éthique"
+      ],
+      "premiereApparition": 400,
+      "evolution": "Formulée contre Pélage par Augustin, elle devient un cadre du christianisme occidental. La Mettrie, plus tard, niera le libre-arbitre par le bas, côté corps, non côté grâce.",
+      "parentId": null,
+      "voisinesIds": [
+        "determinisme",
+        "atheisme"
+      ],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-augustin-grace"
+      ],
+      "philosopheIds": [
+        "augustin"
+      ]
+    },
+    {
+      "id": "hedonisme",
+      "slug": "hedonisme",
+      "nom": "Hédonisme",
+      "definition": "Orientation de l’éthique vers le plaisir et la douleur, le bon et le mauvais, plutôt que vers le bien et le mal platoniciens ou chrétiens. L’hédonisme n’est pas une licence : il se précise, selon les auteurs, en diététique des désirs, en volupté déculpabilisée, ou en hédonisme vitaliste.",
+      "domaines": [
+        "éthique",
+        "corps"
+      ],
+      "premiereApparition": -300,
+      "evolution": "Épicure en fait le principe d’une vie heureuse (plaisir comme principe et fin, avec tri des désirs). La Mettrie célèbre une volupté déculpabilisée dans un corps de désir. Nietzsche, dans la lecture d’Onfray, propose un hédonisme vitaliste : la souffrance même peut être désirée, et l’hédonisme trivial utilitariste est critiqué au nom d’un autre hédonisme.",
+      "parentId": "eudemonisme",
+      "voisinesIds": [
+        "vitalisme",
+        "corps",
+        "remords"
+      ],
+      "opposeesIds": [
+        "ideal-ascetique"
+      ],
+      "positionIds": [
+        "pos-nietzsche-hedonisme",
+        "pos-platon-hedonisme",
+        "pos-helvetius-hedonisme",
+        "pos-seneque-hedonisme",
+        "pos-epicure-hedonisme",
+        "pos-la-mettrie-hedonisme"
+      ],
+      "philosopheIds": [
+        "nietzsche",
+        "platon",
+        "helvetius",
+        "seneque",
+        "epicure",
+        "la-mettrie"
+      ]
+    },
+    {
+      "id": "hedonisme-ascetique",
+      "slug": "hedonisme-ascetique",
+      "nom": "Hédonisme ascétique",
+      "definition": "Forme épicurienne de l’hédonisme : une diététique des désirs, parce que ce sont les désirs qui sont à l’origine de la douleur et du plaisir. Après les deux premiers temps du tétrapharmakon (dieux et mort), Onfray développe « la douleur est supportable et le bonheur est atteignable » sous ce nom. L’éthique première d’Épicure lui paraît « extrêmement austère », « une éthique de monastère ».",
+      "domaines": [
+        "éthique"
+      ],
+      "premiereApparition": -300,
+      "evolution": "Formulé pour Épicure (séance 204). Nietzsche, au « moment épicurien », s’intéresse à une volupté modeste et à une sagesse pratique ; plus tard, son hédonisme vitaliste déborde cette austérité en rendant la souffrance désirable.",
+      "parentId": "hedonisme",
+      "voisinesIds": [],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-epicure-hedonisme-ascetique"
+      ],
+      "philosopheIds": [
+        "epicure"
+      ]
+    },
+    {
+      "id": "ideal-ascetique",
+      "slug": "ideal-ascetique",
+      "nom": "Idéal ascétique",
+      "definition": "Éloge de l’ascèse et haine du corps, des désirs, des passions et des pulsions. Le platonisme, le stoïcisme de combat et le christianisme en font une morale ; l’hédonisme, dit Onfray, « propose l’inverse ». Nietzsche, via Guyau, oppose encore l’hédonisme d’Épicure à l’idéal ascétique chez Kant.",
+      "domaines": [
+        "éthique",
+        "corps",
+        "religion"
+      ],
+      "premiereApparition": -380,
+      "evolution": "Chez Platon, puis dans le stoïcisme (Sénèque comme contre-modèle) et le christianisme. La Mettrie, Épicure et Nietzsche s’y opposent, chacun à sa manière.",
+      "parentId": null,
+      "voisinesIds": [
+        "arriere-mondes"
+      ],
+      "opposeesIds": [
+        "hedonisme"
+      ],
+      "positionIds": [
+        "pos-seneque-ideal-ascetique",
+        "pos-platon-ideal-ascetique"
+      ],
+      "philosopheIds": [
+        "seneque",
+        "platon"
+      ]
+    },
+    {
+      "id": "idealisme",
+      "slug": "idealisme",
+      "nom": "Idéalisme",
+      "definition": "Position qui fait de l’Idée une réalité plus réelle que le réel, et de la vérité un référent idéal indépendant des formes matérielles. Dans la contre-histoire, l’idéalisme est le pôle des vainqueurs, inauguré par Platon et opposé point par point au matérialisme de Démocrite et d’Épicure.",
+      "domaines": [
+        "métaphysique",
+        "connaissance"
+      ],
+      "premiereApparition": -380,
+      "evolution": "Installé par Platon (monde des Idées), rendu « récupérable » par Augustin pour le christianisme, puis prolongé, selon Onfray, par l’idéalisme allemand et, d’une certaine manière, par un marxisme lu comme bras armé d’un rêve platonicien. Toute la contre-histoire se construit contre cet idéalisme.",
+      "parentId": null,
+      "voisinesIds": [
+        "dualisme",
+        "arriere-mondes"
+      ],
+      "opposeesIds": [
+        "materialisme"
+      ],
+      "positionIds": [
+        "pos-platon-idealisme",
+        "pos-marx-idealisme",
+        "pos-augustin-idealisme"
+      ],
+      "philosopheIds": [
+        "platon",
+        "marx",
+        "augustin"
+      ]
+    },
+    {
+      "id": "inconscient",
+      "slug": "inconscient",
+      "nom": "Inconscient",
+      "definition": "Chez Freud, instance psychique qui commande rêves, lapsus et symptômes, souvent ramenée au complexe d’Œdipe. Onfray conteste un inconscient immatériel et mythologique, et appelle à « en finir avec l'inconscient immatériel au profit d'un inconscient matériel », avec le monde virtuel du divan au profit d’un monde réel.",
+      "domaines": [
+        "psychologie",
+        "connaissance"
+      ],
+      "premiereApparition": 1900,
+      "evolution": "Popularisé par Freud, contesté dans la contre-histoire de la psychanalyse (Gross, Reich, Fromm). Onfray en propose une version matérielle, du côté du corps et du monde réel.",
+      "parentId": null,
+      "voisinesIds": [
+        "libido",
+        "corps"
+      ],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-freud-inconscient"
+      ],
+      "philosopheIds": [
+        "freud"
+      ]
+    },
+    {
+      "id": "jardin",
+      "slug": "jardin",
+      "nom": "Jardin",
+      "definition": "Nom de l’école d’Épicure et, plus largement, d’une manière de vivre ensemble : une communauté philosophique hors des murs d’Athènes, une éthique du jardin plutôt qu’une politique de la cité platonicienne. Le jardin transmet une thérapie, une physique et un remède, pas seulement un enseignement théorique.",
+      "domaines": [
+        "société",
+        "éthique"
+      ],
+      "premiereApparition": -306,
+      "evolution": "Fondé par Épicure à Athènes (306 av. J.-C.). Sa postérité antique passe par Philodème et la Campanie, Lucrèce, Diogène d’Œnoanda. Après les autodafés et la disparition des œuvres, le jardin survit comme tradition relue par Gassendi, Montaigne, Helvétius, La Mettrie et, plus tard, par Nietzsche via Guyau.",
+      "parentId": "hedonisme",
+      "voisinesIds": [
+        "tetrapharmakon",
+        "hedonisme-ascetique"
+      ],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-epicure-jardin"
+      ],
+      "philosopheIds": [
+        "epicure"
+      ]
+    },
+    {
+      "id": "libido",
+      "slug": "libido",
+      "nom": "Libido",
+      "definition": "Chez Freud, force du désir et de la vie psychique. Onfray la place dans une série vitaliste : le nisus de Guyau, la volonté de puissance de Nietzsche, la libido de Freud, plus tard l’orgone de Reich. Ce n’est pas une simple théorie médicale : c’est une nouvelle figure de la puissance de vivre.",
+      "domaines": [
+        "psychologie",
+        "corps",
+        "éthique"
+      ],
+      "premiereApparition": 1905,
+      "evolution": "Annoncée dans la lignée vitaliste lue par Onfray à partir de Guyau et Nietzsche, formulée par Freud, prolongée chez Reich et les freudo-nietzschéens de gauche.",
+      "parentId": "vitalisme",
+      "voisinesIds": [
+        "volonte-de-puissance",
+        "inconscient"
+      ],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-freud-libido"
+      ],
+      "philosopheIds": [
+        "freud"
+      ]
+    },
+    {
+      "id": "materialisme",
+      "slug": "materialisme",
+      "nom": "Matérialisme",
+      "definition": "Position qui n’admet qu’une seule réalité, matérielle, sans arrière-monde ni instance immatérielle pour expliquer l’âme, le désir ou la pensée. Onfray parle d’un matérialisme abdéritain qui existe « en tant que tel », puis d’un matérialisme épicurien, enfin d’un « nouveau matérialisme » français dont La Mettrie est un ultra.",
+      "domaines": [
+        "métaphysique"
+      ],
+      "premiereApparition": -430,
+      "evolution": "Inauguré comme matérialisme abdéritain chez Démocrite, poursuivi par Épicure et Lucrèce, relancé à l’âge des Lumières (La Mettrie, puis le siècle des ultras). Nietzsche, dans la lecture d’Onfray, oblige à une ontologie matérialiste en abolissant les métaphysiques, plus qu’il ne reconstitue une physique des atomes.",
+      "parentId": null,
+      "voisinesIds": [
+        "corps",
+        "atheisme"
+      ],
+      "opposeesIds": [
+        "idealisme"
+      ],
+      "positionIds": [
+        "pos-democrite-materialisme",
+        "pos-platon-materialisme",
+        "pos-epicure-materialisme",
+        "pos-marx-materialisme",
+        "pos-la-mettrie-materialisme"
+      ],
+      "philosopheIds": [
+        "democrite",
+        "platon",
+        "epicure",
+        "marx",
+        "la-mettrie"
+      ]
+    },
+    {
+      "id": "materialisme-historique",
+      "slug": "materialisme-historique",
+      "nom": "Matérialisme historique",
+      "definition": "Doctrine officielle selon laquelle Marx hérite du matérialisme antique et du matérialisme français, et selon laquelle il s’agit désormais de changer le monde, non de l’interpréter. Onfray discute ce lignage : le Marx qu’il lit est aussi un hégélien de gauche, et le marxisme peut fonctionner comme un idéalisme qui, si le réel lui donne tort, conclut que c’est le réel qui a tort.",
+      "domaines": [
+        "métaphysique",
+        "politique",
+        "histoire",
+        "société"
+      ],
+      "premiereApparition": 1845,
+      "evolution": "Formulé au XIXe siècle, constitué en orthodoxie au XXe. Onfray le relit contre Bakounine, via Fromm et Marcuse, et dans Décadence comme « socialisme transcendantal ».",
+      "parentId": "materialisme",
+      "voisinesIds": [],
+      "opposeesIds": [
+        "idealisme"
+      ],
+      "positionIds": [
+        "pos-marx-materialisme-historique"
+      ],
+      "philosopheIds": [
+        "marx"
+      ]
+    },
+    {
+      "id": "monisme",
+      "slug": "monisme",
+      "nom": "Monisme",
+      "definition": "Thèse d’un seul réel : il n’existe qu’une substance, diversement modifiée. Le monisme s’oppose point par point au dualisme platonicien (âme/corps, idée/chose). Onfray lit déjà cette unité chez Démocrite et Épicure ; la formule que La Mettrie reprend (« il n'existe qu'une seule substance diversement modifiée ») est, pour lui, de cette eau-là.",
+      "domaines": [
+        "métaphysique"
+      ],
+      "premiereApparition": -430,
+      "evolution": "Monisme abdéritain et épicurien contre le dualisme de Platon ; relais moderne chez Spinoza puis La Mettrie ; rappelé encore au XIXe siècle, notamment quand Onfray rapproche Schopenhauer du monisme des matérialistes français.",
+      "parentId": "materialisme",
+      "voisinesIds": [],
+      "opposeesIds": [
+        "dualisme"
+      ],
+      "positionIds": [
+        "pos-democrite-monisme",
+        "pos-la-mettrie-monisme",
+        "pos-epicure-monisme"
+      ],
+      "philosopheIds": [
+        "democrite",
+        "la-mettrie",
+        "epicure"
+      ]
+    },
+    {
+      "id": "mort",
+      "slug": "mort",
+      "nom": "Mort",
+      "definition": "Dans le tétrapharmakon, la mort n’est pas à craindre. Onfray rappelle la maxime épicurienne (quand je suis là, elle n’y est pas ; quand elle est là, je n’y suis plus), tout en notant, dans Cosmos, qu’Épicure ne parle que de la mort à la première personne. Chez Nietzsche, la question de la mort s’articule à l’éternel retour, à la grande santé et à l’amour du destin.",
+      "domaines": [
+        "éthique",
+        "métaphysique"
+      ],
+      "premiereApparition": -300,
+      "evolution": "Second remède d’Épicure, transmis par toute la tradition du Jardin, relu par Nietzsche dans le tétrapharmakon nietzschéen.",
+      "parentId": "tetrapharmakon",
+      "voisinesIds": [],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-epicure-mort",
+        "pos-nietzsche-mort"
+      ],
+      "philosopheIds": [
+        "epicure",
+        "nietzsche"
+      ]
+    },
+    {
+      "id": "physiologie-de-la-philosophie",
+      "slug": "physiologie-de-la-philosophie",
+      "nom": "Physiologie de la philosophie",
+      "definition": "Lecture selon laquelle une pensée naît d’un état corporel, d’une biologie, de parents et de rencontres : « le corps pense dans une époque ». Onfray l’applique à Épicure (séance 201) puis à Nietzsche (séance 1401), où le corps souffrant devient l’occasion d’une pensée de la grande santé.",
+      "domaines": [
+        "corps",
+        "connaissance",
+        "psychologie"
+      ],
+      "premiereApparition": -300,
+      "evolution": "Méthode de lecture déployée pour Épicure au volume 2, puis pour Nietzsche au volume 14 ; elle relie la généalogie d’une œuvre à la vie d’un corps, non à une histoire des idées désincarnée.",
+      "parentId": "corps",
+      "voisinesIds": [],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-epicure-physiologie-de-la-philosophie",
+        "pos-nietzsche-physiologie-de-la-philosophie"
+      ],
+      "philosopheIds": [
+        "epicure",
+        "nietzsche"
+      ]
+    },
+    {
+      "id": "remords",
+      "slug": "remords",
+      "nom": "Remords",
+      "definition": "Chez La Mettrie, le remords est « le bourreau de la conscience ». Dans l’Anti-Sénèque ou Discours sur le bonheur (1750), il ne sert à rien : l’on peut aller « par-delà le remords ». Onfray y voit, quarante ans en amont, une analyse de la culpabilité — le mot n’existe pas encore dans ce vocabulaire. Cette morale matérialiste n’est pas une absence de morale.",
+      "domaines": [
+        "éthique",
+        "psychologie"
+      ],
+      "premiereApparition": 1750,
+      "evolution": "Thèse centrale de La Mettrie sur le bonheur. Elle annonce, dans la contre-histoire, le dépassement nietzschéen de la culpabilité et du bien et du mal, sans que La Mettrie et Nietzsche disent la même chose : l’un disculpe le corps, l’autre transvalue les valeurs.",
+      "parentId": null,
+      "voisinesIds": [],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-la-mettrie-remords",
+        "pos-seneque-remords"
+      ],
+      "philosopheIds": [
+        "la-mettrie",
+        "seneque"
+      ]
+    },
+    {
+      "id": "sensualisme",
+      "slug": "sensualisme",
+      "nom": "Sensualisme",
+      "definition": "Thèse que la vérité a affaire à la représentation sensible de l’objet, non à une idée pure indépendante des formes matérielles. Onfray affirme que ce sensualisme « existe déjà, en germe, dans la philosophie de Démocrite », et qu’il définit, avec l’utilitarisme, la tradition hédoniste sur vingt-cinq siècles.",
+      "domaines": [
+        "connaissance",
+        "corps"
+      ],
+      "premiereApparition": -430,
+      "evolution": "En germe chez Démocrite (théorie du simulacre), prolongé dans la physique et l’éthique épicuriennes, puis dans la lignée qui mène, dans le cours, vers Condillac et la tradition hédoniste moderne.",
+      "parentId": null,
+      "voisinesIds": [
+        "utilitarisme",
+        "corps"
+      ],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-democrite-sensualisme"
+      ],
+      "philosopheIds": [
+        "democrite"
+      ]
+    },
+    {
+      "id": "simulacres",
+      "slug": "simulacres",
+      "nom": "Simulacres",
+      "definition": "Théorie de la connaissance matérialiste : des images se détachent des objets et viennent frapper les sens. Le désir lui-même est « circulation atomique », « danse atomique », et non l’effet d’une instance immatérielle. Cette logique s’oppose à la vérité platonicienne comme référent idéal.",
+      "domaines": [
+        "connaissance",
+        "corps"
+      ],
+      "premiereApparition": -430,
+      "evolution": "Chez Démocrite, puis dans l’épicurisme (et Lucrèce). Onfray lit l’anecdote tardive de la cécité, rapportée par Tertullien, comme une critique chrétienne de cette théorie, non comme un fait biographique sûr.",
+      "parentId": "sensualisme",
+      "voisinesIds": [],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-democrite-simulacres"
+      ],
+      "philosopheIds": [
+        "democrite"
+      ]
+    },
+    {
+      "id": "tetrapharmakon",
+      "slug": "tetrapharmakon",
+      "nom": "Tétrapharmakon",
+      "definition": "Le quadruple remède épicurien, « tout simple » : les dieux ne sont pas à craindre, la mort n’est pas à craindre non plus, la souffrance est supportable, et le bonheur est possible. Onfray en propose ensuite une version nietzschéenne, où le troisième remède va jusqu’à désirer la souffrance.",
+      "domaines": [
+        "éthique",
+        "religion"
+      ],
+      "premiereApparition": -300,
+      "evolution": "Remède du Jardin d’Épicure, rappelé tout au long de la contre-histoire, puis transposé dans « Le tétrapharmakon nietzschéen » (volume 14).",
+      "parentId": "hedonisme",
+      "voisinesIds": [
+        "mort",
+        "atheisme",
+        "dieux-materiels"
+      ],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-nietzsche-tetrapharmakon",
+        "pos-epicure-tetrapharmakon"
+      ],
+      "philosopheIds": [
+        "nietzsche",
+        "epicure"
+      ]
+    },
+    {
+      "id": "utilitarisme",
+      "slug": "utilitarisme",
+      "nom": "Utilitarisme",
+      "definition": "Identification du bien à l’utile, déjà à l’œuvre, selon Onfray, dans l’éthique épicurienne. Il va jusqu’à dire, en s’appuyant sur Jean-Marie Guyau, qu’« Épicure pense l'utilitarisme, il invente l'utilitarisme », et que « l'utilitarisme anglo-saxon, Stuart Mill, Bentham, etc., s'enracine dans la pensée d'Épicure », via Helvétius notamment.",
+      "domaines": [
+        "éthique",
+        "société"
+      ],
+      "premiereApparition": -300,
+      "evolution": "Enraciné par Onfray (via Guyau) dans Épicure, relayé par Helvétius, puis formulé par Bentham et Stuart Mill. Nietzsche critique l’hédonisme trivial précisément parce qu’il est utilitariste : « ce n’est pas le plaisir qui est premier » dans l’hédonisme vitaliste.",
+      "parentId": "hedonisme",
+      "voisinesIds": [],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-epicure-utilitarisme",
+        "pos-helvetius-utilitarisme",
+        "pos-nietzsche-utilitarisme"
+      ],
+      "philosopheIds": [
+        "epicure",
+        "helvetius",
+        "nietzsche"
+      ]
+    },
+    {
+      "id": "vitalisme",
+      "slug": "vitalisme",
+      "nom": "Vitalisme",
+      "definition": "Affirmation de la vie comme principe, contre l’idéal ascétique et le nihilisme. Onfray parle d’un hédonisme vitaliste chez Nietzsche, permanent de Humain, trop humain jusqu’à la fin, et déjà d’un matérialisme « enchanté » ou vitaliste chez Lucrèce. Le vitalisme n’est pas une biologie vitaliste d’école : c’est une éthique de la puissance et du consentement au destin.",
+      "domaines": [
+        "nature",
+        "éthique",
+        "corps"
+      ],
+      "premiereApparition": 1880,
+      "evolution": "Annoncé dans la tradition épicurienne (notamment Lucrèce), formulé comme « éthique vitaliste » et « morale post-chrétienne » via Guyau, accompli chez Nietzsche comme hédonisme vitaliste.",
+      "parentId": null,
+      "voisinesIds": [
+        "hedonisme",
+        "corps",
+        "physiologie-de-la-philosophie"
+      ],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-freud-vitalisme",
+        "pos-nietzsche-vitalisme"
+      ],
+      "philosopheIds": [
+        "freud",
+        "nietzsche"
+      ]
+    },
+    {
+      "id": "volonte-de-puissance",
+      "slug": "volonte-de-puissance",
+      "nom": "Volonté de puissance",
+      "definition": "Concept majeur de Nietzsche, lu par Onfray dans une série vitaliste : le nisus de Guyau, la volonté de puissance, plus tard la libido de Freud ou l’orgone de Reich. Elle s’articule à la transvaluation et à l’éternel retour : « aimer le vouloir qui nous veut ».",
+      "domaines": [
+        "métaphysique",
+        "éthique"
+      ],
+      "premiereApparition": 1883,
+      "evolution": "Préparé par la lecture de Guyau (volume 13), déployé dans le volume 14 avec Zarathoustra, l’éternel retour et la transvaluation. Onfray y voit une force de vie, non la caricature d’une domination.",
+      "parentId": "vitalisme",
+      "voisinesIds": [
+        "eternel-retour",
+        "hedonisme"
+      ],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-nietzsche-volonte-de-puissance"
+      ],
+      "philosopheIds": [
+        "nietzsche"
+      ]
+    }
+  ]
+}

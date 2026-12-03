@@ -9,7 +9,7 @@ export function Footer() {
           Citations courtes seulement.
         </p>
         <p>
-          <Link href="/a-propos">Méthode, confiance, validation</Link>
+          <Link href="/a-propos">À propos de la méthode</Link>
         </p>
       </div>
     </footer>

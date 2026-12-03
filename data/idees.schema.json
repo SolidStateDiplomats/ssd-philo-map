@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Instantané data/idees.json",
+  "description": "Idées Validé selon Onfray. Aucune URL Notion.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "generatedFrom",
+    "generatedAt",
+    "idees"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.1.0"
+    },
+    "generatedFrom": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "fixture": {
+      "type": "boolean"
+    },
+    "idees": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "slug",
+          "nom",
+          "definition",
+          "domaines",
+          "premiereApparition",
+          "evolution",
+          "parentId",
+          "voisinesIds",
+          "opposeesIds",
+          "positionIds",
+          "philosopheIds"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "nom": {
+            "type": "string",
+            "minLength": 1
+          },
+          "definition": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "domaines": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "métaphysique",
+                "éthique",
+                "politique",
+                "corps",
+                "religion",
+                "connaissance",
+                "art",
+                "société",
+                "nature",
+                "histoire",
+                "psychologie",
+                "langage",
+                "science"
+              ]
+            }
+          },
+          "premiereApparition": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "evolution": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "parentId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "voisinesIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "opposeesIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "positionIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "philosopheIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

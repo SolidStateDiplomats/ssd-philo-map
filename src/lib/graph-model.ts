@@ -1,6 +1,7 @@
 import { formatMinutage, formatSecondes } from "./format";
+import { publicNote } from "./labels";
 import { primarySchool } from "./schools";
-import type { Confiance, Corpus, Lien, Philosophe, Seance, TypologieLien } from "./types";
+import type { Corpus, Lien, Philosophe, Seance, TypologieLien } from "./types";
 
 export interface GraphNodeModel {
   id: string;
@@ -20,10 +21,8 @@ export interface GraphLinkModel {
   typologie: TypologieLien;
   sousType: string[];
   marqueur?: string;
-  confiance: Confiance;
   citation?: string;
   seanceTitre?: string;
-  seanceUrl?: string;
   corpus?: Corpus;
   ordre?: number;
   volume?: number;
@@ -67,17 +66,15 @@ export function toGraph(philosophes: Philosophe[], liens: Lien[], seances: Seanc
       typologie: link.typologie,
       sousType: link.sousType,
       marqueur: link.marqueur,
-      confiance: link.confiance,
       citation: link.citation,
       seanceTitre: ref?.titre,
-      seanceUrl: ref?.notionUrl,
       corpus,
       ordre: ref?.ordre,
       volume: ref?.volume ?? seance?.volume,
       minutage: formatMinutage(link.minutage) ?? undefined,
       secondes: formatSecondes(link.secondes) ?? undefined,
       sourceDuFait: link.sourcePrecision ? `${link.sourceDuFait} (${link.sourcePrecision})` : link.sourceDuFait,
-      commentaire: link.commentaire,
+      commentaire: publicNote(link.commentaire) ?? undefined,
       formeAsr: link.formeAsr,
     };
   });

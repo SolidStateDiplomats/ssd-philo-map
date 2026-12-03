@@ -1,8 +1,10 @@
+import citationsFile from "../../data/citations.json";
+import ideesFile from "../../data/idees.json";
+import liensFile from "../../data/liens.json";
 import liveSnapshot from "../../data/philo.json";
-import fixtureSnapshot from "../../data/philo.fixture.json";
 import { previewFromEnv, selectPublished } from "./publish";
-import { assertValidSnapshot } from "./schema";
-import type { Lien, PhiloSnapshot, Philosophe, Seance } from "./types";
+import { assertValidCitations, assertValidIdees, assertValidLiens, assertValidSnapshot } from "./schema";
+import type { CitationLongue, Idee, Lien, PhiloSnapshot, Philosophe, Seance } from "./types";
 
 export interface Corpus {
   snapshot: PhiloSnapshot;
@@ -11,24 +13,30 @@ export interface Corpus {
   philosophes: Philosophe[];
   liens: Lien[];
   seances: Seance[];
+  idees: Idee[];
+  citations: CitationLongue[];
 }
 
 let cache: Corpus | null = null;
 
-function sourceSnapshot(): unknown {
-  return process.env.PHILO_FIXTURE === "1" ? fixtureSnapshot : liveSnapshot;
-}
-
 export function getCorpus(): Corpus {
   if (cache) return cache;
-  const data = sourceSnapshot();
+  const data = liveSnapshot as unknown;
+  const idees = ideesFile as unknown;
+  const citations = citationsFile as unknown;
+  const liens = liensFile as unknown;
   assertValidSnapshot(data);
+  assertValidIdees(idees);
+  assertValidCitations(citations);
+  assertValidLiens(liens);
   const preview = previewFromEnv(data.fixture);
-  const published = selectPublished(data, preview);
+  const published = selectPublished(data, preview, liens.liens);
   cache = {
     snapshot: data,
     preview,
     fixture: data.fixture === true,
+    idees: idees.idees,
+    citations: citations.citations,
     ...published,
   };
   return cache;
@@ -36,4 +44,8 @@ export function getCorpus(): Corpus {
 
 export function findPhilosophe(id: string): Philosophe | undefined {
   return getCorpus().philosophes.find((person) => person.id === id);
+}
+
+export function findIdee(slug: string): Idee | undefined {
+  return getCorpus().idees.find((idee) => idee.slug === slug || idee.id === slug);
 }

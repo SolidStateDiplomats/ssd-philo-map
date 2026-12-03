@@ -1,0 +1,75 @@
+{
+  "derive": {
+    "epoque": true,
+    "region": true,
+    "ambiance": true,
+    "palette": true,
+    "image": true
+  },
+  "epoque": {
+    "libelle": "Aube de la philosophie grecque, relue depuis les fouilles (VIe–Ve siècle av. J.-C.)",
+    "anneeDebut": -600,
+    "anneeFin": -450
+  },
+  "region": {
+    "nom": "Campanie",
+    "pays": "Italie",
+    "lieu": "Herculanum, au pied du Vésuve",
+    "lat": 40.806,
+    "lon": 14.348
+  },
+  "ambiance": "Chantier de fouilles au crépuscule : cendres, poussière, rouleaux carbonisés et jarres exhumées ; la braise du Vésuve à l'horizon, une lampe qui éclaire ce que le temps a voulu taire.",
+  "palette": {
+    "mode": "sombre",
+    "fond": "#1C1612",
+    "fondSecondaire": "#2A211B",
+    "texte": "#F3E8D6",
+    "texteDiscret": "#CDBFA8",
+    "accent": "#E8833A",
+    "accent2": "#8DB3A6",
+    "ciel": [
+      "#2A1C17",
+      "#8A3F22"
+    ]
+  },
+  "image": {
+    "statut": "genere",
+    "prompt": "Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9. Gravure lavée sépia, suie et braise orange : le Vésuve et ses cendres, les ruines d'Herculanum, les jarres de Nag Hammadi et les rouleaux carbonisés d'un chantier de fouilles.",
+    "alt": "Le Vésuve fumant au crépuscule au-dessus de la baie de Naples ; au premier plan, des jarres de terre cuite, des rouleaux de papyrus carbonisés et une lanterne devant des ruines romaines.",
+    "large": {
+      "fichier": "scenes/scene-001/large.webp",
+      "largeur": 1600,
+      "hauteur": 900,
+      "methode": "composite des trois plans"
+    },
+    "plans": [
+      {
+        "role": "fond",
+        "fichier": "scenes/scene-001/fond.webp",
+        "largeur": 1600,
+        "hauteur": 900,
+        "transparent": false,
+        "vitesse": 0.1,
+        "prompt": "Ciel de cendres gris au crépuscule sur la baie de Naples, le Vésuve en silhouette avec un mince panache de fumée et une lueur de braise orange à l'horizon, rivage en ruines très lointain, flocons de cendre. Gravure lavée sépia, suie, gris fumée et orange braise. Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
+      },
+      {
+        "role": "milieu",
+        "fichier": "scenes/scene-001/milieu.webp",
+        "largeur": 1600,
+        "hauteur": 900,
+        "transparent": true,
+        "vitesse": 0.45,
+        "prompt": "Ruines d'une villa romaine d'Herculanum : colonne brisée, colonnade à arcades à demi enterrée, pan de mur effondré, gravure sépia et suie, liseré orange braise, dans la moitié basse du cadre, sur un aplat uni magenta pur (#FF00FF), sans dégradé ni sol ni ciel, tout le vide reste magenta ; détourage par clé chromatique (scripts/images/make_layers.py). Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
+      },
+      {
+        "role": "premierPlan",
+        "fichier": "scenes/scene-001/premier-plan.webp",
+        "largeur": 1600,
+        "hauteur": 900,
+        "transparent": true,
+        "vitesse": 0.9,
+        "prompt": "Au bord inférieur : grandes jarres d'argile de Nag Hammadi, rouleaux de papyrus carbonisés, pinceau d'archéologue et petite lanterne à lueur orange, silhouettes de suie à reflets sépia, sur un aplat uni magenta pur (#FF00FF), sans dégradé ni sol ni ciel, tout le vide reste magenta ; détourage par clé chromatique (scripts/images/make_layers.py). Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
+      }
+    ]
+  }
+}

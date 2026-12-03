@@ -22,7 +22,7 @@ export default function GraphePage() {
         </p>
       </header>
       {graph.nodes.length === 0 ? (
-        <p className="empty">Aucun lien publié. Les données présentes ne sont pas au statut « Validé ».</p>
+        <p className="empty">Aucun lien à montrer pour le moment.</p>
       ) : (
         <ForceGraph nodes={graph.nodes} links={graph.links} />
       )}

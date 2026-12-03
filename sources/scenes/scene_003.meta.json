@@ -1,0 +1,36 @@
+{
+  "numero": 3,
+  "titre": "Portrait de Démocrite",
+  "statut": "Publiée",
+  "volume_ch": 1,
+  "seance_titre": "Portrait de Démocrite",
+  "philosophes_phares": [
+    "Démocrite",
+    "Platon",
+    "Socrate"
+  ],
+  "autres_philosophes": [
+    "Leucippe",
+    "Protagoras",
+    "Tertullien",
+    "Diogène Laërce",
+    "Héraclite",
+    "Parménide",
+    "Aristippe de Cyrène",
+    "Lucrèce"
+  ],
+  "idees": [
+    "Idéalisme",
+    "Matérialisme",
+    "Dualisme",
+    "Monisme",
+    "Atomisme",
+    "Vie philosophique",
+    "Hédonisme",
+    "Idéal ascétique",
+    "Simulacres",
+    "Immanence",
+    "Joie",
+    "Mort"
+  ]
+}

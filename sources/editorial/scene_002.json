@@ -1,0 +1,75 @@
+{
+  "derive": {
+    "epoque": true,
+    "region": true,
+    "ambiance": true,
+    "palette": true,
+    "image": true
+  },
+  "epoque": {
+    "libelle": "Ve siècle av. J.-C., l'Ionie de Leucippe",
+    "anneeDebut": -480,
+    "anneeFin": -420
+  },
+  "region": {
+    "nom": "Ionie (Asie mineure)",
+    "pays": "Turquie actuelle",
+    "lieu": "Milet",
+    "lat": 37.53,
+    "lon": 27.278
+  },
+  "ambiance": "Plein été grec, mer Égée éclatante, pierre blanche ; sous un portique, un rai de lumière dorée où dansent des grains de poussière, les atomes avant la lettre.",
+  "palette": {
+    "mode": "clair",
+    "fond": "#F5EEDC",
+    "fondSecondaire": "#EAF2F0",
+    "texte": "#12304A",
+    "texteDiscret": "#3E5A70",
+    "accent": "#0B7A99",
+    "accent2": "#B87A0A",
+    "ciel": [
+      "#BFE3EE",
+      "#F5EEDC"
+    ]
+  },
+  "image": {
+    "statut": "genere",
+    "prompt": "Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9. Gouache plate lumineuse : mer Égée turquoise, ville blanche de Milet, portique de pierre traversé d'un rai de lumière doré chargé de poussière, rameau d'olivier, amphore et tablette de cire.",
+    "alt": "Un portique grec en pierre claire ouvert sur la mer Égée turquoise et la ville blanche de Milet ; un rayon de lumière dorée traverse les colonnes, une branche d'olivier, une amphore et une tablette de cire au premier plan.",
+    "large": {
+      "fichier": "scenes/scene-002/large.webp",
+      "largeur": 1600,
+      "hauteur": 900,
+      "methode": "composite des trois plans"
+    },
+    "plans": [
+      {
+        "role": "fond",
+        "fichier": "scenes/scene-002/fond.webp",
+        "largeur": 1600,
+        "hauteur": 900,
+        "transparent": false,
+        "vitesse": 0.1,
+        "prompt": "Mer Égée lumineuse turquoise et bleu profond, ciel d'été avec nuages blancs, ville de pierre blanche sur un promontoire lointain, brume dorée à l'horizon. Gouache plate stylisée, azur, ivoire et or. Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
+      },
+      {
+        "role": "milieu",
+        "fichier": "scenes/scene-002/milieu.webp",
+        "largeur": 1600,
+        "hauteur": 900,
+        "transparent": true,
+        "vitesse": 0.45,
+        "prompt": "Portique grec ouvert d'un atelier de Milet : quatre colonnes doriques simples, architrave de pierre, banc bas ; un unique rai de lumière dorée tombe en biais du haut gauche, chargé de minuscules grains de poussière en suspension ; gouache plate ivoire, ocre et bleu, sur un aplat uni magenta pur (#FF00FF), sans dégradé ni sol ni ciel, tout le vide reste magenta ; détourage par clé chromatique (scripts/images/make_layers.py). Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
+      },
+      {
+        "role": "premierPlan",
+        "fichier": "scenes/scene-002/premier-plan.webp",
+        "largeur": 1600,
+        "hauteur": 900,
+        "transparent": true,
+        "vitesse": 0.9,
+        "prompt": "Premier plan : rameau d'olivier feuillu entrant par le coin haut gauche, amphore d'argile et tablette de cire avec stylet dans le coin bas droit, silhouettes bleu marine et sarcelle à reflets or, sur un aplat uni magenta pur (#FF00FF), sans dégradé ni sol ni ciel, tout le vide reste magenta ; détourage par clé chromatique (scripts/images/make_layers.py). Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
+      }
+    ]
+  }
+}
