@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1.0",
   "generatedFrom": "Export lecture seule des bases Philosophes, Idées, Positions, Citations, Liens d'influence, et catalogues de séances Contre-Histoire et Brève encyclopédie. Instantané schemaVersion 1.1.0, uniquement Statut = Validé, et seulement les fiches exploitables (refondues ou résumé non vide).",
-  "generatedAt": "2026-12-03T06:27:10+01:00",
+  "generatedAt": "2026-12-03T06:52:12+01:00",
   "fixture": false,
   "citations": [
     {
@@ -475,6 +475,44 @@
       },
       "minutageDebut": "7:37",
       "minutageFin": "9:07"
+    },
+    {
+      "id": "cit-antiphon-l-ame-et-la-parole-sont-materielles-seance-106",
+      "texte": "Il faudrait d'une certaine manière un matérialisme atomiste pour pouvoir expliquer la thérapie ou le verbe guérisseur chez Antiphon. Donc l'âme est matérielle, la parole est matérielle aussi. On est dans une logique des simulacres, souvenez-vous, il y a du simulacre partout et la pensée c'est du simulacre, c'est la production, c'est une production qui a à voir, plutôt disons-le comme ça, qui a à voir avec un agencement atomique et la parole c'est très exactement la même chose. C'est-à-dire que votre conscient, votre inconscient auquel je m'adresse actuellement avec des mots, tout ça c'est de l'atome, c'est une circulation atomique et je peux intervenir sur vous avec la parole qui est la mienne. Chacun sait qu'il peut intervenir sur autrui avec la parole. C'est peut-être aussi ce qui fait la cohérence des sophistes, cette idée que la parole est cardinale, qu'elle est majeure, qu'on peut avec de la dialectique, avec de l'habileté, avec de la rhétorique, construire des choses extraordinaires.",
+      "contexte": "Séance 106, justification physique du verbe guérisseur.",
+      "locuteur": "Onfray",
+      "philosopheId": "antiphon",
+      "ideeIds": [
+        "materialisme",
+        "simulacres"
+      ],
+      "positionId": "pos-antiphon-materialisme",
+      "seance": {
+        "volume": 1,
+        "numero": 106,
+        "titre": "Antiphon et le verbe guérisseur"
+      },
+      "minutageDebut": "06:45",
+      "minutageFin": "07:36"
+    },
+    {
+      "id": "cit-john-stuart-mill-socrate-insatisfait-et-porc-satisfait-ch-910",
+      "texte": "il vaut mieux être un homme insatisfait qu'un porc satisfait. Il vaut mieux être Socrate insatisfait qu'un imbécile satisfait.",
+      "contexte": "Séance 910, « Un hédonisme qualitatif ». Onfray cite la formule classique de L'Utilitarisme pour distinguer qualité et quantité du plaisir.",
+      "locuteur": "Onfray",
+      "philosopheId": "john-stuart-mill",
+      "ideeIds": [
+        "utilitarisme",
+        "hedonisme"
+      ],
+      "positionId": "pos-john-stuart-mill-utilitarisme",
+      "seance": {
+        "volume": 9,
+        "numero": 910,
+        "titre": "Un hédonisme qualitatif"
+      },
+      "minutageDebut": "34:37",
+      "minutageFin": "34:44"
     }
   ]
 }
