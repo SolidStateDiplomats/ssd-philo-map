@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.2.0",
   "generatedFrom": "Fiches découvertes (Publiée) + éditorial Phi-Chronos ; références : Export lecture seule des bases Philosophes, Idées, Positions, Citations, Liens d'influence, et catalogues de séances Contre-Histoire et Brève encyclopédie. Instantané schemaVersion 1.1.0, uniquement Statut = Validé, et seulement les fiches exploitables (refondues ou résumé non vide).",
-  "generatedAt": "2026-12-03T06:27:22+01:00",
+  "generatedAt": "2026-12-03T06:52:12+01:00",
   "fixture": false,
   "scenes": [
     {
@@ -216,8 +216,8 @@
               "type": "philosophe",
               "texte": "Antiphon",
               "libelle": "Antiphon",
-              "id": null,
-              "cliquable": false
+              "id": "antiphon",
+              "cliquable": true
             },
             {
               "type": "texte",
@@ -502,15 +502,17 @@
                   "type": "philosophe",
                   "texte": "Antiphon",
                   "libelle": "Antiphon",
-                  "id": null,
-                  "cliquable": false
+                  "id": "antiphon",
+                  "cliquable": true
                 },
                 {
                   "type": "texte",
                   "texte": ", que Onfray promet déjà de réparer."
                 }
               ],
-              "philosopheIds": [],
+              "philosopheIds": [
+                "antiphon"
+              ],
               "ideeIds": []
             }
           ]
@@ -586,8 +588,8 @@
         },
         {
           "libelle": "Antiphon",
-          "id": null,
-          "cliquable": false,
+          "id": "antiphon",
+          "cliquable": true,
           "phare": false
         },
         {
@@ -768,8 +770,8 @@
               "type": "philosophe",
               "texte": "Sextus Empiricus",
               "libelle": "Sextus Empiricus",
-              "id": null,
-              "cliquable": false
+              "id": "sextus-empiricus",
+              "cliquable": true
             },
             {
               "type": "texte",
@@ -1314,8 +1316,8 @@
         },
         {
           "libelle": "Sextus Empiricus",
-          "id": null,
-          "cliquable": false,
+          "id": "sextus-empiricus",
+          "cliquable": true,
           "phare": false
         },
         {
@@ -1836,8 +1838,8 @@
               "type": "philosophe",
               "texte": "Protagoras",
               "libelle": "Protagoras",
-              "id": null,
-              "cliquable": false
+              "id": "protagoras",
+              "cliquable": true
             },
             {
               "type": "texte",
@@ -1855,8 +1857,8 @@
               "type": "philosophe",
               "texte": "Tertullien",
               "libelle": "Tertullien",
-              "id": null,
-              "cliquable": false
+              "id": "tertullien",
+              "cliquable": true
             },
             {
               "type": "texte",
@@ -1997,15 +1999,17 @@
                   "type": "philosophe",
                   "texte": "Protagoras",
                   "libelle": "Protagoras",
-                  "id": null,
-                  "cliquable": false
+                  "id": "protagoras",
+                  "cliquable": true
                 },
                 {
                   "type": "texte",
                   "texte": " et la sophistique, nés au port."
                 }
               ],
-              "philosopheIds": [],
+              "philosopheIds": [
+                "protagoras"
+              ],
               "ideeIds": []
             },
             {
@@ -2079,14 +2083,14 @@
         },
         {
           "libelle": "Protagoras",
-          "id": null,
-          "cliquable": false,
+          "id": "protagoras",
+          "cliquable": true,
           "phare": false
         },
         {
           "libelle": "Tertullien",
-          "id": null,
-          "cliquable": false,
+          "id": "tertullien",
+          "cliquable": true,
           "phare": false
         },
         {
@@ -2452,8 +2456,8 @@
               "type": "philosophe",
               "texte": "Protagoras",
               "libelle": "Protagoras",
-              "id": null,
-              "cliquable": false
+              "id": "protagoras",
+              "cliquable": true
             },
             {
               "type": "texte",
@@ -2496,8 +2500,8 @@
               "type": "philosophe",
               "texte": "John Stuart Mill",
               "libelle": "John Stuart Mill",
-              "id": null,
-              "cliquable": false
+              "id": "john-stuart-mill",
+              "cliquable": true
             },
             {
               "type": "texte",
@@ -2728,8 +2732,8 @@
                   "type": "philosophe",
                   "texte": "John Stuart Mill",
                   "libelle": "John Stuart Mill",
-                  "id": null,
-                  "cliquable": false
+                  "id": "john-stuart-mill",
+                  "cliquable": true
                 },
                 {
                   "type": "texte",
@@ -2737,7 +2741,8 @@
                 }
               ],
               "philosopheIds": [
-                "jeremy-bentham"
+                "jeremy-bentham",
+                "john-stuart-mill"
               ],
               "ideeIds": [
                 "utilitarisme"
@@ -2798,8 +2803,8 @@
                   "type": "philosophe",
                   "texte": "Diogène de Sinope",
                   "libelle": "Diogène de Sinope",
-                  "id": null,
-                  "cliquable": false
+                  "id": "diogene-de-sinope",
+                  "cliquable": true
                 },
                 {
                   "type": "texte",
@@ -2833,6 +2838,7 @@
                 "nietzsche",
                 "democrite",
                 "aristippe-de-cyrene",
+                "diogene-de-sinope",
                 "epicure",
                 "montaigne"
               ],
@@ -2851,15 +2857,17 @@
                   "type": "philosophe",
                   "texte": "Protagoras",
                   "libelle": "Protagoras",
-                  "id": null,
-                  "cliquable": false
+                  "id": "protagoras",
+                  "cliquable": true
                 },
                 {
                   "type": "texte",
                   "texte": ", qui fera de l’homme la mesure de toute chose, et qui descendra, lui, sur l’agora."
                 }
               ],
-              "philosopheIds": [],
+              "philosopheIds": [
+                "protagoras"
+              ],
               "ideeIds": []
             }
           ]
@@ -2905,8 +2913,8 @@
         },
         {
           "libelle": "Protagoras",
-          "id": null,
-          "cliquable": false,
+          "id": "protagoras",
+          "cliquable": true,
           "phare": false
         },
         {
@@ -2929,8 +2937,8 @@
         },
         {
           "libelle": "John Stuart Mill",
-          "id": null,
-          "cliquable": false,
+          "id": "john-stuart-mill",
+          "cliquable": true,
           "phare": false
         },
         {
@@ -2953,8 +2961,8 @@
         },
         {
           "libelle": "Diogène de Sinope",
-          "id": null,
-          "cliquable": false,
+          "id": "diogene-de-sinope",
+          "cliquable": true,
           "phare": false
         },
         {
@@ -3115,6 +3123,9 @@
   ],
   "index": {
     "philosophes": {
+      "antiphon": [
+        "scene-001"
+      ],
       "aristippe-de-cyrene": [
         "scene-001",
         "scene-003",
@@ -3133,6 +3144,9 @@
         "scene-004"
       ],
       "descartes": [
+        "scene-004"
+      ],
+      "diogene-de-sinope": [
         "scene-004"
       ],
       "diogene-laerce": [
@@ -3154,6 +3168,9 @@
         "scene-004"
       ],
       "jeremy-bentham": [
+        "scene-004"
+      ],
+      "john-stuart-mill": [
         "scene-004"
       ],
       "leucippe": [
@@ -3190,10 +3207,17 @@
         "scene-003",
         "scene-004"
       ],
+      "protagoras": [
+        "scene-003",
+        "scene-004"
+      ],
       "pythagore": [
         "scene-001",
         "scene-002",
         "scene-004"
+      ],
+      "sextus-empiricus": [
+        "scene-002"
       ],
       "socrate": [
         "scene-001",
@@ -3202,6 +3226,9 @@
       ],
       "spinoza": [
         "scene-004"
+      ],
+      "tertullien": [
+        "scene-003"
       ]
     },
     "idees": {

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1.0",
   "generatedFrom": "Export lecture seule des bases Philosophes, Idées, Positions, Citations, Liens d'influence, et catalogues de séances Contre-Histoire et Brève encyclopédie. Instantané schemaVersion 1.1.0, uniquement Statut = Validé, et seulement les fiches exploitables (refondues ou résumé non vide).",
-  "generatedAt": "2026-12-03T06:27:10+01:00",
+  "generatedAt": "2026-12-03T06:52:12+01:00",
   "fixture": false,
   "description": "Corpus des philosophes, idées, positions, citations et liens d'influence selon la lecture de Michel Onfray (Contre-histoire de la philosophie et Brève encyclopédie du monde). Une fiche Validé n'est publiée que si elle est refondue ou si son résumé est non vide. Dix fiches portent le drapeau refondu=true, avec période, région et positions imbriquées. Aucune URL d'espace de travail n'est publiée.",
   "philosophes": [
@@ -162,6 +162,66 @@
       "dateConsultation": "2026-11-30"
     },
     {
+      "id": "antiphon",
+      "nom": "Antiphon",
+      "nomNormalise": "Antiphon d'Athènes",
+      "variantes": [],
+      "ecole": [
+        "hédonisme"
+      ],
+      "statut": "Validé",
+      "confiance": "moyenne",
+      "roleCorpus": "sujet principal",
+      "presenceCorpus": [
+        "Contre-Histoire"
+      ],
+      "resume": "Antiphon d'Athènes est, dans la contre-histoire, le sophiste du verbe qui guérit. Actif à la fin du Ve siècle avant notre ère, il oppose la nature (physis) à la loi (nomos) et brocarde Socrate, « maître de misère plutôt que maître de joie ». Onfray lui consacre une séance entière et, hypothèse assumée, dit qu'il « invente d'une certaine manière la psychanalyse » : une logothérapie, à Corinthe, jusqu'à l'interprétation des rêves. Il le distingue de l'orateur de Rhamnonte.",
+      "penseeSelonOnfray": "",
+      "jugements": "",
+      "citations": [],
+      "rolesParSeance": [],
+      "nFichesLiees": 2,
+      "refondu": false,
+      "periode": "Antiquité grecque",
+      "regionPrincipale": "Attique (monde grec)",
+      "paysPrincipal": "Athènes (Grèce antique)",
+      "residences": [
+        "Athènes",
+        "Corinthe"
+      ],
+      "volumeCH": "1, 15, 16",
+      "rangChronologique": -500,
+      "presentation": "Antiphon d'Athènes est, dans la contre-histoire, le sophiste du verbe qui guérit. Actif à la fin du Ve siècle avant notre ère, il oppose la nature (physis) à la loi (nomos) et brocarde Socrate, « maître de misère plutôt que maître de joie ». Onfray lui consacre une séance entière et, hypothèse assumée, dit qu'il « invente d'une certaine manière la psychanalyse » : une logothérapie, à Corinthe, jusqu'à l'interprétation des rêves. Il le distingue de l'orateur de Rhamnonte.",
+      "contexte": "Athènes, à la fin du Ve siècle avant notre ère, avec un épisode à Corinthe. Le volume 1 lui consacre la séance « Antiphon et le verbe guérisseur », préparée par la réparation faite aux sophistes ; le motif revient plus loin, jusqu'à Épicure.",
+      "projetPhilosophique": "Guérir par la parole — une logothérapie — et opposer la nature à la loi, contre l'idéal ascétique de Socrate.",
+      "jugementOnfray": "Figure centrale du cycle des sophistes : Onfray assume l'hypothèse d'une ébauche de la psychanalyse, et en fait un hédoniste trop longtemps négligé.",
+      "positions": [
+        {
+          "id": "pos-antiphon-materialisme",
+          "ideeId": "materialisme",
+          "these": "Pour qu'il y ait verbe guérisseur, il faut selon Onfray un matérialisme atomiste : l'âme est matérielle, la parole l'est aussi. Pensée et discours sont des agencements d'atomes, des simulacres ; la parole peut donc intervenir sur autrui comme une circulation atomique sur une autre circulation atomique. C'est aussi, pour Onfray, ce qui fait la cohérence des sophistes : la parole est cardinale.",
+          "maniere": "argument",
+          "manierePrecision": "Application de la physique des simulacres à la thérapie verbale.",
+          "role": "continuateur",
+          "regardOnfray": "Il relie explicitement Antiphon au matérialisme d'Abdère : sans cette physique, la thérapie par le verbe resterait incompréhensible.",
+          "valeur": "adhère",
+          "ordre": 21,
+          "repondA": null,
+          "citationIds": [
+            "cit-antiphon-l-ame-et-la-parole-sont-materielles-seance-106"
+          ]
+        }
+      ],
+      "citationIds": [
+        "cit-antiphon-l-ame-et-la-parole-sont-materielles-seance-106"
+      ],
+      "wikidataQid": "Q15078686",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q15078686",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/%C5%92uvres_d%27Antiphon",
+      "source": "Wikidata+Wikipédia",
+      "dateConsultation": "2026-11-30"
+    },
+    {
       "id": "leucippe",
       "nom": "Leucippe",
       "nomNormalise": "Leucippe",
@@ -229,6 +289,56 @@
       "wikidataQid": "Q165589",
       "wikidataUrl": "https://www.wikidata.org/wiki/Q165589",
       "wikipediaUrl": "https://fr.wikipedia.org/wiki/Leucippe",
+      "source": "Wikidata+Wikipédia",
+      "dateConsultation": "2026-11-30"
+    },
+    {
+      "id": "protagoras",
+      "nom": "Protagoras",
+      "nomNormalise": "Protagoras",
+      "variantes": [],
+      "ecole": [],
+      "statut": "Validé",
+      "confiance": "haute",
+      "roleCorpus": "cité récurrent",
+      "presenceCorpus": [
+        "Contre-Histoire"
+      ],
+      "resume": "Protagoras d'Abdère est, dans la contre-histoire, « le grand sophiste », l'auteur de la thèse : l'homme est la mesure de toute chose. Né vers 486 avant notre ère à Abdère, en Thrace, mort vers 420, il serait d'abord un portefaix remarqué par Démocrite au port, puis son secrétaire. Onfray y voit une transmission possible de la physique matérialiste. Platon, dans le Protagoras et le Gorgias, le transforme en ennemi. Le cours le rencontre surtout au volume 1, lors de la réparation faite aux sophistes.",
+      "penseeSelonOnfray": "",
+      "jugements": "",
+      "citations": [],
+      "rolesParSeance": [],
+      "nFichesLiees": 2,
+      "refondu": false,
+      "periode": "Antiquité grecque",
+      "regionPrincipale": "Thrace (monde grec)",
+      "paysPrincipal": "Abdère (Thrace ; aujourd'hui Avdira, Grèce)",
+      "residences": [
+        "Abdère"
+      ],
+      "volumeCH": "1, 5",
+      "rangChronologique": -486,
+      "presentation": "Protagoras d'Abdère est, dans la contre-histoire, « le grand sophiste », l'auteur de la thèse : l'homme est la mesure de toute chose. Né vers 486 avant notre ère à Abdère, en Thrace, mort vers 420, il serait d'abord un portefaix remarqué par Démocrite au port, puis son secrétaire. Onfray y voit une transmission possible de la physique matérialiste. Platon, dans le Protagoras et le Gorgias, le transforme en ennemi. Le cours le rencontre surtout au volume 1, lors de la réparation faite aux sophistes.",
+      "contexte": "Abdère, en Thrace (aujourd'hui Avdira, en Grèce), et le monde des cités grecques du Ve siècle. Le volume 1 le place au centre de la réparation faite aux sophistes et d'une filiation possible avec Démocrite ; il revient plus tard comme cible de la tradition anti-sophistique.",
+      "projetPhilosophique": "Affirmer que l'homme est la mesure de toute chose, et, selon Onfray, relayer éventuellement la physique matérialiste abdéritaine vers la sophistique.",
+      "jugementOnfray": "Réhabilitation typique des sophistes : un penseur qui méritait mieux que l'ennemi dressé par Platon.",
+      "positions": [],
+      "citationIds": [],
+      "naissance": {
+        "annee": -486,
+        "precision": "incertaine",
+        "libelle": "v. 486 av. J.-C. ?"
+      },
+      "mort": {
+        "annee": -420,
+        "precision": "incertaine",
+        "libelle": "v. 420 av. J.-C. ?"
+      },
+      "lieuNaissance": "Abdère",
+      "wikidataQid": "Q169243",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q169243",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Protagoras",
       "source": "Wikidata+Wikipédia",
       "dateConsultation": "2026-11-30"
     },
@@ -878,6 +988,73 @@
       "dateConsultation": "2026-12-01"
     },
     {
+      "id": "diogene-de-sinope",
+      "nom": "Diogène de Sinope",
+      "nomNormalise": "Diogène de Sinope",
+      "variantes": [],
+      "ecole": [],
+      "statut": "Validé",
+      "confiance": "haute",
+      "roleCorpus": "cité récurrent",
+      "presenceCorpus": [
+        "Contre-Histoire"
+      ],
+      "resume": "Diogène de Sinope, « chien royal » des cyniques, est dans la contre-histoire le philosophe de la lanterne et du tonneau. Né vers 413 avant notre ère à Sinope, mort vers 323 à Corinthe, il moque Platon et cherche, en plein jour, « l'idée d'homme ». Onfray le distingue de Diogène Laërce et de Diogène d'Œnoanda, refuse le cliché d'un cynique qui n'aurait pas écrit, et en fait, avec Aristippe et Socrate, l'un des sommets d'un triangle subversif. Le cours le développe surtout au volume 1, dans la jouissance cynique.",
+      "penseeSelonOnfray": "",
+      "jugements": "",
+      "citations": [],
+      "rolesParSeance": [],
+      "nFichesLiees": 2,
+      "refondu": false,
+      "periode": "Antiquité grecque",
+      "regionPrincipale": "Asie Mineure et Grèce",
+      "paysPrincipal": "Sinope (aujourd'hui Sinop, Turquie), puis Corinthe (Grèce)",
+      "residences": [
+        "Sinope",
+        "Athènes",
+        "Corinthe"
+      ],
+      "volumeCH": "1, 4, 5",
+      "rangChronologique": -413,
+      "presentation": "Diogène de Sinope, « chien royal » des cyniques, est dans la contre-histoire le philosophe de la lanterne et du tonneau. Né vers 413 avant notre ère à Sinope, mort vers 323 à Corinthe, il moque Platon et cherche, en plein jour, « l'idée d'homme ». Onfray le distingue de Diogène Laërce et de Diogène d'Œnoanda, refuse le cliché d'un cynique qui n'aurait pas écrit, et en fait, avec Aristippe et Socrate, l'un des sommets d'un triangle subversif. Le cours le développe surtout au volume 1, dans la jouissance cynique.",
+      "contexte": "Sinope, sur le Pont-Euxin (aujourd'hui Sinop, en Turquie), puis les rues d'Athènes et de Corinthe. Le volume 1 le place au cœur de la jouissance cynique ; il revient aux volumes 4 et 5, toujours distinct des autres Diogènes.",
+      "projetPhilosophique": "Chercher l'idée d'homme par des gestes, non par un ciel des idées : une sagesse naturaliste qui pense en agissant, à la manière du chien.",
+      "jugementOnfray": "Figure centrale du cynisme, anti-platonicien par le geste autant que par le discours, à ne confondre ni avec Laërce ni avec Œnoanda.",
+      "positions": [
+        {
+          "id": "pos-diogene-de-sinope-hedonisme",
+          "ideeId": "hedonisme",
+          "these": "Onfray envisage la jouissance cynique comme plaisir du désir résolu : non la licence sans foi ni loi que le mot cynique a fini par désigner, mais une jouissance obtenue en réglant le désir. Il y voit une grande leçon hédoniste — tout plaisir est solitaire — et un matérialisme qu'il dit ascétique, donc hédoniste : une ascèse, non un ascétisme, que les histoires classiques du matérialisme ont ignorée en omettant Diogène.",
+          "maniere": "argument",
+          "manierePrecision": "Requalification du cynisme contre le double usage du mot ; distinction assumée entre ascèse et ascétisme ; hypothèse d'un matérialisme cynique présentée comme propre à Onfray.",
+          "role": "continuateur",
+          "regardOnfray": "Il inscrit Diogène dans la lignée qui prépare la synthèse épicurienne, après le plaisir matérialiste des abdéritains, le plaisir du logos chez Antiphon et les plaisirs mesurés des Cyrénaïques. Il assume explicitement le caractère hypothétique du matérialisme cynique.",
+          "valeur": "nuance",
+          "ordre": 31,
+          "repondA": null,
+          "citationIds": []
+        }
+      ],
+      "citationIds": [],
+      "naissance": {
+        "annee": -413,
+        "precision": "incertaine",
+        "libelle": "v. 413 av. J.-C. ?"
+      },
+      "mort": {
+        "annee": -323,
+        "precision": "incertaine",
+        "libelle": "v. 323 av. J.-C. ?"
+      },
+      "lieuNaissance": "Sinope",
+      "lieuMort": "Corinthe",
+      "wikidataQid": "Q59180",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q59180",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Diogène_de_Sinope",
+      "source": "Wikidata+Wikipédia",
+      "dateConsultation": "2026-11-30"
+    },
+    {
       "id": "epicure",
       "nom": "Épicure",
       "nomNormalise": "Épicure",
@@ -1463,6 +1640,60 @@
       "dateConsultation": "2026-11-30"
     },
     {
+      "id": "tertullien",
+      "nom": "Tertullien",
+      "nomNormalise": "Tertullien",
+      "variantes": [],
+      "ecole": [
+        "christianisme"
+      ],
+      "statut": "Validé",
+      "confiance": "haute",
+      "roleCorpus": "cité récurrent",
+      "presenceCorpus": [
+        "Contre-Histoire",
+        "Brève encyclopédie"
+      ],
+      "resume": "Tertullien, écrivain latin de Carthage, est dans la contre-histoire l'une des premières pensées parmi les Pères de l'Église. Né vers 150, mort vers 220 dans la même ville, il reste célèbre, dit Onfray, pour avoir cru « parce que c'était absurde ». Apologète, il convertit en affirmant que la vérité est là et que les autres se trompent. Au portrait de Démocrite, Onfray lui attribue l'anecdote du bouclier : une critique chrétienne de la théorie des simulacres.",
+      "penseeSelonOnfray": "",
+      "jugements": "",
+      "citations": [],
+      "rolesParSeance": [],
+      "nFichesLiees": 2,
+      "refondu": false,
+      "periode": "Antiquité romaine",
+      "regionPrincipale": "Afrique romaine",
+      "paysPrincipal": "Carthage (Afrique romaine ; aujourd'hui Tunisie)",
+      "residences": [
+        "Carthage"
+      ],
+      "volumeCH": "1, 2, 3",
+      "rangChronologique": 150,
+      "presentation": "Tertullien, écrivain latin de Carthage, est dans la contre-histoire l'une des premières pensées parmi les Pères de l'Église. Né vers 150, mort vers 220 dans la même ville, il reste célèbre, dit Onfray, pour avoir cru « parce que c'était absurde ». Apologète, il convertit en affirmant que la vérité est là et que les autres se trompent. Au portrait de Démocrite, Onfray lui attribue l'anecdote du bouclier : une critique chrétienne de la théorie des simulacres.",
+      "contexte": "Carthage, en Afrique romaine (aujourd'hui en Tunisie), à la fin du IIe siècle et au début du IIIe. Le cours le rencontre au volume 1 dans le portrait de Démocrite, aux volumes 2 et 3, et dans la Brève encyclopédie (Décadence).",
+      "projetPhilosophique": "Convertir au christianisme par l'apologétique, y compris en assumant l'absurde de la foi, contre les matérialismes païens.",
+      "jugementOnfray": "Père de l'Église lu comme apologète de l'absurde et adversaire du matérialisme abdéritain, plus que comme un penseur pour lui-même.",
+      "positions": [],
+      "citationIds": [],
+      "naissance": {
+        "annee": 150,
+        "precision": "incertaine",
+        "libelle": "v. 150 ?"
+      },
+      "mort": {
+        "annee": 220,
+        "precision": "incertaine",
+        "libelle": "v. 220 ?"
+      },
+      "lieuNaissance": "Carthage",
+      "lieuMort": "Carthage",
+      "wikidataQid": "Q174929",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q174929",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Tertullien",
+      "source": "Wikidata+Wikipédia",
+      "dateConsultation": "2026-11-30"
+    },
+    {
       "id": "diogene-laerce",
       "nom": "Diogène Laërce",
       "nomNormalise": "Diogène Laërce",
@@ -1506,6 +1737,57 @@
       "wikidataQid": "Q59138",
       "wikidataUrl": "https://www.wikidata.org/wiki/Q59138",
       "wikipediaUrl": "https://fr.wikipedia.org/wiki/Diogène_Laërce",
+      "source": "Wikidata+Wikipédia",
+      "dateConsultation": "2026-11-30"
+    },
+    {
+      "id": "sextus-empiricus",
+      "nom": "Sextus Empiricus",
+      "nomNormalise": "Sextus Empiricus",
+      "variantes": [],
+      "ecole": [
+        "scepticisme"
+      ],
+      "statut": "Validé",
+      "confiance": "haute",
+      "roleCorpus": "cité récurrent",
+      "presenceCorpus": [
+        "Contre-Histoire"
+      ],
+      "resume": "Sextus Empiricus est, dans la contre-histoire, avec Pyrrhon, le grand relais du scepticisme antique. Médecin de l'école empirique, actif vers les IIe et IIIe siècles de notre ère — les lieux de sa vie restent inconnus —, il laisse les Hypotyposes et Contre les professeurs. Onfray retient la thèse qu'il n'y a pas de vérité absolue. Les libertins du XVIIe siècle, La Mothe Le Vayer en tête, réactivent cette lecture ; Jean Grenier, professeur de Camus, l'a traduite.",
+      "penseeSelonOnfray": "",
+      "jugements": "",
+      "citations": [],
+      "rolesParSeance": [],
+      "nFichesLiees": 2,
+      "refondu": false,
+      "periode": "Antiquité romaine",
+      "regionPrincipale": "Méditerranée (lieux de vie inconnus)",
+      "paysPrincipal": "lieux inconnus",
+      "residences": [
+        "inconnus"
+      ],
+      "volumeCH": "5, 6, 19",
+      "rangChronologique": 200,
+      "presentation": "Sextus Empiricus est, dans la contre-histoire, avec Pyrrhon, le grand relais du scepticisme antique. Médecin de l'école empirique, actif vers les IIe et IIIe siècles de notre ère — les lieux de sa vie restent inconnus —, il laisse les Hypotyposes et Contre les professeurs. Onfray retient la thèse qu'il n'y a pas de vérité absolue. Les libertins du XVIIe siècle, La Mothe Le Vayer en tête, réactivent cette lecture ; Jean Grenier, professeur de Camus, l'a traduite.",
+      "contexte": "Monde méditerranéen de l'Empire romain, lieux de vie inconnus. Le cours le convoque aux volumes 5 et 6 avec les libertins, et au volume 19 dans l'orbite de Jean Grenier.",
+      "projetPhilosophique": "Selon Onfray : défendre, avec Pyrrhon, qu'il n'y a pas de vérité absolue — un relativisme sceptique que l'âge moderne pourra réactiver.",
+      "jugementOnfray": "Source vive du scepticisme moderne, lue avec sympathie, plutôt qu'un sujet monographique.",
+      "positions": [],
+      "citationIds": [],
+      "naissance": {
+        "annee": 200,
+        "precision": "siècle",
+        "libelle": "IIe siècle"
+      },
+      "mort": {
+        "annee": 300,
+        "precision": "siècle",
+        "libelle": "IIIe siècle"
+      },
+      "wikidataQid": "Q236594",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q236594",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Sextus_Empiricus",
       "source": "Wikidata+Wikipédia",
       "dateConsultation": "2026-11-30"
     },
@@ -2066,6 +2348,93 @@
       "wikipediaUrl": "https://fr.wikipedia.org/wiki/Claude-Adrien_Helvétius",
       "source": "Wikidata+Wikipédia",
       "dateConsultation": "2026-12-01"
+    },
+    {
+      "id": "john-stuart-mill",
+      "nom": "John Stuart Mill",
+      "nomNormalise": "John Stuart Mill",
+      "variantes": [],
+      "ecole": [
+        "hédonisme"
+      ],
+      "statut": "Validé",
+      "confiance": "haute",
+      "roleCorpus": "sujet principal",
+      "presenceCorpus": [
+        "Contre-Histoire"
+      ],
+      "resume": "John Stuart Mill est, dans la contre-histoire, le philosophe d'un hédonisme qualitatif et d'un socialisme tempéré, lu contre « la confiscation libérale ». Né à Londres en 1806, mort à Avignon en 1873, sa vie est coupée en deux par une dépression qui détermine sa pensée. Onfray lui consacre un arc aux volumes 9 et 10, et refuse d'en faire le simple disciple de Bentham : mieux vaut être Socrate insatisfait qu'un imbécile satisfait. De la liberté, L'Utilitarisme, L'Asservissement des femmes.",
+      "penseeSelonOnfray": "",
+      "jugements": "",
+      "citations": [],
+      "rolesParSeance": [],
+      "nFichesLiees": 13,
+      "refondu": false,
+      "periode": "XIXe siècle",
+      "regionPrincipale": "Angleterre, puis Provence",
+      "paysPrincipal": "Royaume-Uni, puis France",
+      "residences": [
+        "Londres",
+        "Avignon"
+      ],
+      "volumeCH": "9, 10",
+      "rangChronologique": 1806,
+      "presentation": "John Stuart Mill est, dans la contre-histoire, le philosophe d'un hédonisme qualitatif et d'un socialisme tempéré, lu contre « la confiscation libérale ». Né à Londres en 1806, mort à Avignon en 1873, sa vie est coupée en deux par une dépression qui détermine sa pensée. Onfray lui consacre un arc aux volumes 9 et 10, et refuse d'en faire le simple disciple de Bentham : mieux vaut être Socrate insatisfait qu'un imbécile satisfait. De la liberté, L'Utilitarisme, L'Asservissement des femmes.",
+      "contexte": "Angleterre du XIXe siècle, puis Avignon. Un père formé à Bentham veut « fabriquer un enfant sur mesure ». Le cours lui consacre les séances des volumes 9 et 10, après avoir posé que l'utilitarisme est un hédonisme.",
+      "projetPhilosophique": "Déplacer l'utilitarisme de la quantité du plaisir vers sa qualité, et corriger la machine sociale par un socialisme tempéré, une liberté réelle et la plénitude de vie.",
+      "jugementOnfray": "Relais majeur de l'eudémonisme social, lu avec sympathie dès lors qu'on le retire aux libéraux qui l'ont « confisqué ».",
+      "positions": [
+        {
+          "id": "pos-john-stuart-mill-utilitarisme",
+          "ideeId": "utilitarisme",
+          "these": "Utilitariste subtil : il vaut mieux être Socrate insatisfait qu'un porc satisfait. La qualité du plaisir l'emporte sur la seule quantité benthamienne ; le plaisir n'est pas une valeur absolue, il vient souvent par surcroît.",
+          "maniere": "argument",
+          "manierePrecision": "L'Utilitarisme (1863) : Socrate contre le porc, plaisir par surcroît.",
+          "role": "continuateur",
+          "regardOnfray": "Onfray lit chez Mill un hédonisme qualitatif, frère ennemi de celui de Bentham, qui sauve l'utilitarisme de la réduction au calcul pur.",
+          "valeur": "adhère",
+          "ordre": 224,
+          "repondA": null,
+          "citationIds": [
+            "cit-john-stuart-mill-socrate-insatisfait-et-porc-satisfait-ch-910"
+          ]
+        },
+        {
+          "id": "pos-john-stuart-mill-hedonisme",
+          "ideeId": "hedonisme",
+          "these": "Utilitarisme qualitatif : il y a des plaisirs plus hauts que d'autres ; le bonheur n'est pas une somme brute. Liberté individuelle, expérimentation de soi, contre la tyrannie de la majorité.",
+          "maniere": "argument",
+          "manierePrecision": "Utilitarianism ; On Liberty ; t.5.",
+          "role": "continuateur",
+          "regardOnfray": "Onfray rattache Mill à la lignée hédoniste, plus raffinée que Bentham, déjà ouverte sur un socialisme libéral.",
+          "valeur": "adhère",
+          "ordre": 301,
+          "repondA": null,
+          "citationIds": []
+        }
+      ],
+      "citationIds": [
+        "cit-john-stuart-mill-socrate-insatisfait-et-porc-satisfait-ch-910"
+      ],
+      "naissance": {
+        "annee": 1806,
+        "precision": "jour",
+        "date": "1806-05-20",
+        "libelle": "20 mai 1806"
+      },
+      "mort": {
+        "annee": 1873,
+        "precision": "jour",
+        "date": "1873-05-08",
+        "libelle": "8 mai 1873"
+      },
+      "lieuNaissance": "Londres (Pentonville)",
+      "lieuMort": "Avignon",
+      "wikidataQid": "Q50020",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q50020",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/John_Stuart_Mill",
+      "source": "Wikidata+Wikipédia",
+      "dateConsultation": "2026-11-30"
     },
     {
       "id": "marx",
@@ -6929,6 +7298,14 @@
       "titre": "Stuart Mill, le romantique",
       "corpus": "Contre-Histoire",
       "ordre": 909,
+      "volume": 9,
+      "anneeEnregistrement": 2006
+    },
+    {
+      "id": "ch-910",
+      "titre": "Un hédonisme qualitatif",
+      "corpus": "Contre-Histoire",
+      "ordre": 910,
       "volume": 9,
       "anneeEnregistrement": 2006
     },

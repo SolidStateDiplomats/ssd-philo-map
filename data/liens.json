@@ -1,9 +1,37 @@
 {
   "schemaVersion": "1.1.0",
   "generatedFrom": "Export lecture seule des bases Philosophes, Idées, Positions, Citations, Liens d'influence, et catalogues de séances Contre-Histoire et Brève encyclopédie. Instantané schemaVersion 1.1.0, uniquement Statut = Validé, et seulement les fiches exploitables (refondues ou résumé non vide).",
-  "generatedAt": "2026-12-03T06:27:10+01:00",
+  "generatedAt": "2026-12-03T06:52:12+01:00",
   "fixture": false,
   "liens": [
+    {
+      "id": "lien-antiphon-freud-105",
+      "de": "antiphon",
+      "vers": "freud",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "autre"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "invente d'une certaine manière la psychanalyse",
+      "citation": "Antiphon invente d'une certaine manière la psychanalyse.",
+      "commentaire": "Hypothèse généalogique d'Onfray (logothérapie, usage thérapeutique du verbe). Il note que Freud ne cite pas Antiphon.",
+      "seanceContreHistoire": {
+        "id": "ch-105",
+        "titre": "Réparation faite aux sophistes",
+        "ordre": 105,
+        "volume": 1
+      },
+      "minutage": {
+        "debut": "2:44",
+        "fin": "2:47"
+      },
+      "secondes": {
+        "debut": 164.0
+      }
+    },
     {
       "id": "lien-augustin-descartes-1401",
       "de": "augustin",
@@ -126,6 +154,34 @@
       }
     },
     {
+      "id": "lien-diogene-de-sinope-platon-109",
+      "de": "diogene-de-sinope",
+      "vers": "platon",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "polémique"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "à quoi peut bien servir un philosophe qui a philosophé si si longtemps et qui n'a jamais gêné personne",
+      "citation": "Diogène dit très précisément de Platon à quoi peut bien servir un philosophe qui a philosophé si si longtemps et qui n'a jamais gêné personne.",
+      "commentaire": "Moquerie cynique de l'idéalisme platonicien (lanterne, idée d'homme).",
+      "seanceContreHistoire": {
+        "id": "ch-109",
+        "titre": "La jouissance cynique",
+        "ordre": 109,
+        "volume": 1
+      },
+      "minutage": {
+        "debut": "3:45",
+        "fin": "3:51"
+      },
+      "secondes": {
+        "debut": 225.0
+      }
+    },
+    {
       "id": "lien-epicure-jeremy-bentham-205",
       "de": "epicure",
       "vers": "jeremy-bentham",
@@ -139,6 +195,34 @@
       "marqueur": "s'enracine dans",
       "citation": "l'utilitarisme anglo-saxon, Stuart Mill, Bentham, etc., s'enracine dans la pensée d'Épicure",
       "commentaire": "Onfray cite Guyau (La morale d'Épicure et ses rapports avec les doctrines contemporaines), via Helvétius notamment.",
+      "seanceContreHistoire": {
+        "id": "ch-205",
+        "titre": "La philosophie du jardin",
+        "ordre": 205,
+        "volume": 2
+      },
+      "minutage": {
+        "debut": "53:53",
+        "fin": "54:00"
+      },
+      "secondes": {
+        "debut": 3233.373
+      }
+    },
+    {
+      "id": "lien-epicure-john-stuart-mill-205",
+      "de": "epicure",
+      "vers": "john-stuart-mill",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "enracinement"
+      ],
+      "confiance": "moyenne",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "s'enracine dans",
+      "citation": "l'utilitarisme anglo-saxon, Stuart Mill, Bentham, etc., s'enracine dans la pensée d'Épicure",
+      "commentaire": "Même phrase, Onfray cite Guyau.",
       "seanceContreHistoire": {
         "id": "ch-205",
         "titre": "La philosophie du jardin",
@@ -521,6 +605,34 @@
       }
     },
     {
+      "id": "lien-jeremy-bentham-john-stuart-mill-910",
+      "de": "jeremy-bentham",
+      "vers": "john-stuart-mill",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "disciple"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "disciple de Bentham / hédonisme qualitatif distinct",
+      "citation": "on a beaucoup dit que l'utilitarisme de Stuart Mill était l'utilitarisme de Bentham, que c'est un disciple de Bentham.",
+      "commentaire": "Séance 910. Onfray reconnaît la filiation (Bentham, « père fondateur ») tout en insistant sur un hédonisme qualitatif distinct de la mesure quantitative benthamienne. Les deux fiches sont Validé.",
+      "seanceContreHistoire": {
+        "id": "ch-910",
+        "titre": "Un hédonisme qualitatif",
+        "ordre": 910,
+        "volume": 9
+      },
+      "minutage": {
+        "debut": "0:23",
+        "fin": "0:28"
+      },
+      "secondes": {
+        "debut": 23.166
+      }
+    },
+    {
       "id": "lien-kant-schopenhauer-1110",
       "de": "kant",
       "vers": "schopenhauer",
@@ -799,6 +911,34 @@
       },
       "secondes": {
         "debut": 1557.327
+      }
+    },
+    {
+      "id": "lien-protagoras-democrite-105",
+      "de": "protagoras",
+      "vers": "democrite",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "disciple"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "Démocrite a rencontré Protagoras",
+      "citation": "Démocrite a rencontré Protagoras.",
+      "commentaire": "Onfray lit l'anecdote du portefaix (Diogène Laërce) comme filiation : Démocrite peut être le maître de Protagoras, transmission de la physique matérialiste.",
+      "seanceContreHistoire": {
+        "id": "ch-105",
+        "titre": "Réparation faite aux sophistes",
+        "ordre": 105,
+        "volume": 1
+      },
+      "minutage": {
+        "debut": "0:47",
+        "fin": "0:49"
+      },
+      "secondes": {
+        "debut": 47.0
       }
     },
     {
