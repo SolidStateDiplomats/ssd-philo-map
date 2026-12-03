@@ -12,7 +12,7 @@ test("les scènes publiées ne renvoient pas vers une fiche absente", () => {
   const gens = new Set(getCorpus().philosophes.map((person) => person.id));
   const idees = new Set(getCorpus().idees.map((idee) => idee.id));
   for (const scene of doc.scenes) {
-    assert.equal(scene.image.legende, "Illustration générée par IA");
+    assert.equal(scene.image.alt.length > 0, true);
     for (const id of scene.philosophesPhares) assert.ok(gens.has(id));
     for (const person of scene.autresPhilosophes) {
       assert.equal(person.cliquable, Boolean(person.id));

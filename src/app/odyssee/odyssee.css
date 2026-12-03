@@ -76,17 +76,6 @@
   transform: translate3d(calc(var(--px) * 12px + var(--scroll) * -10px), calc(var(--py) * 8px), 0);
 }
 .porte-entree .scene-stage { height: 38svh; min-height: 12rem; }
-.legende-ia {
-  position: absolute;
-  z-index: 2;
-  right: 0.7rem;
-  bottom: 0.7rem;
-  margin: 0;
-  padding: 0.2rem 0.5rem;
-  background: var(--fond);
-  color: var(--texte);
-  font-size: 0.82rem;
-}
 .scene-hero-copy { background: var(--fond); color: var(--texte); padding: 1rem 1.1rem 1.4rem; }
 .scene-hero-copy h1 { margin-bottom: 0.45rem; font-size: clamp(2.3rem, 8vw, 4.4rem); }
 .accroche { margin: 0; max-width: 40rem; font-size: 1.12rem; }

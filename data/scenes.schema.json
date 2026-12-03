@@ -209,12 +209,12 @@
         },
         "image": {
           "type": "object", "additionalProperties": false,
-          "required": ["statut", "prompt", "alt", "legende"],
+          "required": ["statut", "prompt", "alt"],
           "properties": {
             "statut": { "enum": ["genere", "a_generer"] },
             "prompt": { "type": "string", "minLength": 20 },
             "alt": { "type": "string", "minLength": 10 },
-            "legende": { "const": "Illustration générée par IA" },
+            "legende": { "type": "string", "description": "Ancienne légende, non affichée. Le champ est facultatif et n’est plus produit." },
             "large": { "$ref": "#/$defs/fichierImage" },
             "plans": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "$ref": "#/$defs/plan" } },
             "profondeur": { "$ref": "#/$defs/fichierImage" }

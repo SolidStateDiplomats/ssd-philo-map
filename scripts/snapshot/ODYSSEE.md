@@ -24,7 +24,7 @@ Les images optimisées vont dans `public/scenes/scene-NNN/` (WebP, moins de 300 
 
 ### Images
 
-Style : illustration peinte ou gravée, 16:9, aucun visage réaliste, aucun texte. La légende affichée est fixe : « Illustration générée par IA ».
+Style : illustration peinte ou gravée, 16:9, aucun visage réaliste, aucun texte dans l’image. Le site affiche le texte alternatif, sans légende sous l’image.
 
 - Trois plans (fond opaque, milieu et premier plan détourés) : `scripts/images/make_layers.py`. Le défilement les décale à des vitesses différentes.
 - Image unique et carte de profondeur : le même script avec `--profondeur-approx`. Le site s’en sert pour un léger décalage au curseur.

@@ -66,7 +66,7 @@ export interface Scene {
     statut: "genere" | "a_generer";
     prompt: string;
     alt: string;
-    legende: "Illustration générée par IA";
+    legende?: string;
     large?: FichierImage;
     plans?: PlanImage[];
     profondeur?: FichierImage;
