@@ -1,10 +1,237 @@
 {
   "schemaVersion": "1.1.0",
   "generatedFrom": "Export lecture seule des bases Philosophes, Idées, Positions, Citations, Liens d'influence, et catalogues de séances Contre-Histoire et Brève encyclopédie. Instantané schemaVersion 1.1.0, uniquement Statut = Validé, et seulement les fiches exploitables (refondues ou résumé non vide).",
-  "generatedAt": "2026-12-01T09:15:21+01:00",
+  "generatedAt": "2026-12-03T06:27:10+01:00",
   "fixture": false,
   "description": "Corpus des philosophes, idées, positions, citations et liens d'influence selon la lecture de Michel Onfray (Contre-histoire de la philosophie et Brève encyclopédie du monde). Une fiche Validé n'est publiée que si elle est refondue ou si son résumé est non vide. Dix fiches portent le drapeau refondu=true, avec période, région et positions imbriquées. Aucune URL d'espace de travail n'est publiée.",
   "philosophes": [
+    {
+      "id": "pythagore",
+      "nom": "Pythagore",
+      "nomNormalise": "Pythagore",
+      "variantes": [],
+      "ecole": [
+        "idéalisme"
+      ],
+      "statut": "Validé",
+      "confiance": "haute",
+      "roleCorpus": "cité récurrent",
+      "presenceCorpus": [
+        "Contre-Histoire"
+      ],
+      "resume": "Pythagore de Samos est, dans la contre-histoire, la matrice de l'idéalisme : la réalité réduite aux nombres, l'âme séparée du corps, la métempsycose. Né vers 580 avant notre ère à Samos, il fonde à Crotone une communauté et meurt vers 495 à Métaponte, en Italie du Sud. Onfray en fait la source de Platon, dont le Phédon n'aurait pas été écrit sans lui, et, par Platon, d'une part du christianisme. Contre ce corps coupé en deux, Démocrite affirme un corps un.",
+      "penseeSelonOnfray": "",
+      "jugements": "",
+      "citations": [],
+      "rolesParSeance": [],
+      "nFichesLiees": 5,
+      "refondu": false,
+      "periode": "Antiquité grecque",
+      "regionPrincipale": "Mer Égée et Grande-Grèce (monde grec)",
+      "paysPrincipal": "Samos (aujourd'hui Grèce) puis Crotone et Métaponte (Grande-Grèce ; aujourd'hui Italie)",
+      "residences": [
+        "Samos",
+        "Crotone",
+        "Métaponte"
+      ],
+      "volumeCH": "1, 2, 3, 4, 6",
+      "rangChronologique": -580,
+      "presentation": "Pythagore de Samos est, dans la contre-histoire, la matrice de l'idéalisme : la réalité réduite aux nombres, l'âme séparée du corps, la métempsycose. Né vers 580 avant notre ère à Samos, il fonde à Crotone une communauté et meurt vers 495 à Métaponte, en Italie du Sud. Onfray en fait la source de Platon, dont le Phédon n'aurait pas été écrit sans lui, et, par Platon, d'une part du christianisme. Contre ce corps coupé en deux, Démocrite affirme un corps un.",
+      "contexte": "Samos, île de la mer Égée, puis la Grande-Grèce : Crotone et Métaponte, aujourd'hui en Italie. Aucune séance titrée ; présence récurrente du volume 1 au volume 6, autour de Démocrite, Platon, Montaigne, Gassendi et l'invention de Jésus.",
+      "projetPhilosophique": "Selon Onfray : réduire le réel aux nombres et séparer l'âme immortelle du corps mortel, promise à la transmigration.",
+      "jugementOnfray": "Matrice critiquée : Onfray voit en Pythagore l'origine du dualisme recyclé par Platon puis par le christianisme, et le contre-modèle du corps matérialiste de Démocrite.",
+      "positions": [],
+      "citationIds": [],
+      "naissance": {
+        "annee": -580,
+        "precision": "année",
+        "libelle": "580 av. J.-C."
+      },
+      "mort": {
+        "annee": -495,
+        "precision": "année",
+        "libelle": "495 av. J.-C."
+      },
+      "lieuNaissance": "Samos",
+      "lieuMort": "Métaponte",
+      "wikidataQid": "Q10261",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q10261",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Pythagore",
+      "source": "Wikidata+Wikipédia",
+      "dateConsultation": "2026-11-30"
+    },
+    {
+      "id": "heraclite",
+      "nom": "Héraclite",
+      "nomNormalise": "Héraclite",
+      "variantes": [],
+      "ecole": [],
+      "statut": "Validé",
+      "confiance": "haute",
+      "roleCorpus": "cité ponctuel",
+      "presenceCorpus": [
+        "Contre-Histoire"
+      ],
+      "resume": "Héraclite d'Éphèse est, dans la contre-histoire, le contrepoint de Démocrite : l'Obscur qui pleure, face au philosophe qui rit. Né vers 535 avant notre ère à Éphèse, en Ionie, il y meurt vers 470. Onfray ne lui consacre aucune séance ; il le retient pour l'opposition, popularisée depuis la Renaissance par Montaigne et les peintres, entre le rire et les larmes. Il note aussi sa fortune chez Heidegger et dans l'historiographie marxiste, qui en fait l'inventeur de la dialectique.",
+      "penseeSelonOnfray": "",
+      "jugements": "",
+      "citations": [],
+      "rolesParSeance": [],
+      "nFichesLiees": 12,
+      "refondu": false,
+      "periode": "Antiquité grecque",
+      "regionPrincipale": "Ionie (monde grec)",
+      "paysPrincipal": "Éphèse (Ionie ; aujourd'hui Turquie)",
+      "residences": [
+        "Éphèse"
+      ],
+      "volumeCH": "1, 12, 19, 21",
+      "rangChronologique": -535,
+      "presentation": "Héraclite d'Éphèse est, dans la contre-histoire, le contrepoint de Démocrite : l'Obscur qui pleure, face au philosophe qui rit. Né vers 535 avant notre ère à Éphèse, en Ionie, il y meurt vers 470. Onfray ne lui consacre aucune séance ; il le retient pour l'opposition, popularisée depuis la Renaissance par Montaigne et les peintres, entre le rire et les larmes. Il note aussi sa fortune chez Heidegger et dans l'historiographie marxiste, qui en fait l'inventeur de la dialectique.",
+      "contexte": "Éphèse, cité grecque d'Ionie (aujourd'hui près de Selçuk, en Turquie). Le cours le croise surtout au volume 1, dans la séance sur le corps eudémoniste de Démocrite, et au volume 12 avec le rire de Démocrite, puis aux volumes 19 et 21.",
+      "projetPhilosophique": "Selon Onfray : une pensée obscure du devenir, sans éthique ni politique, que la tradition idéaliste et Heidegger ont élevée ; la philosophie qui pleure.",
+      "jugementOnfray": "Repoussoir : Onfray choisit la clarté et le rire de Démocrite contre l'obscurité héraclitéenne, dont les idéalistes et Heidegger ont eu besoin.",
+      "positions": [],
+      "citationIds": [],
+      "naissance": {
+        "annee": -535,
+        "precision": "année",
+        "libelle": "535 av. J.-C."
+      },
+      "mort": {
+        "annee": -470,
+        "precision": "décennie",
+        "libelle": "v. 470 av. J.-C."
+      },
+      "lieuNaissance": "Éphèse",
+      "lieuMort": "Éphèse",
+      "wikidataQid": "Q41155",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q41155",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Héraclite",
+      "source": "Wikidata+Wikipédia",
+      "dateConsultation": "2026-11-30"
+    },
+    {
+      "id": "parmenide",
+      "nom": "Parménide",
+      "nomNormalise": "Parménide",
+      "variantes": [],
+      "ecole": [],
+      "statut": "Validé",
+      "confiance": "haute",
+      "roleCorpus": "cité récurrent",
+      "presenceCorpus": [
+        "Contre-Histoire"
+      ],
+      "resume": "Parménide d'Élée est, dans la contre-histoire, le présocratique de l'être, presque sans éthique ni politique. Né vers 515 avant notre ère à Élée, en Grande-Grèce, mort vers 470, il donne son nom à l'école éléate et à un dialogue de Platon. Onfray souligne le déséquilibre de la tradition : à peine trois pour cent des fragments présocratiques, mais une bibliographie considérable, quand Démocrite, qui en pèse près de vingt, reste presque sans commentaires. Heidegger l'a soutenu, avec Héraclite.",
+      "penseeSelonOnfray": "",
+      "jugements": "",
+      "citations": [],
+      "rolesParSeance": [],
+      "nFichesLiees": 2,
+      "refondu": false,
+      "periode": "Antiquité grecque",
+      "regionPrincipale": "Grande-Grèce (monde grec)",
+      "paysPrincipal": "Élée (Grande-Grèce ; aujourd'hui Velia, Italie)",
+      "residences": [
+        "Élée"
+      ],
+      "volumeCH": "1, 2, 11, 12, 19, 21, 26",
+      "rangChronologique": -515,
+      "presentation": "Parménide d'Élée est, dans la contre-histoire, le présocratique de l'être, presque sans éthique ni politique. Né vers 515 avant notre ère à Élée, en Grande-Grèce, mort vers 470, il donne son nom à l'école éléate et à un dialogue de Platon. Onfray souligne le déséquilibre de la tradition : à peine trois pour cent des fragments présocratiques, mais une bibliographie considérable, quand Démocrite, qui en pèse près de vingt, reste presque sans commentaires. Heidegger l'a soutenu, avec Héraclite.",
+      "contexte": "Élée, cité grecque de Grande-Grèce (aujourd'hui Velia, en Campanie, Italie). Aucune séance titrée ; présences aux volumes 1 (portrait de Démocrite, sophisteries platoniciennes), 2, 11, 12, 19, 21 et 26.",
+      "projetPhilosophique": "Selon Onfray : penser l'être véritablement, sur le terrain de l'ontologie, sans considération éthique ni politique.",
+      "jugementOnfray": "Figure du camp ontologique, respectée par Platon et soutenue par Heidegger, contrastée à Démocrite ; Onfray ne la réhabilite pas, il en mesure le privilège historiographique.",
+      "positions": [],
+      "citationIds": [],
+      "naissance": {
+        "annee": -515,
+        "precision": "incertaine",
+        "libelle": "v. 515 av. J.-C. ?"
+      },
+      "mort": {
+        "annee": -470,
+        "precision": "incertaine",
+        "libelle": "v. 470 av. J.-C. ?"
+      },
+      "lieuNaissance": "Élée",
+      "wikidataQid": "Q125551",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q125551",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Parménide",
+      "source": "Wikidata+Wikipédia",
+      "dateConsultation": "2026-11-30"
+    },
+    {
+      "id": "leucippe",
+      "nom": "Leucippe",
+      "nomNormalise": "Leucippe",
+      "variantes": [],
+      "ecole": [
+        "atomisme"
+      ],
+      "statut": "Validé",
+      "confiance": "moyenne",
+      "roleCorpus": "sujet principal",
+      "presenceCorpus": [
+        "Contre-Histoire"
+      ],
+      "resume": "Leucippe est, dans la contre-histoire, le premier nom du matérialisme antique : des atomes, du vide et des mouvements, rien d'autre. Associé par la tradition à Milet et à Abdère, au Ve siècle avant notre ère, il passe pour le maître de Démocrite. Onfray lui consacre la deuxième séance du cours et tranche pour son existence, contre le doute antique attribué à Épicure. De cette physique naît, dit-il, une éthique de la joie. Il ouvre la lignée qui va de Démocrite à Épicure.",
+      "penseeSelonOnfray": "",
+      "jugements": "",
+      "citations": [],
+      "rolesParSeance": [],
+      "nFichesLiees": 4,
+      "refondu": false,
+      "periode": "Antiquité grecque",
+      "regionPrincipale": "Ionie et Thrace (monde grec)",
+      "paysPrincipal": "Milet (Ionie ; aujourd'hui Turquie) puis Abdère (Thrace ; aujourd'hui Avdira, Grèce)",
+      "residences": [
+        "Milet",
+        "Abdère"
+      ],
+      "volumeCH": "1, 2",
+      "rangChronologique": -500,
+      "presentation": "Leucippe est, dans la contre-histoire, le premier nom du matérialisme antique : des atomes, du vide et des mouvements, rien d'autre. Associé par la tradition à Milet et à Abdère, au Ve siècle avant notre ère, il passe pour le maître de Démocrite. Onfray lui consacre la deuxième séance du cours et tranche pour son existence, contre le doute antique attribué à Épicure. De cette physique naît, dit-il, une éthique de la joie. Il ouvre la lignée qui va de Démocrite à Épicure.",
+      "contexte": "Milet, en Ionie (aujourd'hui en Turquie), puis Abdère, en Thrace (aujourd'hui Avdira, en Grèce), selon la tradition. Le cours l'aborde au volume 1 à partir d'un fragment rapporté par Clément d'Alexandrie, et le retrouve au volume 2 avec Lucrèce. Œuvres perdues ; existence historique discutée dès l'Antiquité.",
+      "projetPhilosophique": "Réduire le réel aux atomes, au vide et au mouvement, et rendre possible une éthique de la joie sans arrière-monde.",
+      "jugementOnfray": "Onfray tranche pour l'existence de Leucippe et en fait le premier maillon abdéritain, tout en enregistrant le doute antique sur sa personne.",
+      "positions": [
+        {
+          "id": "pos-leucippe-joie",
+          "ideeId": "joie",
+          "these": "La « joie authentique » est, dans le fragment prêté à Leucippe, le but de l'âme, obtenue dans le rapport aux choses belles. Onfray y lit l'amorce d'une éthique de la joie : élire la joie, parente du plaisir, comme ligne de mire d'une vie réussie, dans un réel où l'existence se déroule sous les yeux des hommes et non sous ceux de la divinité.",
+          "maniere": "argument",
+          "manierePrecision": "Lecture du fragment de Clément d'Alexandrie / Lykos, avec prudence sur le vocabulaire (charis, hédoné, kalos kagathos).",
+          "role": "initiateur",
+          "regardOnfray": "Il reconnaît qu'on ne sait presque rien de cette joie ni des « choses belles », et que le jugement de Clément, cinq siècles plus tard, paraît platonicien. Il retient néanmoins la joie comme telos possible dès l'origine atomiste.",
+          "valeur": "nuance",
+          "ordre": 4,
+          "repondA": null,
+          "citationIds": []
+        },
+        {
+          "id": "pos-leucippe-immanence",
+          "ideeId": "immanence",
+          "these": "Chez Leucippe, il n'existe que des atomes, du vide et des mouvements. Cette seule formule ou bien congédie les dieux et les âmes éthérées, ou bien les ramène à des réalités immanentes, des simulacres parmi les simulacres. L'existence se déroule dès lors sous les yeux des hommes, non sous ceux d'une divinité séparée.",
+          "maniere": "argument",
+          "manierePrecision": "Conséquence de la physique : atomes, vide, mouvements — rien d'autre. Dieux et âmes, s'ils sont, n'échappent pas au réel tangible.",
+          "role": "initiateur",
+          "regardOnfray": "Cette option, simple et nette, arrime les hommes au réel immanent et prépare une éthique dont la ligne de mire est la joie, sous les yeux des hommes et non sous ceux de la divinité. C'est, dit-il, le congé donné aux mythes, aux fables et aux arrière-mondes.",
+          "valeur": "adhère",
+          "ordre": 5,
+          "repondA": null,
+          "citationIds": []
+        }
+      ],
+      "citationIds": [],
+      "lieuNaissance": "Milet",
+      "lieuMort": "Abdère",
+      "wikidataQid": "Q165589",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q165589",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Leucippe",
+      "source": "Wikidata+Wikipédia",
+      "dateConsultation": "2026-11-30"
+    },
     {
       "id": "democrite",
       "nom": "Démocrite",
@@ -358,6 +585,60 @@
       "wikipediaUrl": "https://fr.wikipedia.org/wiki/Démocrite",
       "source": "Wikidata+Wikipédia",
       "dateConsultation": "2026-12-01"
+    },
+    {
+      "id": "aristippe-de-cyrene",
+      "nom": "Aristippe de Cyrène",
+      "nomNormalise": "Aristippe de Cyrène",
+      "variantes": [],
+      "ecole": [
+        "hédonisme"
+      ],
+      "statut": "Validé",
+      "confiance": "haute",
+      "roleCorpus": "sujet principal",
+      "presenceCorpus": [
+        "Contre-Histoire"
+      ],
+      "resume": "Aristippe de Cyrène, disciple de Socrate et fondateur de l'école cyrénaïque, est dans la contre-histoire le philosophe du plaisir mesuré. Né vers 435 avant notre ère à Cyrène, en Afrique du Nord, il y meurt vers 355. Onfray le restaure contre vingt-cinq siècles d'oubli et de mauvaise réputation : non l'excès, mais une juste mesure, dont l'obsession est l'autonomie. Platon l'a passé sous silence dans ses dialogues, et le Philèbe règle ses comptes avec l'hédonisme.",
+      "penseeSelonOnfray": "",
+      "jugements": "",
+      "citations": [],
+      "rolesParSeance": [],
+      "nFichesLiees": 13,
+      "refondu": false,
+      "periode": "Antiquité grecque",
+      "regionPrincipale": "Cyrénaïque (monde grec, Afrique du Nord)",
+      "paysPrincipal": "Cyrène (Cyrénaïque ; aujourd'hui Libye)",
+      "residences": [
+        "Cyrène",
+        "Athènes"
+      ],
+      "volumeCH": "1, 2",
+      "rangChronologique": -435,
+      "presentation": "Aristippe de Cyrène, disciple de Socrate et fondateur de l'école cyrénaïque, est dans la contre-histoire le philosophe du plaisir mesuré. Né vers 435 avant notre ère à Cyrène, en Afrique du Nord, il y meurt vers 355. Onfray le restaure contre vingt-cinq siècles d'oubli et de mauvaise réputation : non l'excès, mais une juste mesure, dont l'obsession est l'autonomie. Platon l'a passé sous silence dans ses dialogues, et le Philèbe règle ses comptes avec l'hédonisme.",
+      "contexte": "Cyrène, cité grecque de Cyrénaïque (aujourd'hui Shahat, en Libye), avec un séjour à Athènes auprès de Socrate. Le volume 1 lui consacre deux séances, sur l'oubli des Cyrénaïques et sur les plaisirs mesurés ; il revient au volume 2 en regard d'Épicure.",
+      "projetPhilosophique": "Se fabriquer libre par un hédonisme du plaisir mesuré, à distance de l'extrême richesse comme de l'extrême pauvreté.",
+      "jugementOnfray": "Pilier injustement oublié de la contre-histoire hédoniste : Onfray le réhabilite comme philosophe de la mesure, non comme sophiste de la débauche.",
+      "positions": [],
+      "citationIds": [],
+      "naissance": {
+        "annee": -435,
+        "precision": "année",
+        "libelle": "435 av. J.-C."
+      },
+      "mort": {
+        "annee": -355,
+        "precision": "année",
+        "libelle": "355 av. J.-C."
+      },
+      "lieuNaissance": "Cyrène",
+      "lieuMort": "Cyrène",
+      "wikidataQid": "Q189506",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q189506",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Aristippe_de_Cyrène",
+      "source": "Wikidata+Wikipédia",
+      "dateConsultation": "2026-11-30"
     },
     {
       "id": "platon",
@@ -974,6 +1255,19 @@
           "ordre": 20,
           "repondA": null,
           "citationIds": []
+        },
+        {
+          "id": "pos-epicure-vie-philosophique",
+          "ideeId": "vie-philosophique",
+          "these": "La philosophie d'Épicure n'est pas seulement une doctrine : elle s'incarne dans une forme de vie, le Jardin qu'il achète au nord-ouest d'Athènes. Dans cette communauté, une pratique de la parole entre les membres installe l'éthique au quotidien — amitié, mesure des désirs, recherche de l'absence de trouble.",
+          "maniere": "expérience",
+          "manierePrecision": "Le Jardin comme lieu et forme de vie : école au nord-ouest d'Athènes, communauté, pratique de la parole entre amis.",
+          "role": "initiateur",
+          "regardOnfray": "Il voit dans le Jardin l'intégration possible de la leçon d'Antiphon (une pratique de la parole qui soigne) et le lieu où l'éthique épicurienne se vit, pas seulement s'énonce. C'est une pièce maîtresse de la vie philosophique hédoniste.",
+          "valeur": "adhère",
+          "ordre": 51,
+          "repondA": null,
+          "citationIds": []
         }
       ],
       "citationIds": [
@@ -1076,6 +1370,19 @@
             "cit-seneque-seneque-contre-epicure-ch-509",
             "cit-seneque-pas-un-integriste-ch-603"
           ]
+        },
+        {
+          "id": "pos-seneque-vie-philosophique",
+          "ideeId": "vie-philosophique",
+          "these": "Double vie : les écrits taillent dans le marbre un saint que l'homme n'était pas. Puissant, riche, précepteur de Néron, il commande parfois la mort ; ses Lettres à Lucilius auraient pu fonder une religion sans ciel. La pièce enfumée : quand quitter la vie.",
+          "maniere": "critique",
+          "manierePrecision": "Sagesse, intermède 4 et chapitre « Se suicider ».",
+          "role": "continuateur",
+          "regardOnfray": "Onfray refuse la hagiographie : il prend au sérieux l'exigence stoïcienne des textes, et la distorsion avec la vie. Nuance, non rejet de l'œuvre.",
+          "valeur": "nuance",
+          "ordre": 321,
+          "repondA": null,
+          "citationIds": []
         }
       ],
       "citationIds": [
@@ -1099,6 +1406,108 @@
       "wikipediaUrl": "https://fr.wikipedia.org/wiki/Sénèque",
       "source": "Wikidata+Wikipédia",
       "dateConsultation": "2026-12-01"
+    },
+    {
+      "id": "clement-d-alexandrie",
+      "nom": "Clément d'Alexandrie",
+      "nomNormalise": "Clément d'Alexandrie",
+      "variantes": [],
+      "ecole": [
+        "christianisme"
+      ],
+      "statut": "Validé",
+      "confiance": "haute",
+      "roleCorpus": "cité récurrent",
+      "presenceCorpus": [
+        "Contre-Histoire",
+        "Brève encyclopédie"
+      ],
+      "resume": "Clément d'Alexandrie, Père de l'Église grec, est dans la contre-histoire un témoin plus qu'un sujet : c'est par lui qu'un fragment prêté à Leucippe, la joie authentique comme but de l'âme, nous est parvenu. Né vers 143, sans doute à Athènes, actif à Alexandrie, mort vers 215 en Asie Mineure, il lit Platon comme tous les Pères. Onfray rappelle qu'un chrétien n'a guère de bienveillance pour un matérialiste, et que la transmission rend le fragment confus. Il reparaît à propos de la gnose et du christianisme naissant.",
+      "penseeSelonOnfray": "",
+      "jugements": "",
+      "citations": [],
+      "rolesParSeance": [],
+      "nFichesLiees": 1,
+      "refondu": false,
+      "periode": "Antiquité romaine",
+      "regionPrincipale": "Égypte romaine (Méditerranée orientale)",
+      "paysPrincipal": "Alexandrie (Égypte romaine ; aujourd'hui Égypte)",
+      "residences": [
+        "Athènes",
+        "Alexandrie",
+        "Asie Mineure"
+      ],
+      "volumeCH": "1, 3, 6",
+      "rangChronologique": 143,
+      "presentation": "Clément d'Alexandrie, Père de l'Église grec, est dans la contre-histoire un témoin plus qu'un sujet : c'est par lui qu'un fragment prêté à Leucippe, la joie authentique comme but de l'âme, nous est parvenu. Né vers 143, sans doute à Athènes, actif à Alexandrie, mort vers 215 en Asie Mineure, il lit Platon comme tous les Pères. Onfray rappelle qu'un chrétien n'a guère de bienveillance pour un matérialiste, et que la transmission rend le fragment confus. Il reparaît à propos de la gnose et du christianisme naissant.",
+      "contexte": "Athènes, puis Alexandrie d'Égypte, grand centre intellectuel de l'Empire romain, et enfin l'Asie Mineure. Le cours le rencontre au volume 1 dans la séance sur Leucippe, puis aux volumes 3 et 6 (christianisme naissant, gnose, Gassendi).",
+      "projetPhilosophique": "Concilier la foi chrétienne et la philosophie grecque, Platon en tête ; pour Onfray, le filtre chrétien à travers lequel une physique matérialiste nous parvient.",
+      "jugementOnfray": "Source hérésiologique et doxographique plus que penseur pour lui-même : Onfray s'en méfie comme d'un rapporteur peu bienveillant du matérialisme.",
+      "positions": [],
+      "citationIds": [],
+      "naissance": {
+        "annee": 143,
+        "precision": "incertaine",
+        "libelle": "v. 143 ?"
+      },
+      "mort": {
+        "annee": 215,
+        "precision": "incertaine",
+        "libelle": "v. 215 ?"
+      },
+      "lieuNaissance": "Athènes",
+      "wikidataQid": "Q188883",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q188883",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Clément_d'Alexandrie",
+      "source": "Wikidata+Wikipédia",
+      "dateConsultation": "2026-11-30"
+    },
+    {
+      "id": "diogene-laerce",
+      "nom": "Diogène Laërce",
+      "nomNormalise": "Diogène Laërce",
+      "variantes": [],
+      "ecole": [],
+      "statut": "Validé",
+      "confiance": "haute",
+      "roleCorpus": "cité récurrent",
+      "presenceCorpus": [
+        "Contre-Histoire"
+      ],
+      "resume": "Diogène Laërce, doxographe grec du IIIe siècle de notre ère, est la source majeure de la contre-histoire antique. Ses Vies, opinions et sentences des philosophes illustres conservent des milliers d'anecdotes, que la tradition dédaigne et qu'Onfray prend au sérieux comme archive de vies philosophiques. Presque tout ce que l'on sait des cyniques en procède, et son livre X structure le dossier d'Épicure. Onfray va jusqu'à le lire en regard des Évangiles.",
+      "penseeSelonOnfray": "",
+      "jugements": "",
+      "citations": [],
+      "rolesParSeance": [],
+      "nFichesLiees": 11,
+      "refondu": false,
+      "periode": "Antiquité romaine",
+      "regionPrincipale": "Monde grec (Empire romain)",
+      "paysPrincipal": "Empire romain (lieu de vie inconnu)",
+      "residences": null,
+      "volumeCH": "1, 2, 3, 6",
+      "rangChronologique": 180,
+      "presentation": "Diogène Laërce, doxographe grec du IIIe siècle de notre ère, est la source majeure de la contre-histoire antique. Ses Vies, opinions et sentences des philosophes illustres conservent des milliers d'anecdotes, que la tradition dédaigne et qu'Onfray prend au sérieux comme archive de vies philosophiques. Presque tout ce que l'on sait des cyniques en procède, et son livre X structure le dossier d'Épicure. Onfray va jusqu'à le lire en regard des Évangiles.",
+      "contexte": "Monde grec sous l'Empire romain, vers 180–240 ; lieux de vie inconnus. Le cours le cite constamment aux volumes 1 à 3 et 6, notamment pour Démocrite, les cyniques, l'invention de Jésus et Épicure.",
+      "projetPhilosophique": "Selon Onfray : conserver les vies, opinions et sentences des philosophes, et avec elles la philosophie comme manière de vivre.",
+      "jugementOnfray": "Lecteur reconnaissant : sans Laërce, l'archipel pré-chrétien serait illisible ; ce n'est pas un philosophe de système, mais le canal des vies et des sentences.",
+      "positions": [],
+      "citationIds": [],
+      "naissance": {
+        "annee": 180,
+        "precision": "décennie",
+        "libelle": "v. 180"
+      },
+      "mort": {
+        "annee": 240,
+        "precision": "décennie",
+        "libelle": "v. 240"
+      },
+      "wikidataQid": "Q59138",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q59138",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Diogène_Laërce",
+      "source": "Wikidata+Wikipédia",
+      "dateConsultation": "2026-11-30"
     },
     {
       "id": "augustin",
@@ -2107,6 +2516,32 @@
           "ordre": 38,
           "repondA": null,
           "citationIds": []
+        },
+        {
+          "id": "pos-nietzsche-joie",
+          "ideeId": "joie",
+          "these": "Apprendre à mieux s'éjouir. Le bonheur est le sentiment que la puissance croît. Vitalisme et hédonisme sont le recto et le verso d'une même feuille. Grand Oui, amor fati, volonté de jouissance : le plaisir naît du consentement au monde.",
+          "maniere": "argument",
+          "manierePrecision": "Crépuscule des idoles, Antéchrist : bonheur et puissance ; volonté de jouissance.",
+          "role": "continuateur",
+          "regardOnfray": "Onfray lit chez Nietzsche un hédonisme vitaliste, contre l'hédonisme trivial utilitariste, et une philosophie du Grand Oui où la joie est le signe de la vie ascendante.",
+          "valeur": "adhère",
+          "ordre": 243,
+          "repondA": null,
+          "citationIds": []
+        },
+        {
+          "id": "pos-nietzsche-vie-philosophique",
+          "ideeId": "vie-philosophique",
+          "these": "Moment épicurien : mener une vie philosophique, désir d'un Jardin d'Épicure, sagesse existentielle personnelle. Ni suivre, ni guider ; devenir l'ami de soi-même ; se créer un corps carré.",
+          "maniere": "expérience",
+          "manierePrecision": "Moment épicurien ; Jardin ; programme existentiel, vie esthétique.",
+          "role": "continuateur",
+          "regardOnfray": "Onfray insiste sur ce Nietzsche praticien, trop souvent réduit aux seuls concepts (volonté de puissance, éternel retour) : une vie sublime, un épicurisme nietzschéen.",
+          "valeur": "adhère",
+          "ordre": 244,
+          "repondA": null,
+          "citationIds": []
         }
       ],
       "citationIds": [
@@ -2313,6 +2748,74 @@
       "dateConsultation": "2026-12-01"
     },
     {
+      "id": "pierre-hadot",
+      "nom": "Pierre Hadot",
+      "nomNormalise": "Pierre Hadot",
+      "variantes": [],
+      "ecole": [],
+      "statut": "Validé",
+      "confiance": "haute",
+      "roleCorpus": "sujet principal",
+      "presenceCorpus": [
+        "Contre-Histoire"
+      ],
+      "resume": "Pierre Hadot, historien de la philosophie antique, ferme la contre-histoire. Né à Paris en 1922, mort à Orsay en 2010, il a rouvert la philosophie comme manière de vivre et comme pratique d'exercices spirituels. Onfray ne le présente pas comme un philosophe à proprement parler, mais comme celui qui rend possible la philosophie qui vient : non un retour à l'Antiquité, une inspiration post-chrétienne. Sa lecture a réveillé Foucault. Le cours le cite dès la première séance et lui consacre les deux dernières.",
+      "penseeSelonOnfray": "",
+      "jugements": "",
+      "citations": [],
+      "rolesParSeance": [],
+      "nFichesLiees": 11,
+      "refondu": false,
+      "periode": "XXe siècle",
+      "regionPrincipale": "Île-de-France (Europe occidentale)",
+      "paysPrincipal": "France",
+      "residences": [
+        "Paris",
+        "Orsay"
+      ],
+      "volumeCH": "1, 2, 11, 12, 26",
+      "rangChronologique": 1922,
+      "presentation": "Pierre Hadot, historien de la philosophie antique, ferme la contre-histoire. Né à Paris en 1922, mort à Orsay en 2010, il a rouvert la philosophie comme manière de vivre et comme pratique d'exercices spirituels. Onfray ne le présente pas comme un philosophe à proprement parler, mais comme celui qui rend possible la philosophie qui vient : non un retour à l'Antiquité, une inspiration post-chrétienne. Sa lecture a réveillé Foucault. Le cours le cite dès la première séance et lui consacre les deux dernières.",
+      "contexte": "France, XXe siècle : Paris, puis Orsay. Le volume 1 le convoque dès l'archéologie de la philosophie antique ; le volume 26 lui consacre l'arc de clôture. Foucault, lecteur des Exercices spirituels, sert de relais vers la philosophie existentielle d'aujourd'hui.",
+      "projetPhilosophique": "Rendre à la philosophie sa dimension de manière de vivre, par des exercices spirituels, en s'inspirant des Anciens sans y revenir.",
+      "jugementOnfray": "Jugement très élogieux, presque testamentaire : Hadot tourne une page du XXe siècle et ouvre une façon existentielle de philosopher ; c'est la figure choisie pour conclure la contre-histoire.",
+      "positions": [
+        {
+          "id": "pos-pierre-hadot-vie-philosophique",
+          "ideeId": "vie-philosophique",
+          "these": "La philosophie comme exercices spirituels et émotion existentielle, non comme production de néologismes. Elle tourne une page du XXe siècle : construire soi comme subjectivité. Le dernier Foucault y puise son chantier. Présent dans la conclusion écrite et clôturant le cours oral (vol. 26).",
+          "maniere": "expérience",
+          "manierePrecision": "Exercices spirituels et philosophie antique (1981) ; conclusion du t.12 ; séance orale 2612.",
+          "role": "initiateur",
+          "regardOnfray": "Onfray voit en Hadot, ni normalien ni agrégé, le plus philosophe de ceux qui passaient alors pour l'être : une révolution de velours, tortue contre les lièvres du jour. La fiche est conservée bien qu'il n'ait pas de chapitre dédié dans la TdM écrite.",
+          "valeur": "adhère",
+          "ordre": 289,
+          "repondA": null,
+          "citationIds": []
+        }
+      ],
+      "citationIds": [],
+      "naissance": {
+        "annee": 1922,
+        "precision": "jour",
+        "date": "1922-02-21",
+        "libelle": "21 février 1922"
+      },
+      "mort": {
+        "annee": 2010,
+        "precision": "jour",
+        "date": "2010-04-25",
+        "libelle": "25 avril 2010"
+      },
+      "lieuNaissance": "Paris",
+      "lieuMort": "Orsay",
+      "wikidataQid": "Q972152",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q972152",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Pierre_Hadot",
+      "source": "Wikidata+Wikipédia",
+      "dateConsultation": "2026-11-30"
+    },
+    {
       "id": "albert-camus",
       "nom": "Albert Camus",
       "nomNormalise": "Albert Camus",
@@ -2423,7 +2926,34 @@
       "contexte": null,
       "projetPhilosophique": null,
       "jugementOnfray": null,
-      "positions": [],
+      "positions": [
+        {
+          "id": "pos-albert-camus-joie",
+          "ideeId": "joie",
+          "these": "Joie de vivre : dans Noces, le bain méditerranéen est une expérience païenne, béatitude et jubilation d'être au monde, travaux pratiques du surhumain nietzschéen. Au sud, on aime la vie simple, la joie facile, le bonheur d'être au monde.",
+          "maniere": "expérience",
+          "manierePrecision": "Noces ; sections « Vivre selon Noces », « Une pensée païenne ».",
+          "role": "continuateur",
+          "regardOnfray": "Onfray lit Camus contre la légende d'un piètre philosophe : Noces change une vie. Cette joie est le cœur d'une pensée païenne, un nietzschéisme de gauche.",
+          "valeur": "adhère",
+          "ordre": 260,
+          "repondA": null,
+          "citationIds": []
+        },
+        {
+          "id": "pos-albert-camus-vie-philosophique",
+          "ideeId": "vie-philosophique",
+          "these": "Biographie des idées : un art de vivre méditerranéen (royaume du soleil, volonté de jouissance, expérience du communisme puis ontologie politique libertaire, anarcho-syndicalisme, utopie modeste) jusqu'à un art de vivre en temps de catastrophe. La postérité du soleil plutôt que celle de Saint-Germain-des-Prés.",
+          "maniere": "expérience",
+          "manierePrecision": "L'ordre libertaire. La vie philosophique d'Albert Camus.",
+          "role": "continuateur",
+          "regardOnfray": "L'ordre libertaire (2012) est le livre de cette vie philosophique. Onfray y défend Camus contre la légende sartrienne, sans effacer les zones d'ombre (guerre d'Algérie). Les positions déjà établies sur la Joie, l'Hédonisme, le Socialisme et le Nihilisme restent le socle ; celle-ci unifie le geste existentiel.",
+          "valeur": "adhère",
+          "ordre": 332,
+          "repondA": null,
+          "citationIds": []
+        }
+      ],
       "citationIds": [],
       "naissance": {
         "annee": 1913,
@@ -3099,7 +3629,21 @@
       "contexte": null,
       "projetPhilosophique": null,
       "jugementOnfray": null,
-      "positions": [],
+      "positions": [
+        {
+          "id": "pos-gilles-deleuze-immanence",
+          "ideeId": "immanence",
+          "these": "L'Anti-Œdipe (1972, avec Guattari) ouvre, avec Surveiller et punir, une mystique de gauche contemporaine : destruction en vue d'une reconstruction, philosophie du corps immanent, innocence du devenir. Aux côtés de Bataille et Foucault, pointe du nietzschéisme de gauche français.",
+          "maniere": "argument",
+          "manierePrecision": "Politique du rebelle ; L'Anti-Œdipe cité comme somme de 1972.",
+          "role": "continuateur",
+          "regardOnfray": "Politique du rebelle s'appuie sur cette rupture pour reconsidérer la pensée libertaire. Adhésion à la positivité désirée, pas à une canonisation d'école.",
+          "valeur": "adhère",
+          "ordre": 331,
+          "repondA": null,
+          "citationIds": []
+        }
+      ],
       "citationIds": [],
       "naissance": {
         "annee": 1925,
@@ -3952,7 +4496,21 @@
       "contexte": null,
       "projetPhilosophique": null,
       "jugementOnfray": null,
-      "positions": [],
+      "positions": [
+        {
+          "id": "pos-michel-foucault-immanence",
+          "ideeId": "immanence",
+          "these": "Avec Deleuze, figure du nietzschéisme de gauche : Surveiller et punir (1975) après L'Anti-Œdipe. Philosophie du corps immanent, innocence du devenir, attaque des institutions de reproduction sociale. Rupture épistémologique infligée à la pensée libertaire, qu'il faut reconsidérer hors des socles néo-chrétiens et néo-marxistes.",
+          "maniere": "argument",
+          "manierePrecision": "Politique du rebelle, notamment parties sur les principes et le pouvoir.",
+          "role": "continuateur",
+          "regardOnfray": "Dans Politique du rebelle (1997), Onfray adhère à cette lecture et refuse qu'on évince Foucault sous prétexte de contradictions sur la fin de l'humanisme. Le livre le prend comme ressource d'une politique du corps et des institutions, non comme une idole.",
+          "valeur": "adhère",
+          "ordre": 329,
+          "repondA": null,
+          "citationIds": []
+        }
+      ],
       "citationIds": [],
       "naissance": {
         "annee": 1926,
@@ -4147,7 +4705,21 @@
       "contexte": null,
       "projetPhilosophique": null,
       "jugementOnfray": null,
-      "positions": [],
+      "positions": [
+        {
+          "id": "pos-montaigne-vie-philosophique",
+          "ideeId": "vie-philosophique",
+          "these": "Les Essais sont un art de vivre : sagesse d'ici-bas, diététique des désirs, amitié, exercice de soi. Un christianisme épicurien qui installe une volupté honnête dans le temps immanent, sans quitter le cadre chrétien.",
+          "maniere": "expérience",
+          "manierePrecision": "Essais ; christianisme épicurien (t.2).",
+          "role": "continuateur",
+          "regardOnfray": "Onfray lit Montaigne comme relais moderne du Jardin : philosopher, c'est s'enseigner à bien vivre et à bien mourir, non à commenter un système.",
+          "valeur": "adhère",
+          "ordre": 290,
+          "repondA": null,
+          "citationIds": []
+        }
+      ],
       "citationIds": [],
       "naissance": {
         "annee": 1533,
@@ -4990,7 +5562,21 @@
       "contexte": null,
       "projetPhilosophique": null,
       "jugementOnfray": null,
-      "positions": [],
+      "positions": [
+        {
+          "id": "pos-schopenhauer-vie-philosophique",
+          "ideeId": "vie-philosophique",
+          "these": "Art d'être heureux : tri épicurien des désirs, bonheur négatif, eudémonisme philosophique contre l'hédonisme des philistins. Une vie philosophique de sagesse pratique, malgré l'ontologie noire.",
+          "maniere": "expérience",
+          "manierePrecision": "Aphorismes sur la sagesse dans la vie ; t.6.",
+          "role": "continuateur",
+          "regardOnfray": "C'est par cette sagesse, plus que par le pessimisme métaphysique, qu'Onfray relie Schopenhauer à la contre-histoire.",
+          "valeur": "adhère",
+          "ordre": 303,
+          "repondA": null,
+          "citationIds": []
+        }
+      ],
       "citationIds": [],
       "naissance": {
         "annee": 1788,
@@ -5436,7 +6022,34 @@
       "contexte": null,
       "projetPhilosophique": null,
       "jugementOnfray": null,
-      "positions": [],
+      "positions": [
+        {
+          "id": "pos-spinoza-joie",
+          "ideeId": "joie",
+          "these": "Chez Spinoza, tel qu'Onfray le lit, le Bon nomme l'augmentation de la puissance d'agir, la Joie ; le Mauvais, sa diminution, la Tristesse. Le bon, c'est l'utile. Trois affections primitives : le Désir, la Joie, la Tristesse. Il s'agit de refuser les passions tristes (honte, haine, remords, crainte de la mort) et d'augmenter sa perfection. Philosopher pour parvenir à la Joie et créer de la Béatitude : le souverain bien coïncide avec cette jubilation.",
+          "maniere": "argument",
+          "manierePrecision": "Le Bon est l'augmentation de la puissance d'agir, c'est-à-dire la Joie ; le Mauvais, la Tristesse. Philosopher pour parvenir à la joie et à la béatitude.",
+          "role": "continuateur",
+          "regardOnfray": "Il lit Spinoza comme un épicurien : le projet est eudémoniste, voire hédoniste. La maxime « Caute » répond au « Cache ta vie » d'Épicure. Comment mieux définir l'hédonisme de Spinoza, demande-t-il, que par le refus des passions tristes et l'augmentation de sa perfection : la Joie ?",
+          "valeur": "adhère",
+          "ordre": 206,
+          "repondA": null,
+          "citationIds": []
+        },
+        {
+          "id": "pos-spinoza-immanence",
+          "ideeId": "immanence",
+          "these": "Le Dieu de Spinoza, tel qu'Onfray le lit, n'a pas grand-chose à voir avec celui des juifs et des chrétiens. Il s'identifie à la Nature. La puissance qui produit la joie et la béatitude ne procède pas d'un magistère céleste, mais de l'immanence. Liberté et nécessité ne s'opposent pas : la liberté est consentement à la nécessité, autre nom de Dieu, de la Nature et de la Raison.",
+          "maniere": "argument",
+          "manierePrecision": "Le Dieu de Spinoza n'est pas celui des juifs et des chrétiens : il s'identifie à la Nature ; la puissance est immanente, non céleste.",
+          "role": "continuateur",
+          "regardOnfray": "Il voit dans cette métaphysique la systématisation de l'immanence, déjà annoncée chez Charron : identification de Dieu et de la Nature, liberté comme consentement à la nécessité. La pénitence, dès lors, n'est pas un châtiment d'en haut, mais l'ignorance de la joie et du bon usage de la raison.",
+          "valeur": "adhère",
+          "ordre": 207,
+          "repondA": null,
+          "citationIds": []
+        }
+      ],
       "citationIds": [],
       "naissance": {
         "annee": 1632,
@@ -6988,6 +7601,14 @@
       "titre": "Nihilisme et mort de l'homme",
       "corpus": "Contre-Histoire",
       "ordre": 2610,
+      "volume": 26,
+      "anneeEnregistrement": 2014
+    },
+    {
+      "id": "ch-2612",
+      "titre": "Hadot, une révolution de velours",
+      "corpus": "Contre-Histoire",
+      "ordre": 2612,
       "volume": 26,
       "anneeEnregistrement": 2014
     },

@@ -13,7 +13,7 @@ Entrées (dossier raw/, relatif à ce script) :
   - catalogues de séances : optionnellement fournis, sinon lus depuis
     /workspace/phi-chronos/data/inventory_conferences.json et inventory_encyclopedie.json
     et /workspace/phi-chronos/snapshot/raw/seances_*.json
-  - ancien philo.json (optionnel) pour reprendre résumé / rôles des fiches non refondues
+  - ancien philo.json (optionnel) pour reprendre résumé (si Présentation est vide) / rôles des fiches non refondues
 
 Usage :
   python3 generate_philo_snapshot.py
@@ -886,7 +886,10 @@ def build(out_dir: Path, raw_dir: Path) -> dict[str, Any]:
             if not roles and body:
                 log_note(f"{nom}: rôles par séance non repris d'un instantané antérieur (fiche refondue, section résumée)")
         else:
-            resume = (old or {}).get("resume") or ""
+            # Pour les fiches Validé, le champ Présentation (rédigé par Saga) prime
+            # sur le résumé repris d'un instantané antérieur. Rien n'est inventé :
+            # si les deux sont vides, la fiche reste non publiée.
+            resume = presentation or (old or {}).get("resume") or ""
             pensee = (old or {}).get("penseeSelonOnfray") or ""
             jugements = (old or {}).get("jugements") or ""
             citations_fiche = citations_from_old(old)

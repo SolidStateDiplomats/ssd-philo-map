@@ -3,10 +3,11 @@ import test from "node:test";
 import { getCorpus } from "./corpus";
 import { FIL_TOTAL, getScenes } from "./scenes";
 
-test("le pilote publie trois scènes, sans lien vers une fiche absente", () => {
+test("les scènes publiées ne renvoient pas vers une fiche absente", () => {
   const doc = getScenes();
   assert.equal(doc.schemaVersion, "1.2.0");
-  assert.equal(doc.scenes.length, 3);
+  assert.equal(doc.scenes.length, 4);
+  assert.ok(doc.scenes.some((scene) => scene.id === "scene-004" && scene.ordre === 4));
   assert.ok(doc.scenes.length < FIL_TOTAL);
   const gens = new Set(getCorpus().philosophes.map((person) => person.id));
   const idees = new Set(getCorpus().idees.map((idee) => idee.id));

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1.0",
   "generatedFrom": "Export lecture seule des bases Philosophes, Idées, Positions, Citations, Liens d'influence, et catalogues de séances Contre-Histoire et Brève encyclopédie. Instantané schemaVersion 1.1.0, uniquement Statut = Validé, et seulement les fiches exploitables (refondues ou résumé non vide).",
-  "generatedAt": "2026-12-01T09:15:21+01:00",
+  "generatedAt": "2026-12-03T06:27:10+01:00",
   "fixture": false,
   "liens": [
     {
@@ -31,6 +31,34 @@
       },
       "secondes": {
         "debut": 2177.0
+      }
+    },
+    {
+      "id": "lien-clement-d-alexandrie-platon-102",
+      "de": "clement-d-alexandrie",
+      "vers": "platon",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "autre"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "Clément d'Alexandrie est un lecteur, évidemment comme tous les pères de l'Église, de Platon",
+      "citation": "Clément d'Alexandrie est un lecteur, évidemment comme tous les pères de l'Église, de Platon.",
+      "commentaire": "Père de l'Église lu comme platonicien ; rapporteur peu bienveillant d'un fragment de Leucippe.",
+      "seanceContreHistoire": {
+        "id": "ch-102",
+        "titre": "Leucippe et la joie authentique",
+        "ordre": 102,
+        "volume": 1
+      },
+      "minutage": {
+        "debut": "45:30",
+        "fin": "45:34"
+      },
+      "secondes": {
+        "debut": 2730.0
       }
     },
     {
@@ -522,6 +550,20 @@
       }
     },
     {
+      "id": "lien-leucippe-democrite-historique",
+      "de": "leucippe",
+      "vers": "democrite",
+      "typologie": "Historique externe",
+      "sousType": [
+        "disciple"
+      ],
+      "confiance": "moyenne",
+      "statut": "Validé",
+      "sourceDuFait": "Wikidata",
+      "marqueur": "Wikidata P1066 (étudiant de) et P737 (influencé par)",
+      "commentaire": "Q41980 (Démocrite) a pour maître / influence Q165589 (Leucippe). Consulté le 30 nov. 2026. Non fondé sur la transcription. Leucippe reste mal documenté : confiance moyenne."
+    },
+    {
       "id": "lien-montaigne-la-mettrie-707",
       "de": "montaigne",
       "vers": "la-mettrie",
@@ -682,6 +724,27 @@
       }
     },
     {
+      "id": "lien-pierre-hadot-michel-foucault-2612",
+      "de": "pierre-hadot",
+      "vers": "michel-foucault",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "lecteur"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "réveillé de son sommeil dogmatique, après avoir lu Pierre Hadot",
+      "citation": "On a commencé à parler de Pierre Hadot simplement quand Michel Foucault a fait savoir qu'il s'était trouvé d'une certaine manière réveillé de son sommeil dogmatique, Michel Foucault, après avoir lu Pierre Hadot, et notamment un livre qui s'appelle Les Exercices spirituels.",
+      "commentaire": "Foucault lecteur de Hadot (Les Exercices spirituels). Minutage à aligner (vol. 26, JSON morceaux seulement).",
+      "seanceContreHistoire": {
+        "id": "ch-2612",
+        "titre": "Hadot, une révolution de velours",
+        "ordre": 2612,
+        "volume": 26
+      }
+    },
+    {
       "id": "lien-platon-democrite-104",
       "de": "platon",
       "vers": "democrite",
@@ -758,6 +821,34 @@
         "titre": "Un socialisme libertaire",
         "ordre": 2003,
         "volume": 20
+      }
+    },
+    {
+      "id": "lien-pythagore-platon-202",
+      "de": "pythagore",
+      "vers": "platon",
+      "typologie": "Onfray explicite",
+      "sousType": [
+        "procède de"
+      ],
+      "confiance": "haute",
+      "statut": "Validé",
+      "sourceDuFait": "fiche Onfray",
+      "marqueur": "le Phédon n'aurait jamais pu être écrit si Pythagore n'avait pas existé",
+      "citation": "Le Phédon […] n'aurait jamais pu être écrit si Pythagore n'avait pas existé",
+      "commentaire": "Onfray fait de Pythagore l'origine d'une grande partie de la pensée de Platon (dualisme, âme immortelle, métempsychose). Relais en 601 et 405.",
+      "seanceContreHistoire": {
+        "id": "ch-202",
+        "titre": "Une philosophie cochonne ？",
+        "ordre": 202,
+        "volume": 2
+      },
+      "minutage": {
+        "debut": "5:34",
+        "fin": "5:37"
+      },
+      "secondes": {
+        "debut": 334.0
       }
     },
     {

@@ -1,0 +1,42 @@
+{
+  "numero": 4,
+  "titre": "Démocrite et le corps eudémoniste",
+  "statut": "Publiée",
+  "volume_ch": 1,
+  "seance_titre": "Démocrite et le corps eudémoniste",
+  "philosophes_phares": [
+    "Démocrite",
+    "Pythagore",
+    "Héraclite"
+  ],
+  "autres_philosophes": [
+    "Leucippe",
+    "Platon",
+    "Descartes",
+    "Protagoras",
+    "Nietzsche",
+    "Michel Foucault",
+    "Jeremy Bentham",
+    "John Stuart Mill",
+    "Spinoza",
+    "Montaigne",
+    "Aristippe de Cyrène",
+    "Diogène de Sinope",
+    "Épicure"
+  ],
+  "idees": [
+    "Monisme",
+    "Dualisme",
+    "Corps",
+    "Matérialisme",
+    "Atomisme",
+    "Simulacres",
+    "Sensualisme",
+    "Utilitarisme",
+    "Eudémonisme",
+    "Hédonisme",
+    "Joie",
+    "Athéisme",
+    "Idéalisme"
+  ]
+}

@@ -38,3 +38,16 @@ Prompt directeur : Illustration stylisée peinte ou gravée, aucun visage réali
 
 - large : `scenes/scene-003/large.webp` — 
 - profondeur : `scenes/scene-003/profondeur.webp` (approximation par dégradé vertical et luminance (à remplacer par une carte de profondeur calculée))
+
+## scene-004 — Démocrite et le corps eudémoniste
+
+Ambiance : Abdère, en Thrace, à la fin du Ve siècle avant notre ère : une pièce simple ouverte sur un jardin, des herbes aromatiques, du pain, un bol de miel, l’air chargé d’odeurs. Une lumière chaude et claire, presque joyeuse, fait jouer des particules en suspension comme un damier mouvant. Au loin, une agora que l’on ne rejoint pas ; aucun visage de personne réelle, aucun anachronisme.
+
+Statut : genere
+
+Prompt directeur : Illustration stylisée peinte, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9. Huile vive : lumière chaude et claire d’Abdère, jardin d’herbes aromatiques, particules dorées en damier mouvant, agora lointaine ; seuil de pierre d’une pièce simple ; bol de miel, pain et sphère incandescente. Pourpre, or, vermillon, miel, vert de jardin.
+
+- large : `scenes/scene-004/large.webp` — 
+- plan fond : `scenes/scene-004/fond.webp` (transparent : False) — Ciel d’un après-midi de Thrace, lumière chaude et claire presque joyeuse, or et safran, verdure d’un jardin d’herbes aromatiques, au loin une agora de pierre que l’on ne rejoint pas, des particules dorées en suspension dans l’air comme un damier mouvant. Peinture à l’huile stylisée, pourpre des ombres, or incandescent, miel, vert de jardin. Illustration stylisée peinte, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9.
+- plan milieu : `scenes/scene-004/milieu.webp` (transparent : True) — Pièce simple antique ouverte sur un jardin : un seuil de pierre, un linteau, des herbes aromatiques au-delà, l’air traversé de particules lumineuses en damier mouvant or et pourpre, dans la moitié basse et le centre du cadre, sur un aplat uni magenta pur (#FF00FF), sans dégradé ni sol ni ciel, tout le vide reste magenta ; détourage par clé chromatique (scripts/images/make_layers.py). Illustration stylisée peinte, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9.
+- plan premierPlan : `scenes/scene-004/premier-plan.webp` (transparent : True) — Au bord inférieur : un bol de miel ambré, un pain rond, des tiges d’herbes aromatiques, une sphère lisse incandescente comme un atome de feu, reflets or et vermillon, sur un aplat uni magenta pur (#FF00FF), sans dégradé ni sol ni ciel, tout le vide reste magenta ; détourage par clé chromatique (scripts/images/make_layers.py). Illustration stylisée peinte, aucun visage réaliste de personnage réel, aucun texte, aucune lettre, aucune signature, format 16:9.

@@ -11,9 +11,14 @@ test("l'instantané publié n'est pas une fixture", () => {
   assert.equal(snapshot.fixture, false);
   assert.equal(snapshot.schemaVersion, "1.1.0");
   const published = selectPublished(snapshot, false, liens.liens as Lien[]);
-  assert.equal(published.philosophes.length, 34);
+  assert.equal(published.philosophes.length, 42);
   assert.equal(published.philosophes.filter((person) => person.refondu).length, 10);
-  assert.equal(published.liens.length, 34);
+  assert.equal(published.liens.length, 38);
+  for (const id of ["leucippe", "pierre-hadot", "clement-d-alexandrie", "heraclite", "pythagore", "diogene-laerce", "parmenide", "aristippe-de-cyrene"]) {
+    assert.ok(published.philosophes.some((person) => person.id === id));
+  }
+  assert.equal(published.liens.some((link) => link.de === "leucippe" && link.vers === "epicure"), false);
+  assert.ok(published.liens.some((link) => link.de === "leucippe" && link.vers === "democrite"));
   assert.ok(published.philosophes.every((person) => person.statut === "Validé"));
   const types = new Set(published.liens.map((link) => link.typologie));
   assert.equal(types.size, 3);

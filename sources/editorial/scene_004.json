@@ -1,0 +1,75 @@
+{
+  "derive": {
+    "epoque": false,
+    "region": false,
+    "ambiance": false,
+    "palette": true,
+    "image": true
+  },
+  "epoque": {
+    "libelle": "Antiquité grecque classique",
+    "anneeDebut": -460,
+    "anneeFin": -370
+  },
+  "region": {
+    "nom": "Thrace",
+    "pays": "Grèce",
+    "lieu": "Abdère",
+    "lat": 40.955,
+    "lon": 24.985
+  },
+  "ambiance": "Abdère, en Thrace, à la fin du Ve siècle avant notre ère : une pièce simple ouverte sur un jardin, des herbes aromatiques, du pain, un bol de miel, l’air chargé d’odeurs. Une lumière chaude et claire, presque joyeuse, fait jouer des particules en suspension comme un damier mouvant. Au loin, une agora que l’on ne rejoint pas ; aucun visage de personne réelle, aucun anachronisme.",
+  "palette": {
+    "mode": "sombre",
+    "fond": "#2B0B3A",
+    "fondSecondaire": "#3D1550",
+    "texte": "#FFE6A3",
+    "texteDiscret": "#E0C878",
+    "accent": "#FF5C39",
+    "accent2": "#2EC4B6",
+    "ciel": [
+      "#FF7A1A",
+      "#2B0B3A"
+    ]
+  },
+  "image": {
+    "statut": "genere",
+    "prompt": "Illustration stylisée peinte, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9. Huile vive : lumière chaude et claire d’Abdère, jardin d’herbes aromatiques, particules dorées en damier mouvant, agora lointaine ; seuil de pierre d’une pièce simple ; bol de miel, pain et sphère incandescente. Pourpre, or, vermillon, miel, vert de jardin.",
+    "alt": "Sous un ciel safran, un jardin d’herbes aromatiques de Thrace s’ouvre derrière un seuil de pierre ; des particules dorées dansent dans l’air, une agora reste au loin ; au premier plan, un bol de miel, un pain et une sphère incandescente.",
+    "large": {
+      "fichier": "scenes/scene-004/large.webp",
+      "largeur": 1600,
+      "hauteur": 900,
+      "methode": "composite des trois plans"
+    },
+    "plans": [
+      {
+        "role": "fond",
+        "fichier": "scenes/scene-004/fond.webp",
+        "largeur": 1600,
+        "hauteur": 900,
+        "transparent": false,
+        "vitesse": 0.1,
+        "prompt": "Ciel d’un après-midi de Thrace, lumière chaude et claire presque joyeuse, or et safran, verdure d’un jardin d’herbes aromatiques, au loin une agora de pierre que l’on ne rejoint pas, des particules dorées en suspension dans l’air comme un damier mouvant. Peinture à l’huile stylisée, pourpre des ombres, or incandescent, miel, vert de jardin. Illustration stylisée peinte, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
+      },
+      {
+        "role": "milieu",
+        "fichier": "scenes/scene-004/milieu.webp",
+        "largeur": 1600,
+        "hauteur": 900,
+        "transparent": true,
+        "vitesse": 0.45,
+        "prompt": "Pièce simple antique ouverte sur un jardin : un seuil de pierre, un linteau, des herbes aromatiques au-delà, l’air traversé de particules lumineuses en damier mouvant or et pourpre, dans la moitié basse et le centre du cadre, sur un aplat uni magenta pur (#FF00FF), sans dégradé ni sol ni ciel, tout le vide reste magenta ; détourage par clé chromatique (scripts/images/make_layers.py). Illustration stylisée peinte, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
+      },
+      {
+        "role": "premierPlan",
+        "fichier": "scenes/scene-004/premier-plan.webp",
+        "largeur": 1600,
+        "hauteur": 900,
+        "transparent": true,
+        "vitesse": 0.9,
+        "prompt": "Au bord inférieur : un bol de miel ambré, un pain rond, des tiges d’herbes aromatiques, une sphère lisse incandescente comme un atome de feu, reflets or et vermillon, sur un aplat uni magenta pur (#FF00FF), sans dégradé ni sol ni ciel, tout le vide reste magenta ; détourage par clé chromatique (scripts/images/make_layers.py). Illustration stylisée peinte, aucun visage réaliste de personnage réel, aucun texte, aucune lettre, aucune signature, format 16:9."
+      }
+    ]
+  }
+}
