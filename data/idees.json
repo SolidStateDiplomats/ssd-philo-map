@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1.0",
   "generatedFrom": "Export lecture seule des bases Philosophes, Idées, Positions, Citations, Liens d'influence, et catalogues de séances Contre-Histoire et Brève encyclopédie. Instantané schemaVersion 1.1.0, uniquement Statut = Validé, et seulement les fiches exploitables (refondues ou résumé non vide).",
-  "generatedAt": "2026-12-01T09:15:21+01:00",
+  "generatedAt": "2026-12-03T06:27:10+01:00",
   "fixture": false,
   "idees": [
     {
@@ -393,6 +393,40 @@
       ]
     },
     {
+      "id": "immanence",
+      "slug": "immanence",
+      "nom": "Immanence",
+      "definition": "L'immanence, dans la contre-histoire, nomme le refus des arrière-mondes : le divin, le vrai et le bien n'habitent pas un ciel séparé, mais le monde même. Onfray la suit chez les gnostiques et le Libre-Esprit, chez Amaury de Bène, dans le christianisme épicurien, chez Spinoza, puis chez les ultras des Lumières. Elle est l'envers du dualisme chrétien et platonicien.",
+      "domaines": [
+        "métaphysique",
+        "religion"
+      ],
+      "premiereApparition": -450,
+      "evolution": "Dès le tome 1, la physique de Leucippe arrime les hommes au réel immanent : dieux et âmes, s'ils sont, n'échappent pas à la matière. Le mur de Diogène d'Œnoanda, au IIe siècle, expose encore une philosophie radicalement immanente. L'idée est traitée en plein au tome 2 (gnoses, Libre-Esprit, Valla, Érasme, Montaigne), systématisée par Spinoza au tome 3, radicalisée par les matérialistes des Lumières (t.4), et encore mobilisée dans la résistance au nihilisme (t.12).",
+      "parentId": null,
+      "voisinesIds": [
+        "monisme",
+        "materialisme",
+        "atomisme"
+      ],
+      "opposeesIds": [
+        "dualisme",
+        "arriere-mondes"
+      ],
+      "positionIds": [
+        "pos-leucippe-immanence",
+        "pos-spinoza-immanence",
+        "pos-michel-foucault-immanence",
+        "pos-gilles-deleuze-immanence"
+      ],
+      "philosopheIds": [
+        "leucippe",
+        "spinoza",
+        "michel-foucault",
+        "gilles-deleuze"
+      ]
+    },
+    {
       "id": "inconscient",
       "slug": "inconscient",
       "nom": "Inconscient",
@@ -438,6 +472,39 @@
       ],
       "philosopheIds": [
         "epicure"
+      ]
+    },
+    {
+      "id": "joie",
+      "slug": "joie",
+      "nom": "Joie",
+      "definition": "La joie, chez Onfray, n'est pas une humeur : c'est l'augmentation de la puissance d'agir, ce qui « conduit à la joie » chez Spinoza, la « jouissance suprême » de Guyau, l'injonction nietzschéenne d'apprendre à mieux s'éjouir, la « joie de vivre » de Camus, l'« affirmation joyeuse » de Dufrenne et les « actes de la joie » de Misrahi. Elle est la réplique éthique au nihilisme et à l'idéal ascétique.",
+      "domaines": [
+        "éthique"
+      ],
+      "premiereApparition": -450,
+      "evolution": "Dès le tome 1, Onfray joue la carte de la « joie authentique » de Leucippe (fragment rapporté par Clément d'Alexandrie via Lykos) comme ligne de mire d'une éthique immanente, parente du plaisir (séance 102). Formulée ensuite comme critère éthique chez Spinoza (t.3), relancée par Guyau et Nietzsche (t.7), opposée au nihilisme européen chez Camus (t.9), puis placée au centre de la résistance au nihilisme chez Dufrenne et Misrahi (t.12).",
+      "parentId": null,
+      "voisinesIds": [
+        "eudemonisme",
+        "hedonisme",
+        "vitalisme",
+        "vie-philosophique"
+      ],
+      "opposeesIds": [
+        "ideal-ascetique"
+      ],
+      "positionIds": [
+        "pos-leucippe-joie",
+        "pos-spinoza-joie",
+        "pos-nietzsche-joie",
+        "pos-albert-camus-joie"
+      ],
+      "philosopheIds": [
+        "leucippe",
+        "spinoza",
+        "nietzsche",
+        "albert-camus"
       ]
     },
     {
@@ -714,6 +781,43 @@
         "epicure",
         "helvetius",
         "nietzsche"
+      ]
+    },
+    {
+      "id": "vie-philosophique",
+      "slug": "vie-philosophique",
+      "nom": "Vie philosophique",
+      "definition": "Pour Onfray, la philosophie n'est pas d'abord un système à commenter mais un art de vivre : une existence travaillée par des exercices, une communauté, une diététique des désirs. Le Jardin épicurien, les essais de Montaigne, la « vie sublime » de Guyau et Nietzsche, puis la conclusion du tome 12, relancent cette exigence. Pierre Hadot, surtout dans le dernier séminaire oral, en donne une formulation contemporaine, sans constituer un tome écrit à lui seul.",
+      "domaines": [
+        "éthique"
+      ],
+      "premiereApparition": -400,
+      "evolution": "Tome 1 : vade-mecum d'Hipparque (« la vie la plus plaisante ») ; le Jardin d'Épicure comme forme de vie et pratique de la parole (séances 112 et 205) ; la Villa des Papyrus de Philodème comme jardin campanien ; le mur public de Diogène d'Œnoanda comme manière d'enseigner et de pratiquer au quotidien. Reprise dans le christianisme épicurien et chez Montaigne (t.2), reformulée comme vie sublime au t.7, placée au centre de la conclusion du t.12, avec un relais oral chez Hadot (vol. 26).",
+      "parentId": null,
+      "voisinesIds": [
+        "jardin",
+        "eudemonisme",
+        "vitalisme",
+        "joie"
+      ],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-epicure-vie-philosophique",
+        "pos-nietzsche-vie-philosophique",
+        "pos-pierre-hadot-vie-philosophique",
+        "pos-montaigne-vie-philosophique",
+        "pos-schopenhauer-vie-philosophique",
+        "pos-seneque-vie-philosophique",
+        "pos-albert-camus-vie-philosophique"
+      ],
+      "philosopheIds": [
+        "epicure",
+        "nietzsche",
+        "pierre-hadot",
+        "montaigne",
+        "schopenhauer",
+        "seneque",
+        "albert-camus"
       ]
     },
     {
