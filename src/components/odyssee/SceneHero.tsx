@@ -92,7 +92,6 @@ export function SceneHero({ scene, children }: { scene: Scene; children?: ReactN
         ) : (
           <img className="plan-fixe" src={srcPublic(large.fichier)} width={large.largeur} height={large.hauteur} alt={scene.image.alt} fetchPriority="high" />
         )}
-        <p className="legende-ia">{scene.image.legende}</p>
       </div>
       <div className="scene-hero-copy">
         <p className="eyebrow">Scène {scene.numero}</p>

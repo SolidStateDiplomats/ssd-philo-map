@@ -706,8 +706,7 @@
             "vitesse": 0.9,
             "prompt": "Au bord inférieur : grandes jarres d'argile de Nag Hammadi, rouleaux de papyrus carbonisés, pinceau d'archéologue et petite lanterne à lueur orange, silhouettes de suie à reflets sépia, sur un aplat uni magenta pur (#FF00FF), sans dégradé ni sol ni ciel, tout le vide reste magenta ; détourage par clé chromatique (scripts/images/make_layers.py). Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
           }
-        ],
-        "legende": "Illustration générée par IA"
+        ]
       },
       "derive": {
         "epoque": true,
@@ -1473,8 +1472,7 @@
             "vitesse": 0.9,
             "prompt": "Premier plan : rameau d'olivier feuillu entrant par le coin haut gauche, amphore d'argile et tablette de cire avec stylet dans le coin bas droit, silhouettes bleu marine et sarcelle à reflets or, sur un aplat uni magenta pur (#FF00FF), sans dégradé ni sol ni ciel, tout le vide reste magenta ; détourage par clé chromatique (scripts/images/make_layers.py). Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
           }
-        ],
-        "legende": "Illustration générée par IA"
+        ]
       },
       "derive": {
         "epoque": true,
@@ -2232,8 +2230,7 @@
           "largeur": 800,
           "hauteur": 450,
           "methode": "approximation par dégradé vertical et luminance (à remplacer par une carte de profondeur calculée)"
-        },
-        "legende": "Illustration générée par IA"
+        }
       },
       "derive": {
         "epoque": true,
@@ -3105,8 +3102,7 @@
             "vitesse": 0.9,
             "prompt": "Au bord inférieur : un bol de miel ambré, un pain rond, des tiges d’herbes aromatiques, une sphère lisse incandescente comme un atome de feu, reflets or et vermillon, sur un aplat uni magenta pur (#FF00FF), sans dégradé ni sol ni ciel, tout le vide reste magenta ; détourage par clé chromatique (scripts/images/make_layers.py). Illustration stylisée peinte, aucun visage réaliste de personnage réel, aucun texte, aucune lettre, aucune signature, format 16:9."
           }
-        ],
-        "legende": "Illustration générée par IA"
+        ]
       },
       "derive": {
         "epoque": false,

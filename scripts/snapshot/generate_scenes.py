@@ -29,7 +29,6 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[2]
 SCHEMA_VERSION = "1.2.0"
-LEGENDE = "Illustration générée par IA"
 PARIS = timezone(timedelta(hours=1))  # Europe/Paris, hiver (UTC+1)
 
 
@@ -291,7 +290,7 @@ def build_scene(meta: dict, body: str, ed: dict, ref: Ref, ordre_default: int) -
         idees.append({"libelle": ref.idee_ids[iid]["nom"] if iid else n, "id": iid, "cliquable": iid is not None})
     seance = ref.seance(meta.get("volume_ch"), meta.get("seance_titre") or meta["titre"])
     img = dict(ed["image"])
-    img["legende"] = LEGENDE
+    img.pop("legende", None)
     pal = dict(ed["palette"])
     pal["contrastes"] = {
         "texteSurFond": contraste(pal["texte"], pal["fond"]),
