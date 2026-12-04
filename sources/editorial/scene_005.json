@@ -1,0 +1,75 @@
+{
+  "derive": {
+    "epoque": false,
+    "region": false,
+    "ambiance": false,
+    "palette": true,
+    "image": true
+  },
+  "epoque": {
+    "libelle": "Antiquité grecque classique",
+    "anneeDebut": -450,
+    "anneeFin": -399
+  },
+  "region": {
+    "nom": "Attique",
+    "pays": "Grèce",
+    "lieu": "Athènes (agora)",
+    "lat": 37.9755,
+    "lon": 23.7222
+  },
+  "ambiance": "Athènes, dans la seconde moitié du Ve siècle avant notre ère : une agora en plein soleil, des portiques de pierre claire, une foule mêlée d’artisans, de marins et de jeunes gens assemblés autour d’un orateur itinérant en manteau de voyage. Au loin, sur une hauteur, les murs fermés d’un jardin d’école restent dans l’ombre ; au premier plan, une bourse de cuir, des tablettes de cire et un bâton de marche posés sur une marche de pierre. Lumière franche de midi, poussière dorée ; aucun visage de personne réelle, aucun anachronisme.",
+  "palette": {
+    "mode": "sombre",
+    "fond": "#05302B",
+    "fondSecondaire": "#0A443C",
+    "texte": "#FFF3D9",
+    "texteDiscret": "#BFE6D8",
+    "accent": "#FF6F59",
+    "accent2": "#FFD23F",
+    "ciel": [
+      "#1FB5A8",
+      "#05302B"
+    ]
+  },
+  "image": {
+    "statut": "genere",
+    "prompt": "Illustration stylisée peinte, aucun visage réaliste de personnage réel (silhouettes, dos), aucun texte, aucune lettre, aucune signature, format 16:9. Lumière franche de midi sur l’agora d’Athènes : portiques de pierre claire, poussière dorée, turquoise et émeraude ; foule de dos autour d’un orateur itinérant ; au loin, murs d’un jardin d’école dans l’ombre ; bourse de cuir, tablettes de cire et bâton de marche sur une marche de pierre.",
+    "alt": "Sous un ciel de plein midi, l’agora d’Athènes et ses portiques de pierre claire baignent dans une poussière dorée ; une foule vue de dos entoure un orateur itinérant en manteau, tandis qu’au loin les murs d’un jardin d’école restent dans l’ombre ; au premier plan, une bourse de cuir, des tablettes de cire et un bâton de marche reposent sur une marche de pierre.",
+    "large": {
+      "fichier": "scenes/scene-005/large.webp",
+      "largeur": 1600,
+      "hauteur": 900,
+      "methode": "composite des trois plans"
+    },
+    "plans": [
+      {
+        "role": "fond",
+        "fichier": "scenes/scene-005/fond.webp",
+        "largeur": 1600,
+        "hauteur": 900,
+        "transparent": false,
+        "vitesse": 0.1,
+        "prompt": "Ciel de plein midi sur l’agora d’Athènes, portiques de pierre claire, poussière dorée en suspension, turquoise et émeraude, au loin les murs d’un jardin d’école restés dans l’ombre. Illustration stylisée peinte, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
+      },
+      {
+        "role": "milieu",
+        "fichier": "scenes/scene-005/milieu.webp",
+        "largeur": 1600,
+        "hauteur": 900,
+        "transparent": true,
+        "vitesse": 0.45,
+        "prompt": "Foule en silhouettes de dos autour d’un orateur itinérant en manteau de voyage, portiques légers de pierre claire, sur un aplat uni magenta pur (#FF00FF), sans dégradé ni sol ni ciel, tout le vide reste magenta ; détourage par clé chromatique (scripts/images/make_layers.py). Illustration stylisée peinte, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
+      },
+      {
+        "role": "premierPlan",
+        "fichier": "scenes/scene-005/premier-plan.webp",
+        "largeur": 1600,
+        "hauteur": 900,
+        "transparent": true,
+        "vitesse": 0.9,
+        "prompt": "Au bord inférieur : une bourse de cuir, des tablettes de cire et un bâton de marche posés sur une marche de pierre, sur un aplat uni magenta pur (#FF00FF), sans dégradé ni sol ni ciel, tout le vide reste magenta ; détourage par clé chromatique (scripts/images/make_layers.py). Illustration stylisée peinte, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
+      }
+    ]
+  }
+}

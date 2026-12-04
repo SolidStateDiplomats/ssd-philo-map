@@ -6,8 +6,11 @@ import { FIL_TOTAL, getScenes } from "./scenes";
 test("les scènes publiées ne renvoient pas vers une fiche absente", () => {
   const doc = getScenes();
   assert.equal(doc.schemaVersion, "1.2.0");
-  assert.equal(doc.scenes.length, 4);
+  assert.equal(doc.scenes.length, 5);
   assert.ok(doc.scenes.some((scene) => scene.id === "scene-004" && scene.ordre === 4));
+  const scene5 = doc.scenes.find((scene) => scene.id === "scene-005");
+  assert.ok(scene5 && scene5.ordre === 5);
+  assert.deepEqual(scene5.philosophesPhares, ["protagoras", "platon", "antiphon"]);
   assert.ok(doc.scenes.length < FIL_TOTAL);
   const gens = new Set(getCorpus().philosophes.map((person) => person.id));
   const idees = new Set(getCorpus().idees.map((idee) => idee.id));

@@ -1,0 +1,37 @@
+{
+  "numero": 5,
+  "titre": "Réparation faite aux sophistes",
+  "statut": "Publiée",
+  "volume_ch": 1,
+  "seance_titre": "Réparation faite aux sophistes",
+  "philosophes_phares": [
+    "Protagoras",
+    "Platon",
+    "Antiphon"
+  ],
+  "autres_philosophes": [
+    "Démocrite",
+    "Socrate",
+    "Leucippe",
+    "Aristote",
+    "Épicure",
+    "Épictète",
+    "Aristippe de Cyrène",
+    "Schopenhauer",
+    "Freud",
+    "Prodicos de Céos"
+  ],
+  "idees": [
+    "Sensualisme",
+    "Matérialisme",
+    "Idéalisme",
+    "Arrière-mondes",
+    "Immanence",
+    "Idéal ascétique",
+    "Hédonisme",
+    "Vie philosophique",
+    "Déterminisme",
+    "Inconscient",
+    "Parole thérapeutique"
+  ]
+}
