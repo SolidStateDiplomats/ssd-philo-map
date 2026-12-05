@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1.0",
   "generatedFrom": "Export lecture seule des bases Philosophes, Idées, Positions, Citations, Liens d'influence, et catalogues de séances Contre-Histoire et Brève encyclopédie. Instantané schemaVersion 1.1.0, uniquement Statut = Validé, et seulement les fiches exploitables (refondues ou résumé non vide).",
-  "generatedAt": "2026-12-03T06:52:12+01:00",
+  "generatedAt": "2026-12-05T05:46:02+01:00",
   "fixture": false,
   "idees": [
     {
@@ -247,10 +247,12 @@
       ],
       "opposeesIds": [],
       "positionIds": [
-        "pos-democrite-eudemonisme"
+        "pos-democrite-eudemonisme",
+        "pos-schopenhauer-eudemonisme"
       ],
       "philosopheIds": [
-        "democrite"
+        "democrite",
+        "schopenhauer"
       ]
     },
     {
@@ -305,7 +307,8 @@
         "pos-epicure-hedonisme",
         "pos-la-mettrie-hedonisme",
         "pos-john-stuart-mill-hedonisme",
-        "pos-diogene-de-sinope-hedonisme"
+        "pos-diogene-de-sinope-hedonisme",
+        "pos-prodicos-de-ceos-hedonisme"
       ],
       "philosopheIds": [
         "nietzsche",
@@ -315,7 +318,8 @@
         "epicure",
         "la-mettrie",
         "john-stuart-mill",
-        "diogene-de-sinope"
+        "diogene-de-sinope",
+        "prodicos-de-ceos"
       ]
     },
     {
@@ -388,12 +392,14 @@
       "positionIds": [
         "pos-platon-idealisme",
         "pos-marx-idealisme",
-        "pos-augustin-idealisme"
+        "pos-augustin-idealisme",
+        "pos-schopenhauer-idealisme"
       ],
       "philosopheIds": [
         "platon",
         "marx",
-        "augustin"
+        "augustin",
+        "schopenhauer"
       ]
     },
     {
@@ -646,6 +652,33 @@
       ]
     },
     {
+      "id": "parole-therapeutique",
+      "slug": "parole-therapeutique",
+      "nom": "Parole thérapeutique",
+      "definition": "Onfray désigne ainsi, dès Antiphon, l'usage du verbe comme remède : une sophistique qui soigne par la parole, contre l'image platonicienne du sophiste imposteur. Cette veine traverse ensuite l'histoire jusqu'à la psychanalyse, où Onfray oppose une parole concrète, attentive aux conditions d'existence, au verrouillage doctrinal du divan freudien.",
+      "domaines": [
+        "langage",
+        "éthique",
+        "psychologie"
+      ],
+      "premiereApparition": -430,
+      "evolution": "Tome 1 : Antiphon d'Athènes ouvre à Corinthe une thérapie verbale pour supprimer la souffrance (traité perdu L'Art d'échapper à l'affliction, fragment du pseudo-Plutarque). La parole et l'âme sont matérielles ; les rêves y ont un rôle cardinal, dans une onirocritique rationnelle (séance 106 et epub, chap. « L'invention de la psychanalyse »). Onfray entrevoit aussi une pratique de la parole dans le Jardin d'Épicure. Plus tard, le débat sur le divan et la psychanalyse non-freudienne (t.8, vols oraux 15-18).",
+      "parentId": null,
+      "voisinesIds": [
+        "inconscient",
+        "corps",
+        "vie-philosophique",
+        "simulacres"
+      ],
+      "opposeesIds": [],
+      "positionIds": [
+        "pos-antiphon-parole-therapeutique"
+      ],
+      "philosopheIds": [
+        "antiphon"
+      ]
+    },
+    {
       "id": "physiologie-de-la-philosophie",
       "slug": "physiologie-de-la-philosophie",
       "nom": "Physiologie de la philosophie",
@@ -806,7 +839,8 @@
         "jardin",
         "eudemonisme",
         "vitalisme",
-        "joie"
+        "joie",
+        "parole-therapeutique"
       ],
       "opposeesIds": [],
       "positionIds": [
@@ -816,6 +850,7 @@
         "pos-montaigne-vie-philosophique",
         "pos-schopenhauer-vie-philosophique",
         "pos-seneque-vie-philosophique",
+        "pos-epictete-vie-philosophique",
         "pos-albert-camus-vie-philosophique"
       ],
       "philosopheIds": [
@@ -825,6 +860,7 @@
         "montaigne",
         "schopenhauer",
         "seneque",
+        "epictete",
         "albert-camus"
       ]
     },
