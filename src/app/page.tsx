@@ -1,6 +1,6 @@
 import { EntreeVoyage } from "@/components/odyssee/EntreeVoyage";
 import { SceneHero } from "@/components/odyssee/SceneHero";
-import { paletteVars, scenesPubliees, voixDe } from "@/lib/scenes";
+import { paletteVars, scenePourPage, scenesPubliees, voixDe } from "@/lib/scenes";
 import type { Metadata } from "next";
 import "./odyssee/odyssee.css";
 
@@ -22,7 +22,7 @@ export default function HomePage() {
 
   return (
     <article className="odyssee porte-entree" data-voix={voixDe(premiere.ordre)} data-mode={premiere.palette.mode} style={paletteVars(premiere)}>
-      <SceneHero scene={premiere}>
+      <SceneHero scene={scenePourPage(premiere)}>
         <p className="entree-note">Ce site présente la lecture de Michel Onfray, pas une histoire neutre.</p>
         <EntreeVoyage premiereId={premiere.id} />
       </SceneHero>

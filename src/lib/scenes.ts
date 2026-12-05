@@ -100,6 +100,13 @@ export function findScene(id: string): Scene | undefined {
   return getScenes().scenes.find((scene) => scene.id === id);
 }
 
+/** N’envoie pas au navigateur une légende qui ne doit pas être affichée. */
+export function scenePourPage(scene: Scene): Scene {
+  const image = { ...scene.image };
+  delete image.legende;
+  return { ...scene, image };
+}
+
 export function scenesPubliees(): Scene[] {
   return [...getScenes().scenes].sort((a, b) => a.ordre - b.ordre || a.numero - b.numero);
 }

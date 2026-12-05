@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.2.0",
   "generatedFrom": "Fiches découvertes (Publiée) + éditorial Phi-Chronos ; références : Export lecture seule des bases Philosophes, Idées, Positions, Citations, Liens d'influence, et catalogues de séances Contre-Histoire et Brève encyclopédie. Instantané schemaVersion 1.1.0, uniquement Statut = Validé, et seulement les fiches exploitables (refondues ou résumé non vide).",
-  "generatedAt": "2026-12-04T05:54:22+01:00",
+  "generatedAt": "2026-12-05T05:47:06+01:00",
   "fixture": false,
   "scenes": [
     {
@@ -708,7 +708,8 @@
             "vitesse": 0.9,
             "prompt": "Au bord inférieur : grandes jarres d'argile de Nag Hammadi, rouleaux de papyrus carbonisés, pinceau d'archéologue et petite lanterne à lueur orange, silhouettes de suie à reflets sépia, sur un aplat uni magenta pur (#FF00FF), sans dégradé ni sol ni ciel, tout le vide reste magenta ; détourage par clé chromatique (scripts/images/make_layers.py). Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
           }
-        ]
+        ],
+        "legende": "Illustration générée par IA"
       },
       "derive": {
         "epoque": true,
@@ -1474,7 +1475,8 @@
             "vitesse": 0.9,
             "prompt": "Premier plan : rameau d'olivier feuillu entrant par le coin haut gauche, amphore d'argile et tablette de cire avec stylet dans le coin bas droit, silhouettes bleu marine et sarcelle à reflets or, sur un aplat uni magenta pur (#FF00FF), sans dégradé ni sol ni ciel, tout le vide reste magenta ; détourage par clé chromatique (scripts/images/make_layers.py). Illustration stylisée peinte ou gravée, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
           }
-        ]
+        ],
+        "legende": "Illustration générée par IA"
       },
       "derive": {
         "epoque": true,
@@ -2234,7 +2236,8 @@
           "largeur": 800,
           "hauteur": 450,
           "methode": "approximation par dégradé vertical et luminance (à remplacer par une carte de profondeur calculée)"
-        }
+        },
+        "legende": "Illustration générée par IA"
       },
       "derive": {
         "epoque": true,
@@ -3110,7 +3113,8 @@
             "vitesse": 0.9,
             "prompt": "Au bord inférieur : un bol de miel ambré, un pain rond, des tiges d’herbes aromatiques, une sphère lisse incandescente comme un atome de feu, reflets or et vermillon, sur un aplat uni magenta pur (#FF00FF), sans dégradé ni sol ni ciel, tout le vide reste magenta ; détourage par clé chromatique (scripts/images/make_layers.py). Illustration stylisée peinte, aucun visage réaliste de personnage réel, aucun texte, aucune lettre, aucune signature, format 16:9."
           }
-        ]
+        ],
+        "legende": "Illustration générée par IA"
       },
       "derive": {
         "epoque": false,
@@ -3183,8 +3187,8 @@
               "type": "philosophe",
               "texte": "Épictète",
               "libelle": "Épictète",
-              "id": null,
-              "cliquable": false
+              "id": "epictete",
+              "cliquable": true
             },
             {
               "type": "texte",
@@ -3798,8 +3802,8 @@
                   "type": "philosophe",
                   "texte": "Prodicos de Céos",
                   "libelle": "Prodicos de Céos",
-                  "id": null,
-                  "cliquable": false
+                  "id": "prodicos-de-ceos",
+                  "cliquable": true
                 },
                 {
                   "type": "texte",
@@ -3809,7 +3813,8 @@
               "philosopheIds": [
                 "antiphon",
                 "schopenhauer",
-                "freud"
+                "freud",
+                "prodicos-de-ceos"
               ],
               "ideeIds": [
                 "inconscient"
@@ -3870,8 +3875,8 @@
         },
         {
           "libelle": "Épictète",
-          "id": null,
-          "cliquable": false,
+          "id": "epictete",
+          "cliquable": true,
           "phare": false
         },
         {
@@ -3894,8 +3899,8 @@
         },
         {
           "libelle": "Prodicos de Céos",
-          "id": null,
-          "cliquable": false,
+          "id": "prodicos-de-ceos",
+          "cliquable": true,
           "phare": false
         }
       ],
@@ -3952,6 +3957,31 @@
         },
         {
           "libelle": "Parole thérapeutique",
+          "id": "parole-therapeutique",
+          "cliquable": true
+        },
+        {
+          "libelle": "Relativisme/Perspectivisme",
+          "id": null,
+          "cliquable": false
+        },
+        {
+          "libelle": "Sophistique",
+          "id": null,
+          "cliquable": false
+        },
+        {
+          "libelle": "Rhétorique",
+          "id": null,
+          "cliquable": false
+        },
+        {
+          "libelle": "Démocratisation de la culture",
+          "id": null,
+          "cliquable": false
+        },
+        {
+          "libelle": "Nature contre loi (physis/nomos)",
           "id": null,
           "cliquable": false
         }
@@ -4027,7 +4057,8 @@
             "vitesse": 0.9,
             "prompt": "Au bord inférieur : une bourse de cuir, des tablettes de cire et un bâton de marche posés sur une marche de pierre, sur un aplat uni magenta pur (#FF00FF), sans dégradé ni sol ni ciel, tout le vide reste magenta ; détourage par clé chromatique (scripts/images/make_layers.py). Illustration stylisée peinte, aucun visage réaliste de personnage réel (silhouettes, dos, ombres), aucun texte, aucune lettre, aucune signature, format 16:9."
           }
-        ]
+        ],
+        "legende": "Illustration générée par IA"
       },
       "derive": {
         "epoque": false,
@@ -4074,6 +4105,9 @@
         "scene-001",
         "scene-002",
         "scene-003"
+      ],
+      "epictete": [
+        "scene-005"
       ],
       "epicure": [
         "scene-001",
@@ -4132,6 +4166,9 @@
         "scene-002",
         "scene-003",
         "scene-004",
+        "scene-005"
+      ],
+      "prodicos-de-ceos": [
         "scene-005"
       ],
       "protagoras": [
@@ -4241,6 +4278,9 @@
       ],
       "mort": [
         "scene-003"
+      ],
+      "parole-therapeutique": [
+        "scene-005"
       ],
       "sensualisme": [
         "scene-004",

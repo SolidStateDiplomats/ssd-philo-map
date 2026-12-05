@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1.0",
   "generatedFrom": "Export lecture seule des bases Philosophes, Idées, Positions, Citations, Liens d'influence, et catalogues de séances Contre-Histoire et Brève encyclopédie. Instantané schemaVersion 1.1.0, uniquement Statut = Validé, et seulement les fiches exploitables (refondues ou résumé non vide).",
-  "generatedAt": "2026-12-03T06:52:12+01:00",
+  "generatedAt": "2026-12-05T05:46:02+01:00",
   "fixture": false,
   "description": "Corpus des philosophes, idées, positions, citations et liens d'influence selon la lecture de Michel Onfray (Contre-histoire de la philosophie et Brève encyclopédie du monde). Une fiche Validé n'est publiée que si elle est refondue ou si son résumé est non vide. Dix fiches portent le drapeau refondu=true, avec période, région et positions imbriquées. Aucune URL d'espace de travail n'est publiée.",
   "philosophes": [
@@ -197,6 +197,19 @@
       "jugementOnfray": "Figure centrale du cycle des sophistes : Onfray assume l'hypothèse d'une ébauche de la psychanalyse, et en fait un hédoniste trop longtemps négligé.",
       "positions": [
         {
+          "id": "pos-antiphon-parole-therapeutique",
+          "ideeId": "parole-therapeutique",
+          "these": "Selon Onfray, Antiphon d'Athènes ouvre près de l'agora de Corinthe une pratique en tête-à-tête qui se propose, par un usage thérapeutique du verbe, de supprimer la souffrance. Cette généalogie — Onfray pèse ses termes et parle d'invention de la psychanalyse, tout en admettant l'audace : un fragment du pseudo-Plutarque, Vies des dix orateurs — s'appuie aussi sur un traité perdu, L'Art d'échapper à l'affliction. Le verbe agit comme un remède parce qu'il est de même étoffe matérielle que ce qu'il soigne.",
+          "maniere": "expérience",
+          "manierePrecision": "Pratique de cabinet (publicité, tête-à-tête, thérapie verbale), lue à partir d'un fragment doxographique tardif.",
+          "role": "initiateur",
+          "regardOnfray": "Il tient Antiphon pour l'un des plus grands sophistes, trop éclipsé par Gorgias et Protagoras à cause de Platon. Il assume le caractère audacieux du parallèle avec Freud (qui ne cite pas Antiphon) tout en suivant le titrage de Dumont, « l'invention de la psychanalyse ».",
+          "valeur": "nuance",
+          "ordre": 20,
+          "repondA": null,
+          "citationIds": []
+        },
+        {
           "id": "pos-antiphon-materialisme",
           "ideeId": "materialisme",
           "these": "Pour qu'il y ait verbe guérisseur, il faut selon Onfray un matérialisme atomiste : l'âme est matérielle, la parole l'est aussi. Pensée et discours sont des agencements d'atomes, des simulacres ; la parole peut donc intervenir sur autrui comme une circulation atomique sur une autre circulation atomique. C'est aussi, pour Onfray, ce qui fait la cohérence des sophistes : la parole est cardinale.",
@@ -339,6 +352,163 @@
       "wikidataQid": "Q169243",
       "wikidataUrl": "https://www.wikidata.org/wiki/Q169243",
       "wikipediaUrl": "https://fr.wikipedia.org/wiki/Protagoras",
+      "source": "Wikidata+Wikipédia",
+      "dateConsultation": "2026-11-30"
+    },
+    {
+      "id": "socrate",
+      "nom": "Socrate",
+      "nomNormalise": "Socrate",
+      "variantes": [],
+      "ecole": [],
+      "statut": "Validé",
+      "confiance": "haute",
+      "roleCorpus": "cité récurrent",
+      "presenceCorpus": [
+        "Contre-Histoire",
+        "Brève encyclopédie"
+      ],
+      "resume": "Socrate, chez Onfray, ouvre l'histoire de la philosophie — à condition de ne pas le confondre avec le Socrate de Platon, et de continuer à penser avant lui. Né vers 470 avant notre ère à Alopèce, en Attique, mort à Athènes en 399, il n'a rien écrit. Onfray le « déplatonise » et le place dans un triangle bénéfique avec Diogène et Aristippe : une option individualiste et radicale, hors du schéma platonicien. Figure de méthode autant que de clôture, il revient tout au long du cours, jusqu'au dernier séminaire.",
+      "penseeSelonOnfray": "Deux précautions d’abord. On ne doit pas croire que « le Socrate de Platon, c’est le Socrate historique » (405). Et il faut « dépasser […] le lieu commun » selon lequel « on ne pense pas avant Socrate » (103) : un corpus essentiel court de Pythagore jusqu’à des contemporains, voire des survivants de Socrate (Démocrite parmi eux). Socrate « ouvre l’histoire de la philosophie » et pourrait aussi, sinon la fermer, « rendre possible la suite ».\n\nSi l’on « déplatonise » Socrate, Onfray propose un triangle « bénéfique » : Socrate, Diogène et Aristippe, contemporains, pour « une option individualiste, subjective, singulière et radicale » qui réorganise l’histoire, hors du schéma pré-/post-socratique et platonicien (212). Le Socrate des dialogues n’est pas un sophiste à l’heure payée — « tous les sophistes se faisaient payer, pas Socrate, c’est la vraie différence » — mais certains traits permettraient de l’« habiller […] en sophiste » (110). Quand on lui offre la fuite, « il veut faire face, [il] va mourir en sage » (405). Il n’a « rien écrit, jamais ».\n\nNietzsche, rappelé en 2613, voit au contraire dans Socrate le début de la « décadence » : « la populace se mêle de philosopher ». Le dernier séminaire retourne la figure en invitation existentielle : « multiplier Socrate », « vous faire socratique », parce que « la méthode de ces 13 années a été la méthode socratique ». Hadot a pensé cette question. Il y a, dit Onfray, « un lignage ininterrompu de philosophie existentielle […] de Socrate […] jusqu’à Wittgenstein au moins ». Le philosophe « attire le regard sur lui au point parfois de devoir même en mourir, et c’est le cas de Socrate ». Un autre lignage, institutionnel celui-là, couple Socrate-Platon (rapproché, en 2509, d’autres couples d’ironistes).",
+      "jugements": "Socrate n’est ni réduit au masque de Platon, ni rejeté avec le Nietzsche de la décadence. Dans la contre-histoire, il est une méthode et une figure existentielle, à condition de lui laisser ses contemporains non platoniciens et de ne pas faire commencer la pensée à lui seul.",
+      "citations": [
+        {
+          "texte": "…lieux communs qui supposent par exemple qu'on ne pense pas avant Socrate.",
+          "seance": "Portrait de Démocrite",
+          "seanceId": "ch-103",
+          "ordre": 103,
+          "corpus": "Contre-Histoire",
+          "minutage": {
+            "debut": "8:53",
+            "fin": "8:58"
+          },
+          "secondes": {
+            "debut": 534.0,
+            "fin": 538.0
+          }
+        },
+        {
+          "texte": "…un nombre considérable d'individus qui pensent que le Socrate de Platon, c'est le Socrate historique…",
+          "seance": "« Pilloter » les anciens",
+          "seanceId": "ch-405",
+          "ordre": 405,
+          "corpus": "Contre-Histoire",
+          "minutage": {
+            "debut": "23:03",
+            "fin": "23:08"
+          },
+          "secondes": {
+            "debut": 1384.0,
+            "fin": 1389.0
+          }
+        },
+        {
+          "texte": "…si on déplatonise l'histoire de Socrate ou si on déplatonise Socrate, on a avec ces trois figures une espèce d'option individualiste, subjective, singulière et radicale…",
+          "seance": "Ecrire l'histoire en vainqueur",
+          "seanceId": "ch-212",
+          "ordre": 212,
+          "corpus": "Contre-Histoire",
+          "minutage": {
+            "debut": "13:57",
+            "fin": "14:09"
+          },
+          "secondes": {
+            "debut": 838.0,
+            "fin": 850.0
+          }
+        },
+        {
+          "texte": "Tous les sophistes sont des individus qui effectivement se faisaient payer, pas Socrate, c'est la vraie différence…",
+          "seance": "Les sophisteries platoniciennes",
+          "seanceId": "ch-110",
+          "ordre": 110,
+          "corpus": "Contre-Histoire",
+          "minutage": {
+            "debut": "16:00",
+            "fin": "16:06"
+          },
+          "secondes": {
+            "debut": 961.0,
+            "fin": 967.0
+          }
+        },
+        {
+          "texte": "…la méthode de ces 13 années a été la méthode socratique.",
+          "seance": "Démultiplier Socrate : Dernier séminaire de la contre-philosophie",
+          "seanceId": "ch-2613",
+          "ordre": 2613,
+          "corpus": "Contre-Histoire"
+        }
+      ],
+      "rolesParSeance": [
+        {
+          "seanceId": "ch-103",
+          "titre": "Portrait de Démocrite",
+          "corpus": "Contre-Histoire",
+          "role": "cité",
+          "ordre": 103
+        },
+        {
+          "seanceId": "ch-110",
+          "titre": "Les sophisteries platoniciennes",
+          "corpus": "Contre-Histoire",
+          "role": "cité",
+          "ordre": 110
+        },
+        {
+          "seanceId": "ch-212",
+          "titre": "Ecrire l'histoire en vainqueur",
+          "corpus": "Contre-Histoire",
+          "role": "cité",
+          "ordre": 212
+        },
+        {
+          "seanceId": "ch-405",
+          "titre": "« Pilloter » les anciens",
+          "corpus": "Contre-Histoire",
+          "role": "cité",
+          "ordre": 405
+        },
+        {
+          "seanceId": "ch-2613",
+          "titre": "Démultiplier Socrate : Dernier séminaire de la contre-philosophie",
+          "corpus": "Contre-Histoire",
+          "role": "sujet principal",
+          "ordre": 2613
+        }
+      ],
+      "nFichesLiees": 35,
+      "refondu": false,
+      "periode": "Antiquité grecque",
+      "regionPrincipale": "Attique",
+      "paysPrincipal": "Athènes (Grèce antique)",
+      "residences": [
+        "Alopèce (Attique)",
+        "Athènes"
+      ],
+      "volumeCH": null,
+      "rangChronologique": -470,
+      "presentation": "Socrate, chez Onfray, ouvre l'histoire de la philosophie — à condition de ne pas le confondre avec le Socrate de Platon, et de continuer à penser avant lui. Né vers 470 avant notre ère à Alopèce, en Attique, mort à Athènes en 399, il n'a rien écrit. Onfray le « déplatonise » et le place dans un triangle bénéfique avec Diogène et Aristippe : une option individualiste et radicale, hors du schéma platonicien. Figure de méthode autant que de clôture, il revient tout au long du cours, jusqu'au dernier séminaire.",
+      "contexte": "Alopèce, en Attique, puis Athènes. Figure d'ouverture et de clôture du corpus (29 séances Contre-Histoire, 6 dans la Brève encyclopédie), sans monographie isolée, jusqu'au dernier séminaire : « Démultiplier Socrate ».",
+      "projetPhilosophique": "Selon Onfray : une méthode et une figure existentielle, à condition de le détacher du Socrate de Platon et de ne pas faire commencer la pensée à lui seul.",
+      "jugementOnfray": "Ni réduit au masque de Platon, ni rejeté avec le Nietzsche de la décadence : méthode socratique et option individualiste, dans un triangle avec Diogène et Aristippe.",
+      "positions": [],
+      "citationIds": [],
+      "naissance": {
+        "annee": -470,
+        "precision": "année",
+        "libelle": "470 av. J.-C."
+      },
+      "mort": {
+        "annee": -399,
+        "precision": "année",
+        "libelle": "399 av. J.-C."
+      },
+      "lieuNaissance": "Alopèce (Attique)",
+      "lieuMort": "Athènes",
+      "wikidataQid": "Q913",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q913",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Socrate",
       "source": "Wikidata+Wikipédia",
       "dateConsultation": "2026-11-30"
     },
@@ -697,6 +867,74 @@
       "dateConsultation": "2026-12-01"
     },
     {
+      "id": "prodicos-de-ceos",
+      "nom": "Prodicos de Céos",
+      "nomNormalise": "Prodicos de Céos",
+      "variantes": [],
+      "ecole": [
+        "hédonisme"
+      ],
+      "statut": "Validé",
+      "confiance": "haute",
+      "roleCorpus": "cité récurrent",
+      "presenceCorpus": [
+        "Contre-Histoire"
+      ],
+      "resume": "Prodicos de Céos, sophiste « sauvé par la polémique », est chez Onfray un hédoniste probable, professeur du « Y » : le choix radical entre une vie philosophique et une vie triviale. Né vers 460 avant notre ère à Ioulis, dans l'île de Céos, mort à Athènes vers 380. Onfray incline à l'hédonisme, tout en notant qu'il défend les deux thèses et qu'on ne sait pas laquelle il tient vraiment. Le volume 1 lui consacre, avec Eudoxe, une séance titrée, après l'avoir croisé parmi les sophistes.",
+      "penseeSelonOnfray": "",
+      "jugements": "",
+      "citations": [],
+      "rolesParSeance": [],
+      "nFichesLiees": 2,
+      "refondu": false,
+      "periode": "Antiquité grecque",
+      "regionPrincipale": "Cyclades, puis Attique",
+      "paysPrincipal": "Céos, puis Athènes (Grèce antique)",
+      "residences": [
+        "Ioulis (Céos)",
+        "Athènes"
+      ],
+      "volumeCH": "1",
+      "rangChronologique": -460,
+      "presentation": "Prodicos de Céos, sophiste « sauvé par la polémique », est chez Onfray un hédoniste probable, professeur du « Y » : le choix radical entre une vie philosophique et une vie triviale. Né vers 460 avant notre ère à Ioulis, dans l'île de Céos, mort à Athènes vers 380. Onfray incline à l'hédonisme, tout en notant qu'il défend les deux thèses et qu'on ne sait pas laquelle il tient vraiment. Le volume 1 lui consacre, avec Eudoxe, une séance titrée, après l'avoir croisé parmi les sophistes.",
+      "contexte": "Ioulis, dans l'île de Céos (Cyclades, aujourd'hui en Grèce), puis Athènes, où il a pu croiser Eudoxe dans les cours des sophistes. Le volume 1 le rencontre d'abord dans la réparation faite aux sophistes, puis dans la séance « Sauvons Eudoxe et Prodicos ».",
+      "projetPhilosophique": "Selon Onfray : poser un choix radical de vie, figuré par le Y, entre une existence philosophique et une existence triviale — avec, en hypothèse, un engagement hédoniste.",
+      "jugementOnfray": "Réhabilitation typique d'un sophiste trop longtemps réduit à la polémique : Onfray penche pour l'hédonisme, sans dissimuler l'incertitude des thèses.",
+      "positions": [
+        {
+          "id": "pos-prodicos-de-ceos-hedonisme",
+          "ideeId": "hedonisme",
+          "these": "Onfray propose, contre l'image d'un Prodicos tenant de l'idéal ascétique, de le lire comme hédoniste. Quatre indices l'y engagent, dont le travail de distinction entre joie, délice, bien-être, volupté et délectation. Sur le Choix d'Héraclès, il estime qu'Héraclès n'a pas forcément choisi la vertu contre la jouissance, et que Prodicos n'y fait pas une leçon morale dualiste.",
+          "maniere": "argument",
+          "manierePrecision": "Quatre indices (anecdotes, portrait de jouisseur chez Philostrate, travail sur les mots de la joie et de la volupté, mort selon la Souda) puis relecture du Choix d'Héraclès contre l'idéal ascétique habituel.",
+          "role": "continuateur",
+          "regardOnfray": "Les histoires le présentent comme un sophiste de l'austérité ; Onfray n'a d'abord pas osé aller contre cette habitude, puis soumet l'hypothèse d'un Prodicos hédoniste. Il conclut que le Choix d'Héraclès n'est pas forcément une leçon de vertu contre la jouissance, et qu'il y a récusation du dualisme.",
+          "valeur": "nuance",
+          "ordre": 41,
+          "repondA": null,
+          "citationIds": []
+        }
+      ],
+      "citationIds": [],
+      "naissance": {
+        "annee": -460,
+        "precision": "incertaine",
+        "libelle": "v. 460 av. J.-C. ?"
+      },
+      "mort": {
+        "annee": -380,
+        "precision": "incertaine",
+        "libelle": "v. 380 av. J.-C. ?"
+      },
+      "lieuNaissance": "Ioulis",
+      "lieuMort": "Athènes",
+      "wikidataQid": "Q297402",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q297402",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Prodicos_de_Céos",
+      "source": "Wikidata+Wikipédia",
+      "dateConsultation": "2026-11-30"
+    },
+    {
       "id": "aristippe-de-cyrene",
       "nom": "Aristippe de Cyrène",
       "nomNormalise": "Aristippe de Cyrène",
@@ -1051,6 +1289,142 @@
       "wikidataQid": "Q59180",
       "wikidataUrl": "https://www.wikidata.org/wiki/Q59180",
       "wikipediaUrl": "https://fr.wikipedia.org/wiki/Diogène_de_Sinope",
+      "source": "Wikidata+Wikipédia",
+      "dateConsultation": "2026-11-30"
+    },
+    {
+      "id": "aristote",
+      "nom": "Aristote",
+      "nomNormalise": "Aristote",
+      "variantes": [],
+      "ecole": [],
+      "statut": "Validé",
+      "confiance": "haute",
+      "roleCorpus": "cité récurrent",
+      "presenceCorpus": [
+        "Contre-Histoire",
+        "Brève encyclopédie"
+      ],
+      "resume": "Chez Onfray, Aristote est surtout un adversaire repris par l'Église : socle de la scolastique, métaphysique qui « rend possible l'idéalisme », et autorité dont se servent les anti-hédonistes. Né à Stagire en 384 avant notre ère, mort à Chalcis en 322. Onfray note qu'il n'est pas complètement idéaliste, et que le plaisir d'Eudoxe se lit dans l'Éthique à Nicomaque, sans renverser le rôle : lignage des vainqueurs plus qu'auteur lu pour lui-même.",
+      "penseeSelonOnfray": "Aristote n’est pas, dans le corpus lu, l’objet d’une monographie bienveillante. Il apparaît d’abord comme autorité récupérée. En 601, « Aristote sert à l’Église » : celle-ci l’a combattu, puis « a fait aussi ce qu’il fallait pour le récupérer » ; « la philosophie scolastique qui s’inspire d’Aristote c’est la philosophie plus ou moins officielle », et « s’attaquer à Aristote c’est montrer qu’effectivement on est en opposition ». Chez Gassendi, la critique d’Aristote et de la scolastique est le « premier ennemi », à côté de Descartes. On « anime […] le mauvais scolastique Aristote » dans la « ventriloquie » épicurienne (603).\n\nEn 111, Aristote entre dans un dossier anti-hédoniste : c’est « à partir de deux interventions d’anti-hédonistes, d’une certaine manière Aristote pour Eudoxe », que l’on peut pourtant restaurer une figure du plaisir — via l’*Éthique à Nicomaque*. Onfray ne développe pas ici un Aristote hédoniste ; il montre que le plaisir d’Eudoxe se lit *dans* Aristote. L’Encyclopédie (312) tranche le statut métaphysique : Aristote « n’est pas complètement un idéaliste », mais « la métaphysique d’Aristote est plutôt un texte qui rend possible l’idéalisme » ; on a conservé ce livre, « hélas », à la différence des corpus matérialistes perdus. Une « partie platonicienne » d’Aristote, « qui n’est pas complètement platonicien », fait prévaloir l’idée et l’essence.",
+      "jugements": "Aristote est un contre-modèle d’institution plus qu’un auteur lu pour lui-même dans ces séances. Onfray enregistre la nuance (pas « complètement » idéaliste, un dossier du plaisir chez Eudoxe) sans renverser le rôle : socle scolastique, lignage des vainqueurs.",
+      "citations": [
+        {
+          "texte": "Aristote sert à l'église, l'église l'a combattu bien sûr mais l'église a fait aussi ce qu'il fallait pour le récupérer et la scolastique, la philosophie scolastique qui s'inspire d'Aristote c'est la philosophie plus ou moins officielle et s'attaquer à Aristote c'est montrer qu'effectivement on est en opposition.",
+          "seance": "Gassendi, prêtre et libertin",
+          "seanceId": "ch-601",
+          "ordre": 601,
+          "corpus": "Contre-Histoire",
+          "minutage": {
+            "debut": "8:35",
+            "fin": "8:40"
+          },
+          "secondes": {
+            "debut": 516.0,
+            "fin": 521.0
+          }
+        },
+        {
+          "texte": "C'est à partir de deux interventions d'anti-hédonistes, d'une certaine manière Aristote pour Eudoxe en l'occurrence, qu'on peut restaurer une figure…",
+          "seance": "Sauvons Eudoxe et Prodicos",
+          "seanceId": "ch-111",
+          "ordre": 111,
+          "corpus": "Contre-Histoire",
+          "minutage": {
+            "debut": "1:34",
+            "fin": "1:42"
+          },
+          "secondes": {
+            "debut": 94.0,
+            "fin": 103.0
+          }
+        },
+        {
+          "texte": "…même si Aristote n'est pas complètement un idéaliste, mais disons que la métaphysique d'Aristote est plutôt un texte qui rend possible l'idéalisme.",
+          "seance": "Le corps du Christ dans l’estomac d’un rat",
+          "seanceId": "enc-312",
+          "ordre": 312,
+          "corpus": "Brève encyclopédie",
+          "minutage": {
+            "debut": "10:40",
+            "fin": "10:44"
+          },
+          "secondes": {
+            "debut": 640.0,
+            "fin": 645.0
+          }
+        }
+      ],
+      "rolesParSeance": [
+        {
+          "seanceId": "ch-111",
+          "titre": "Sauvons Eudoxe et Prodicos",
+          "corpus": "Contre-Histoire",
+          "role": "cité",
+          "ordre": 111
+        },
+        {
+          "seanceId": "ch-601",
+          "titre": "Gassendi, prêtre et libertin",
+          "corpus": "Contre-Histoire",
+          "role": "cité",
+          "ordre": 601
+        },
+        {
+          "seanceId": "ch-602",
+          "titre": "Les violences d’un doux",
+          "corpus": "Contre-Histoire",
+          "role": "cité",
+          "ordre": 602
+        },
+        {
+          "seanceId": "ch-603",
+          "titre": "Ventriloquie d’Epicure",
+          "corpus": "Contre-Histoire",
+          "role": "cité",
+          "ordre": 603
+        },
+        {
+          "seanceId": "enc-312",
+          "titre": "Le corps du Christ dans l’estomac d’un rat",
+          "corpus": "Brève encyclopédie",
+          "role": "cité",
+          "ordre": 312
+        }
+      ],
+      "nFichesLiees": 28,
+      "refondu": false,
+      "periode": "Antiquité grecque",
+      "regionPrincipale": "Macédoine, puis Attique et Eubée",
+      "paysPrincipal": "Grèce antique",
+      "residences": [
+        "Stagire",
+        "Athènes",
+        "Chalcis"
+      ],
+      "volumeCH": null,
+      "rangChronologique": -384,
+      "presentation": "Chez Onfray, Aristote est surtout un adversaire repris par l'Église : socle de la scolastique, métaphysique qui « rend possible l'idéalisme », et autorité dont se servent les anti-hédonistes. Né à Stagire en 384 avant notre ère, mort à Chalcis en 322. Onfray note qu'il n'est pas complètement idéaliste, et que le plaisir d'Eudoxe se lit dans l'Éthique à Nicomaque, sans renverser le rôle : lignage des vainqueurs plus qu'auteur lu pour lui-même.",
+      "contexte": "Stagire, en Macédoine, puis Athènes et Chalcis, en Eubée. Cité de manière récurrente (19 séances Contre-Histoire, 9 dans la Brève encyclopédie), sans séance titrée à son seul nom. Dossier dense aux volumes 1 et 6, et dans l'Encyclopédie.",
+      "projetPhilosophique": "Dans le corpus lu, Aristote n'est pas porteur d'un projet que Onfray ferait sien : il apparaît surtout comme autorité récupérée, socle de la scolastique et texte qui rend possible l'idéalisme.",
+      "jugementOnfray": "Contre-modèle d'institution plus qu'auteur lu pour lui-même. Onfray enregistre la nuance (pas complètement idéaliste, un dossier du plaisir chez Eudoxe) sans renverser le rôle.",
+      "positions": [],
+      "citationIds": [],
+      "naissance": {
+        "annee": -384,
+        "precision": "année",
+        "libelle": "384 av. J.-C."
+      },
+      "mort": {
+        "annee": -322,
+        "precision": "année",
+        "libelle": "322 av. J.-C."
+      },
+      "lieuNaissance": "Stagire",
+      "lieuMort": "Chalcis",
+      "wikidataQid": "Q868",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q868",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Aristote",
       "source": "Wikidata+Wikipédia",
       "dateConsultation": "2026-11-30"
     },
@@ -1583,6 +1957,75 @@
       "wikipediaUrl": "https://fr.wikipedia.org/wiki/Sénèque",
       "source": "Wikidata+Wikipédia",
       "dateConsultation": "2026-12-01"
+    },
+    {
+      "id": "epictete",
+      "nom": "Épictète",
+      "nomNormalise": "Épictète",
+      "variantes": [],
+      "ecole": [
+        "stoïcisme"
+      ],
+      "statut": "Validé",
+      "confiance": "haute",
+      "roleCorpus": "cité récurrent",
+      "presenceCorpus": [
+        "Contre-Histoire",
+        "Brève encyclopédie"
+      ],
+      "resume": "Épictète, esclave stoïcien devenu philosophe, est dans la contre-histoire la figure du stoïcisme impérial, aux côtés de Sénèque et de Marc Aurèle. Né à Hiérapolis, en Phrygie, vers 50, mort à Nicopolis, en Épire, vers 125, il n'a jamais rien écrit : un disciple a recueilli les Entretiens et le Manuel. Onfray retient la devise « supporte et abstiens-toi » et la leçon encore cardinale pour l'hédonisme : il y a des choses sur lesquelles l'on a du pouvoir, et d'autres non. Le cours le rencontre dès le volume 1, dans la réparation faite aux sophistes.",
+      "penseeSelonOnfray": "",
+      "jugements": "",
+      "citations": [],
+      "rolesParSeance": [],
+      "nFichesLiees": 3,
+      "refondu": false,
+      "periode": "Antiquité romaine",
+      "regionPrincipale": "Phrygie, puis Épire",
+      "paysPrincipal": "Hiérapolis (Phrygie ; aujourd'hui Turquie), puis Nicopolis (Épire ; aujourd'hui Grèce)",
+      "residences": [
+        "Hiérapolis",
+        "Nicopolis"
+      ],
+      "volumeCH": "1, 2, 5, 13",
+      "rangChronologique": 50,
+      "presentation": "Épictète, esclave stoïcien devenu philosophe, est dans la contre-histoire la figure du stoïcisme impérial, aux côtés de Sénèque et de Marc Aurèle. Né à Hiérapolis, en Phrygie, vers 50, mort à Nicopolis, en Épire, vers 125, il n'a jamais rien écrit : un disciple a recueilli les Entretiens et le Manuel. Onfray retient la devise « supporte et abstiens-toi » et la leçon encore cardinale pour l'hédonisme : il y a des choses sur lesquelles l'on a du pouvoir, et d'autres non. Le cours le rencontre dès le volume 1, dans la réparation faite aux sophistes.",
+      "contexte": "Hiérapolis, en Phrygie (aujourd'hui Pamukkale, en Turquie), puis Nicopolis, en Épire (aujourd'hui en Grèce). Esclave, puis affranchi et maître. Le cours le convoque aux volumes 1, 2, 5 et 13, et dans la Brève encyclopédie, jamais en monographie.",
+      "projetPhilosophique": "Distinguer ce qui dépend de nous et ce qui n'en dépend pas, et vivre selon la devise stoïcienne : supporter et s'abstenir.",
+      "jugementOnfray": "Portrait net du stoïcisme tardif, utile y compris à un hédoniste, par la leçon des choses en notre pouvoir.",
+      "positions": [
+        {
+          "id": "pos-epictete-vie-philosophique",
+          "ideeId": "vie-philosophique",
+          "these": "La jambe du boiteux : une fable édifiante plus que chronologique, qui ramasse une philosophie — distinguer ce qui dépend de nous, tenir dans la douleur, vivre en esclave affranchi selon la raison.",
+          "maniere": "expérience",
+          "manierePrecision": "Sagesse, intermède 6.",
+          "role": "continuateur",
+          "regardOnfray": "Onfray prend ces gestes antiques comme métaphores signifiantes, même quand l'histoire est incertaine : elles éduquent.",
+          "valeur": "adhère",
+          "ordre": 326,
+          "repondA": null,
+          "citationIds": []
+        }
+      ],
+      "citationIds": [],
+      "naissance": {
+        "annee": 50,
+        "precision": "année",
+        "libelle": "50"
+      },
+      "mort": {
+        "annee": 125,
+        "precision": "incertaine",
+        "libelle": "v. 125 ?"
+      },
+      "lieuNaissance": "Hiérapolis",
+      "lieuMort": "Nicopolis",
+      "wikidataQid": "Q183144",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q183144",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/%C3%89pict%C3%A8te",
+      "source": "Wikidata+Wikipédia",
+      "dateConsultation": "2026-11-30"
     },
     {
       "id": "clement-d-alexandrie",
@@ -2348,6 +2791,232 @@
       "wikipediaUrl": "https://fr.wikipedia.org/wiki/Claude-Adrien_Helvétius",
       "source": "Wikidata+Wikipédia",
       "dateConsultation": "2026-12-01"
+    },
+    {
+      "id": "schopenhauer",
+      "nom": "Schopenhauer",
+      "nomNormalise": "Arthur Schopenhauer",
+      "variantes": [],
+      "ecole": [
+        "vitalisme",
+        "hédonisme"
+      ],
+      "statut": "Validé",
+      "confiance": "haute",
+      "roleCorpus": "sujet principal",
+      "presenceCorpus": [
+        "Contre-Histoire",
+        "Brève encyclopédie"
+      ],
+      "resume": "Onfray fait de Schopenhauer un pessimiste qui pratique pourtant une sagesse eudémoniste : une « ontologie noire » doublée d'un hédonisme, alternative au kantisme et relais vers Nietzsche. Né à Dantzig le 22 février 1788, mort à Francfort-sur-le-Main le 21 septembre 1860. Le cours lui consacre une série aux volumes 11 et 12 : monisme de la matière et du vouloir, bonheur qui « existe négativement », lignage de Montaigne à Nietzsche.",
+      "penseeSelonOnfray": "La thèse des six séances est une « schizophrénie » non pathologique. Schopenhauer théorise « le pire qui est toujours certain » et pratique « une espèce de vie eudaimoniste ». D’où un « Schopenhauer hédoniste, ce qui n’est évidemment pas l’habitude », et, en 1205, « l’épicentre […] de l’hédonisme schopenhauerien ». C’est un philosophe « irrationnel » au sens précis : « la raison ne peut pas tout » ; intuitions, sensations, perceptions informent autant que les déductions.\n\nMétaphysiquement, la chose en soi l’intéresse parce qu’elle est « la volonté, le vouloir ». Contrairement à Kant, il y a chez lui « un monisme philosophique » : « une seule réalité », « cette réalité c’est la matière ». « Dieu n’existe pas » ; « c’est le vouloir qui est la totalité du réel ». La pensée est « une alternative au kantisme, même s’il se réclame du kantisme ». La souffrance est « le fond de toute chose » : inutile d’attendre une réconciliation hégélienne.\n\nLe bonheur, plus subtil que le cliché pessimiste, « existe négativement » — thèse déjà rencontrée chez Épicure (ataraxie, absence de trouble). Onfray parle explicitement d’« un épicurisme chez Schopenhauer », jusqu’à la mort : nous ne sommes que matière, les atomes se décomposent et se recomposent. Le lignage existentiel est « celui de Montaigne », puis de Nietzsche ; Nietzsche consacrera une *Considération inactuelle* à « Schopenhauer éducateur ». Face à Hegel, dont les amphithéâtres sont pleins tandis que les siens sont vides, Schopenhauer fournit le réquisitoire déjà fiché (chrétien qui se cache, philosophie des professeurs).",
+      "jugements": "Schopenhauer est un allié, lu à rebours du cliché fin de siècle. Onfray retient l’ontologie noire *et* l’art de vivre, le monisme, l’épicurisme, la machine de guerre anti-hégélienne. Le nihilisme dont on l’a recouvert au XIXᵉ siècle est une récupération, non toute la pensée.",
+      "citations": [
+        {
+          "texte": "C'est un Schopenhauer hédoniste, ce qui n'est évidemment pas l'habitude.",
+          "seance": "Schopenhauer, construction d'un pessimiste",
+          "seanceId": "ch-1110",
+          "ordre": 1110,
+          "corpus": "Contre-Histoire",
+          "minutage": {
+            "debut": "13:07",
+            "fin": "13:11"
+          },
+          "secondes": {
+            "debut": 787.0,
+            "fin": 792.0
+          }
+        },
+        {
+          "texte": "…la pensée de Schopenhauer est une alternative au kantisme, même s'il se réclame du kantisme.",
+          "seance": "Schopenhauer, construction d'un pessimiste",
+          "seanceId": "ch-1110",
+          "ordre": 1110,
+          "corpus": "Contre-Histoire",
+          "minutage": {
+            "debut": "14:36",
+            "fin": "14:41"
+          },
+          "secondes": {
+            "debut": 877.0,
+            "fin": 881.0
+          }
+        },
+        {
+          "texte": "…le bonheur existe négativement et c'est une thèse que souvenez-vous on a déjà rencontré chez Épicure…",
+          "seance": "Une ontologie noire",
+          "seanceId": "ch-1201",
+          "ordre": 1201,
+          "corpus": "Contre-Histoire",
+          "minutage": {
+            "debut": "9:50",
+            "fin": "9:55"
+          },
+          "secondes": {
+            "debut": 590.0,
+            "fin": 596.0
+          }
+        },
+        {
+          "texte": "Il y a chez Schopenhauer une espèce de monisme philosophique qui n'existe pas chez Kant, un monisme parce qu'il n'y a qu'une réalité, que cette réalité c'est la matière.",
+          "seance": "Une ontologie noire",
+          "seanceId": "ch-1201",
+          "ordre": 1201,
+          "corpus": "Contre-Histoire",
+          "minutage": {
+            "debut": "21:41",
+            "fin": "21:51"
+          },
+          "secondes": {
+            "debut": 1301.0,
+            "fin": 1311.0
+          }
+        },
+        {
+          "texte": "…il est à inscrire, Schopenhauer, dans un lignage qui est celui de Montaigne, qui est celui de Nietzsche un petit peu plus tard.",
+          "seance": "L’optimisme du pessimiste",
+          "seanceId": "ch-1204",
+          "ordre": 1204,
+          "corpus": "Contre-Histoire",
+          "minutage": {
+            "debut": "26:30",
+            "fin": "26:35"
+          },
+          "secondes": {
+            "debut": 1590.0,
+            "fin": 1596.0
+          }
+        }
+      ],
+      "rolesParSeance": [
+        {
+          "seanceId": "ch-1110",
+          "titre": "Schopenhauer, construction d'un pessimiste",
+          "corpus": "Contre-Histoire",
+          "role": "sujet principal",
+          "ordre": 1110
+        },
+        {
+          "seanceId": "ch-1111",
+          "titre": "Schizophrénie du philosophe",
+          "corpus": "Contre-Histoire",
+          "role": "sujet principal",
+          "ordre": 1111
+        },
+        {
+          "seanceId": "ch-1201",
+          "titre": "Une ontologie noire",
+          "corpus": "Contre-Histoire",
+          "role": "sujet principal",
+          "ordre": 1201
+        },
+        {
+          "seanceId": "ch-1202",
+          "titre": "Contre la philosophie des professeurs",
+          "corpus": "Contre-Histoire",
+          "role": "sujet principal",
+          "ordre": 1202
+        },
+        {
+          "seanceId": "ch-1203",
+          "titre": "La logique du pire",
+          "corpus": "Contre-Histoire",
+          "role": "sujet principal",
+          "ordre": 1203
+        },
+        {
+          "seanceId": "ch-1204",
+          "titre": "L’optimisme du pessimiste",
+          "corpus": "Contre-Histoire",
+          "role": "sujet principal",
+          "ordre": 1204
+        },
+        {
+          "seanceId": "ch-1205",
+          "titre": "La sagesse pratique",
+          "corpus": "Contre-Histoire",
+          "role": "sujet principal",
+          "ordre": 1205
+        }
+      ],
+      "nFichesLiees": 51,
+      "refondu": false,
+      "periode": "XIXe siècle",
+      "regionPrincipale": "Europe germanique",
+      "paysPrincipal": "Prusse / Confédération germanique",
+      "residences": [
+        "Dantzig",
+        "Francfort-sur-le-Main"
+      ],
+      "volumeCH": "11, 12",
+      "rangChronologique": 1788,
+      "presentation": "Onfray fait de Schopenhauer un pessimiste qui pratique pourtant une sagesse eudémoniste : une « ontologie noire » doublée d'un hédonisme, alternative au kantisme et relais vers Nietzsche. Né à Dantzig le 22 février 1788, mort à Francfort-sur-le-Main le 21 septembre 1860. Le cours lui consacre une série aux volumes 11 et 12 : monisme de la matière et du vouloir, bonheur qui « existe négativement », lignage de Montaigne à Nietzsche.",
+      "contexte": "Dantzig (aujourd'hui Gdańsk), puis Francfort-sur-le-Main. Série structurante aux volumes 11 et 12 (42 séances Contre-Histoire, 9 dans la Brève encyclopédie), puis référence récurrente.",
+      "projetPhilosophique": "Selon Onfray : tenir ensemble une ontologie noire — le vouloir comme totalité du réel — et une sagesse pratique, un hédonisme où le bonheur existe négativement, à la manière d'Épicure.",
+      "jugementOnfray": "Allié, lu à rebours du cliché fin de siècle : Onfray retient l'ontologie noire et l'art de vivre, le monisme, l'épicurisme, et la machine de guerre anti-hégélienne.",
+      "positions": [
+        {
+          "id": "pos-schopenhauer-eudemonisme",
+          "ideeId": "eudemonisme",
+          "these": "L'Art d'être heureux évite l'idéal ascétique et le cynisme. Épicurisme : tri des désirs, bonheur négatif, arithmétique des plaisirs (sacrifier un plaisir payé trop cher en déplaisir). Eudémonisme philosophique contre l'hédonisme des philistins. Éthique de la pitié, consolation du sublime.",
+          "maniere": "argument",
+          "manierePrecision": "L'Art d'être heureux ; épicurisme schopenhauérien, eudémonisme philosophique.",
+          "role": "continuateur",
+          "regardOnfray": "Onfray valorise ce versant pratique trop souvent occulté par l'ontologie noire : un pessimiste qui enseigne l'art d'être heureux, disciple d'Épicure sur le classement des désirs.",
+          "valeur": "adhère",
+          "ordre": 236,
+          "repondA": null,
+          "citationIds": []
+        },
+        {
+          "id": "pos-schopenhauer-idealisme",
+          "ideeId": "idealisme",
+          "these": "Le monde comme représentation : l'idéalisme kantien radicalisé, le voile de Maya, la volonté derrière les phénomènes. Ontologie noire, représentation comme prison.",
+          "maniere": "argument",
+          "manierePrecision": "Le Monde comme volonté et comme représentation ; t.6.",
+          "role": "continuateur",
+          "regardOnfray": "Onfray prend au sérieux cette métaphysique, mais retient surtout l'éthique blanche qui s'ensuit — « optimisme d'un pessimiste » — plutôt que de s'installer dans l'idéalisme.",
+          "valeur": "nuance",
+          "ordre": 302,
+          "repondA": null,
+          "citationIds": []
+        },
+        {
+          "id": "pos-schopenhauer-vie-philosophique",
+          "ideeId": "vie-philosophique",
+          "these": "Art d'être heureux : tri épicurien des désirs, bonheur négatif, eudémonisme philosophique contre l'hédonisme des philistins. Une vie philosophique de sagesse pratique, malgré l'ontologie noire.",
+          "maniere": "expérience",
+          "manierePrecision": "Aphorismes sur la sagesse dans la vie ; t.6.",
+          "role": "continuateur",
+          "regardOnfray": "C'est par cette sagesse, plus que par le pessimisme métaphysique, qu'Onfray relie Schopenhauer à la contre-histoire.",
+          "valeur": "adhère",
+          "ordre": 303,
+          "repondA": null,
+          "citationIds": []
+        }
+      ],
+      "citationIds": [
+        "cit-schopenhauer-la-souffrance-est-le-fond-de-toute-chose-ch-1201"
+      ],
+      "naissance": {
+        "annee": 1788,
+        "precision": "jour",
+        "date": "1788-02-22",
+        "libelle": "22 février 1788"
+      },
+      "mort": {
+        "annee": 1860,
+        "precision": "jour",
+        "date": "1860-09-21",
+        "libelle": "21 septembre 1860"
+      },
+      "lieuNaissance": "Dantzig (Gdańsk)",
+      "lieuMort": "Francfort-sur-le-Main",
+      "wikidataQid": "Q38193",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q38193",
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Arthur_Schopenhauer",
+      "source": "Wikidata+Wikipédia",
+      "dateConsultation": "2026-11-30"
     },
     {
       "id": "john-stuart-mill",
@@ -3341,138 +4010,6 @@
       "wikidataQid": "Q34670",
       "wikidataUrl": "https://www.wikidata.org/wiki/Q34670",
       "wikipediaUrl": "https://fr.wikipedia.org/wiki/Albert_Camus",
-      "source": "Wikidata+Wikipédia",
-      "dateConsultation": "2026-11-30"
-    },
-    {
-      "id": "aristote",
-      "nom": "Aristote",
-      "nomNormalise": "Aristote",
-      "variantes": [],
-      "ecole": [],
-      "statut": "Validé",
-      "confiance": "haute",
-      "roleCorpus": "cité récurrent",
-      "presenceCorpus": [
-        "Contre-Histoire",
-        "Brève encyclopédie"
-      ],
-      "resume": "Aristote est cité de manière récurrente (19 séances Contre-Histoire, 9 dans la Brève encyclopédie), sans séance titrée à son seul nom. Séances denses : Les violences d’un doux (602, lecture gassendiste d’Aristote et de Descartes), Sauvons Eudoxe et Prodicos (111, plaisir et *Éthique à Nicomaque*), Gassendi, prêtre et libertin (601). Aperçu encyclopédique : Le corps du Christ dans l’estomac d’un rat (ENCY 312). Cette fiche s’appuie sur ces séances ; le reste des 19+9 n’a pas été relu en entier.",
-      "penseeSelonOnfray": "Aristote n’est pas, dans le corpus lu, l’objet d’une monographie bienveillante. Il apparaît d’abord comme autorité récupérée. En 601, « Aristote sert à l’Église » : celle-ci l’a combattu, puis « a fait aussi ce qu’il fallait pour le récupérer » ; « la philosophie scolastique qui s’inspire d’Aristote c’est la philosophie plus ou moins officielle », et « s’attaquer à Aristote c’est montrer qu’effectivement on est en opposition ». Chez Gassendi, la critique d’Aristote et de la scolastique est le « premier ennemi », à côté de Descartes. On « anime […] le mauvais scolastique Aristote » dans la « ventriloquie » épicurienne (603).\n\nEn 111, Aristote entre dans un dossier anti-hédoniste : c’est « à partir de deux interventions d’anti-hédonistes, d’une certaine manière Aristote pour Eudoxe », que l’on peut pourtant restaurer une figure du plaisir — via l’*Éthique à Nicomaque*. Onfray ne développe pas ici un Aristote hédoniste ; il montre que le plaisir d’Eudoxe se lit *dans* Aristote. L’Encyclopédie (312) tranche le statut métaphysique : Aristote « n’est pas complètement un idéaliste », mais « la métaphysique d’Aristote est plutôt un texte qui rend possible l’idéalisme » ; on a conservé ce livre, « hélas », à la différence des corpus matérialistes perdus. Une « partie platonicienne » d’Aristote, « qui n’est pas complètement platonicien », fait prévaloir l’idée et l’essence.",
-      "jugements": "Aristote est un contre-modèle d’institution plus qu’un auteur lu pour lui-même dans ces séances. Onfray enregistre la nuance (pas « complètement » idéaliste, un dossier du plaisir chez Eudoxe) sans renverser le rôle : socle scolastique, lignage des vainqueurs.",
-      "citations": [
-        {
-          "texte": "Aristote sert à l'église, l'église l'a combattu bien sûr mais l'église a fait aussi ce qu'il fallait pour le récupérer et la scolastique, la philosophie scolastique qui s'inspire d'Aristote c'est la philosophie plus ou moins officielle et s'attaquer à Aristote c'est montrer qu'effectivement on est en opposition.",
-          "seance": "Gassendi, prêtre et libertin",
-          "seanceId": "ch-601",
-          "ordre": 601,
-          "corpus": "Contre-Histoire",
-          "minutage": {
-            "debut": "8:35",
-            "fin": "8:40"
-          },
-          "secondes": {
-            "debut": 516.0,
-            "fin": 521.0
-          }
-        },
-        {
-          "texte": "C'est à partir de deux interventions d'anti-hédonistes, d'une certaine manière Aristote pour Eudoxe en l'occurrence, qu'on peut restaurer une figure…",
-          "seance": "Sauvons Eudoxe et Prodicos",
-          "seanceId": "ch-111",
-          "ordre": 111,
-          "corpus": "Contre-Histoire",
-          "minutage": {
-            "debut": "1:34",
-            "fin": "1:42"
-          },
-          "secondes": {
-            "debut": 94.0,
-            "fin": 103.0
-          }
-        },
-        {
-          "texte": "…même si Aristote n'est pas complètement un idéaliste, mais disons que la métaphysique d'Aristote est plutôt un texte qui rend possible l'idéalisme.",
-          "seance": "Le corps du Christ dans l’estomac d’un rat",
-          "seanceId": "enc-312",
-          "ordre": 312,
-          "corpus": "Brève encyclopédie",
-          "minutage": {
-            "debut": "10:40",
-            "fin": "10:44"
-          },
-          "secondes": {
-            "debut": 640.0,
-            "fin": 645.0
-          }
-        }
-      ],
-      "rolesParSeance": [
-        {
-          "seanceId": "ch-111",
-          "titre": "Sauvons Eudoxe et Prodicos",
-          "corpus": "Contre-Histoire",
-          "role": "cité",
-          "ordre": 111
-        },
-        {
-          "seanceId": "ch-601",
-          "titre": "Gassendi, prêtre et libertin",
-          "corpus": "Contre-Histoire",
-          "role": "cité",
-          "ordre": 601
-        },
-        {
-          "seanceId": "ch-602",
-          "titre": "Les violences d’un doux",
-          "corpus": "Contre-Histoire",
-          "role": "cité",
-          "ordre": 602
-        },
-        {
-          "seanceId": "ch-603",
-          "titre": "Ventriloquie d’Epicure",
-          "corpus": "Contre-Histoire",
-          "role": "cité",
-          "ordre": 603
-        },
-        {
-          "seanceId": "enc-312",
-          "titre": "Le corps du Christ dans l’estomac d’un rat",
-          "corpus": "Brève encyclopédie",
-          "role": "cité",
-          "ordre": 312
-        }
-      ],
-      "nFichesLiees": 28,
-      "refondu": false,
-      "periode": null,
-      "regionPrincipale": null,
-      "paysPrincipal": null,
-      "residences": null,
-      "volumeCH": null,
-      "rangChronologique": null,
-      "presentation": null,
-      "contexte": null,
-      "projetPhilosophique": null,
-      "jugementOnfray": null,
-      "positions": [],
-      "citationIds": [],
-      "naissance": {
-        "annee": -384,
-        "precision": "année",
-        "libelle": "384 av. J.-C."
-      },
-      "mort": {
-        "annee": -322,
-        "precision": "année",
-        "libelle": "322 av. J.-C."
-      },
-      "lieuNaissance": "Stagire",
-      "lieuMort": "Chalcis",
-      "wikidataQid": "Q868",
-      "wikidataUrl": "https://www.wikidata.org/wiki/Q868",
-      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Aristote",
       "source": "Wikidata+Wikipédia",
       "dateConsultation": "2026-11-30"
     },
@@ -5773,201 +6310,6 @@
       "dateConsultation": "2026-11-30"
     },
     {
-      "id": "schopenhauer",
-      "nom": "Schopenhauer",
-      "nomNormalise": "Arthur Schopenhauer",
-      "variantes": [],
-      "ecole": [
-        "vitalisme",
-        "hédonisme"
-      ],
-      "statut": "Validé",
-      "confiance": "haute",
-      "roleCorpus": "sujet principal",
-      "presenceCorpus": [
-        "Contre-Histoire",
-        "Brève encyclopédie"
-      ],
-      "resume": "Schopenhauer a une série aux volumes 11–12 (42 séances Contre-Histoire, 9 Encyclopédie). Séances structurantes : Schopenhauer, construction d'un pessimiste (1110), Schizophrénie du philosophe (1111), Une ontologie noire (1201), Contre la philosophie des professeurs (1202), L’optimisme du pessimiste (1204), La sagesse pratique (1205). Un lien paquet 1 existe déjà (Schopenhauer → Hegel).",
-      "penseeSelonOnfray": "La thèse des six séances est une « schizophrénie » non pathologique. Schopenhauer théorise « le pire qui est toujours certain » et pratique « une espèce de vie eudaimoniste ». D’où un « Schopenhauer hédoniste, ce qui n’est évidemment pas l’habitude », et, en 1205, « l’épicentre […] de l’hédonisme schopenhauerien ». C’est un philosophe « irrationnel » au sens précis : « la raison ne peut pas tout » ; intuitions, sensations, perceptions informent autant que les déductions.\n\nMétaphysiquement, la chose en soi l’intéresse parce qu’elle est « la volonté, le vouloir ». Contrairement à Kant, il y a chez lui « un monisme philosophique » : « une seule réalité », « cette réalité c’est la matière ». « Dieu n’existe pas » ; « c’est le vouloir qui est la totalité du réel ». La pensée est « une alternative au kantisme, même s’il se réclame du kantisme ». La souffrance est « le fond de toute chose » : inutile d’attendre une réconciliation hégélienne.\n\nLe bonheur, plus subtil que le cliché pessimiste, « existe négativement » — thèse déjà rencontrée chez Épicure (ataraxie, absence de trouble). Onfray parle explicitement d’« un épicurisme chez Schopenhauer », jusqu’à la mort : nous ne sommes que matière, les atomes se décomposent et se recomposent. Le lignage existentiel est « celui de Montaigne », puis de Nietzsche ; Nietzsche consacrera une *Considération inactuelle* à « Schopenhauer éducateur ». Face à Hegel, dont les amphithéâtres sont pleins tandis que les siens sont vides, Schopenhauer fournit le réquisitoire déjà fiché (chrétien qui se cache, philosophie des professeurs).",
-      "jugements": "Schopenhauer est un allié, lu à rebours du cliché fin de siècle. Onfray retient l’ontologie noire *et* l’art de vivre, le monisme, l’épicurisme, la machine de guerre anti-hégélienne. Le nihilisme dont on l’a recouvert au XIXᵉ siècle est une récupération, non toute la pensée.",
-      "citations": [
-        {
-          "texte": "C'est un Schopenhauer hédoniste, ce qui n'est évidemment pas l'habitude.",
-          "seance": "Schopenhauer, construction d'un pessimiste",
-          "seanceId": "ch-1110",
-          "ordre": 1110,
-          "corpus": "Contre-Histoire",
-          "minutage": {
-            "debut": "13:07",
-            "fin": "13:11"
-          },
-          "secondes": {
-            "debut": 787.0,
-            "fin": 792.0
-          }
-        },
-        {
-          "texte": "…la pensée de Schopenhauer est une alternative au kantisme, même s'il se réclame du kantisme.",
-          "seance": "Schopenhauer, construction d'un pessimiste",
-          "seanceId": "ch-1110",
-          "ordre": 1110,
-          "corpus": "Contre-Histoire",
-          "minutage": {
-            "debut": "14:36",
-            "fin": "14:41"
-          },
-          "secondes": {
-            "debut": 877.0,
-            "fin": 881.0
-          }
-        },
-        {
-          "texte": "…le bonheur existe négativement et c'est une thèse que souvenez-vous on a déjà rencontré chez Épicure…",
-          "seance": "Une ontologie noire",
-          "seanceId": "ch-1201",
-          "ordre": 1201,
-          "corpus": "Contre-Histoire",
-          "minutage": {
-            "debut": "9:50",
-            "fin": "9:55"
-          },
-          "secondes": {
-            "debut": 590.0,
-            "fin": 596.0
-          }
-        },
-        {
-          "texte": "Il y a chez Schopenhauer une espèce de monisme philosophique qui n'existe pas chez Kant, un monisme parce qu'il n'y a qu'une réalité, que cette réalité c'est la matière.",
-          "seance": "Une ontologie noire",
-          "seanceId": "ch-1201",
-          "ordre": 1201,
-          "corpus": "Contre-Histoire",
-          "minutage": {
-            "debut": "21:41",
-            "fin": "21:51"
-          },
-          "secondes": {
-            "debut": 1301.0,
-            "fin": 1311.0
-          }
-        },
-        {
-          "texte": "…il est à inscrire, Schopenhauer, dans un lignage qui est celui de Montaigne, qui est celui de Nietzsche un petit peu plus tard.",
-          "seance": "L’optimisme du pessimiste",
-          "seanceId": "ch-1204",
-          "ordre": 1204,
-          "corpus": "Contre-Histoire",
-          "minutage": {
-            "debut": "26:30",
-            "fin": "26:35"
-          },
-          "secondes": {
-            "debut": 1590.0,
-            "fin": 1596.0
-          }
-        }
-      ],
-      "rolesParSeance": [
-        {
-          "seanceId": "ch-1110",
-          "titre": "Schopenhauer, construction d'un pessimiste",
-          "corpus": "Contre-Histoire",
-          "role": "sujet principal",
-          "ordre": 1110
-        },
-        {
-          "seanceId": "ch-1111",
-          "titre": "Schizophrénie du philosophe",
-          "corpus": "Contre-Histoire",
-          "role": "sujet principal",
-          "ordre": 1111
-        },
-        {
-          "seanceId": "ch-1201",
-          "titre": "Une ontologie noire",
-          "corpus": "Contre-Histoire",
-          "role": "sujet principal",
-          "ordre": 1201
-        },
-        {
-          "seanceId": "ch-1202",
-          "titre": "Contre la philosophie des professeurs",
-          "corpus": "Contre-Histoire",
-          "role": "sujet principal",
-          "ordre": 1202
-        },
-        {
-          "seanceId": "ch-1203",
-          "titre": "La logique du pire",
-          "corpus": "Contre-Histoire",
-          "role": "sujet principal",
-          "ordre": 1203
-        },
-        {
-          "seanceId": "ch-1204",
-          "titre": "L’optimisme du pessimiste",
-          "corpus": "Contre-Histoire",
-          "role": "sujet principal",
-          "ordre": 1204
-        },
-        {
-          "seanceId": "ch-1205",
-          "titre": "La sagesse pratique",
-          "corpus": "Contre-Histoire",
-          "role": "sujet principal",
-          "ordre": 1205
-        }
-      ],
-      "nFichesLiees": 51,
-      "refondu": false,
-      "periode": null,
-      "regionPrincipale": null,
-      "paysPrincipal": null,
-      "residences": null,
-      "volumeCH": null,
-      "rangChronologique": null,
-      "presentation": null,
-      "contexte": null,
-      "projetPhilosophique": null,
-      "jugementOnfray": null,
-      "positions": [
-        {
-          "id": "pos-schopenhauer-vie-philosophique",
-          "ideeId": "vie-philosophique",
-          "these": "Art d'être heureux : tri épicurien des désirs, bonheur négatif, eudémonisme philosophique contre l'hédonisme des philistins. Une vie philosophique de sagesse pratique, malgré l'ontologie noire.",
-          "maniere": "expérience",
-          "manierePrecision": "Aphorismes sur la sagesse dans la vie ; t.6.",
-          "role": "continuateur",
-          "regardOnfray": "C'est par cette sagesse, plus que par le pessimisme métaphysique, qu'Onfray relie Schopenhauer à la contre-histoire.",
-          "valeur": "adhère",
-          "ordre": 303,
-          "repondA": null,
-          "citationIds": []
-        }
-      ],
-      "citationIds": [],
-      "naissance": {
-        "annee": 1788,
-        "precision": "jour",
-        "date": "1788-02-22",
-        "libelle": "22 février 1788"
-      },
-      "mort": {
-        "annee": 1860,
-        "precision": "jour",
-        "date": "1860-09-21",
-        "libelle": "21 septembre 1860"
-      },
-      "lieuNaissance": "Dantzig (Gdańsk)",
-      "lieuMort": "Francfort-sur-le-Main",
-      "wikidataQid": "Q38193",
-      "wikidataUrl": "https://www.wikidata.org/wiki/Q38193",
-      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Arthur_Schopenhauer",
-      "source": "Wikidata+Wikipédia",
-      "dateConsultation": "2026-11-30"
-    },
-    {
       "id": "simone-de-beauvoir",
       "nom": "Simone de Beauvoir",
       "nomNormalise": "Simone de Beauvoir",
@@ -6097,160 +6439,6 @@
       "wikidataQid": "Q7197",
       "wikidataUrl": "https://www.wikidata.org/wiki/Q7197",
       "wikipediaUrl": "https://fr.wikipedia.org/wiki/Simone_de_Beauvoir",
-      "source": "Wikidata+Wikipédia",
-      "dateConsultation": "2026-11-30"
-    },
-    {
-      "id": "socrate",
-      "nom": "Socrate",
-      "nomNormalise": "Socrate",
-      "variantes": [],
-      "ecole": [],
-      "statut": "Validé",
-      "confiance": "haute",
-      "roleCorpus": "cité récurrent",
-      "presenceCorpus": [
-        "Contre-Histoire",
-        "Brève encyclopédie"
-      ],
-      "resume": "Socrate est une figure d’ouverture et de clôture du corpus (29 séances Contre-Histoire, 6 Encyclopédie). Séance titrée de clôture : Démultiplier Socrate : Dernier séminaire de la contre-philosophie (2613, dernier séminaire ; minutage à aligner). Autres séances denses avec JSON : Les sophisteries platoniciennes (110), Portrait de Démocrite (103), « Pilloter » les anciens (405), Ecrire l'histoire en vainqueur (212). Mention utile en 2509 (à aligner).",
-      "penseeSelonOnfray": "Deux précautions d’abord. On ne doit pas croire que « le Socrate de Platon, c’est le Socrate historique » (405). Et il faut « dépasser […] le lieu commun » selon lequel « on ne pense pas avant Socrate » (103) : un corpus essentiel court de Pythagore jusqu’à des contemporains, voire des survivants de Socrate (Démocrite parmi eux). Socrate « ouvre l’histoire de la philosophie » et pourrait aussi, sinon la fermer, « rendre possible la suite ».\n\nSi l’on « déplatonise » Socrate, Onfray propose un triangle « bénéfique » : Socrate, Diogène et Aristippe, contemporains, pour « une option individualiste, subjective, singulière et radicale » qui réorganise l’histoire, hors du schéma pré-/post-socratique et platonicien (212). Le Socrate des dialogues n’est pas un sophiste à l’heure payée — « tous les sophistes se faisaient payer, pas Socrate, c’est la vraie différence » — mais certains traits permettraient de l’« habiller […] en sophiste » (110). Quand on lui offre la fuite, « il veut faire face, [il] va mourir en sage » (405). Il n’a « rien écrit, jamais ».\n\nNietzsche, rappelé en 2613, voit au contraire dans Socrate le début de la « décadence » : « la populace se mêle de philosopher ». Le dernier séminaire retourne la figure en invitation existentielle : « multiplier Socrate », « vous faire socratique », parce que « la méthode de ces 13 années a été la méthode socratique ». Hadot a pensé cette question. Il y a, dit Onfray, « un lignage ininterrompu de philosophie existentielle […] de Socrate […] jusqu’à Wittgenstein au moins ». Le philosophe « attire le regard sur lui au point parfois de devoir même en mourir, et c’est le cas de Socrate ». Un autre lignage, institutionnel celui-là, couple Socrate-Platon (rapproché, en 2509, d’autres couples d’ironistes).",
-      "jugements": "Socrate n’est ni réduit au masque de Platon, ni rejeté avec le Nietzsche de la décadence. Dans la contre-histoire, il est une méthode et une figure existentielle, à condition de lui laisser ses contemporains non platoniciens et de ne pas faire commencer la pensée à lui seul.",
-      "citations": [
-        {
-          "texte": "…lieux communs qui supposent par exemple qu'on ne pense pas avant Socrate.",
-          "seance": "Portrait de Démocrite",
-          "seanceId": "ch-103",
-          "ordre": 103,
-          "corpus": "Contre-Histoire",
-          "minutage": {
-            "debut": "8:53",
-            "fin": "8:58"
-          },
-          "secondes": {
-            "debut": 534.0,
-            "fin": 538.0
-          }
-        },
-        {
-          "texte": "…un nombre considérable d'individus qui pensent que le Socrate de Platon, c'est le Socrate historique…",
-          "seance": "« Pilloter » les anciens",
-          "seanceId": "ch-405",
-          "ordre": 405,
-          "corpus": "Contre-Histoire",
-          "minutage": {
-            "debut": "23:03",
-            "fin": "23:08"
-          },
-          "secondes": {
-            "debut": 1384.0,
-            "fin": 1389.0
-          }
-        },
-        {
-          "texte": "…si on déplatonise l'histoire de Socrate ou si on déplatonise Socrate, on a avec ces trois figures une espèce d'option individualiste, subjective, singulière et radicale…",
-          "seance": "Ecrire l'histoire en vainqueur",
-          "seanceId": "ch-212",
-          "ordre": 212,
-          "corpus": "Contre-Histoire",
-          "minutage": {
-            "debut": "13:57",
-            "fin": "14:09"
-          },
-          "secondes": {
-            "debut": 838.0,
-            "fin": 850.0
-          }
-        },
-        {
-          "texte": "Tous les sophistes sont des individus qui effectivement se faisaient payer, pas Socrate, c'est la vraie différence…",
-          "seance": "Les sophisteries platoniciennes",
-          "seanceId": "ch-110",
-          "ordre": 110,
-          "corpus": "Contre-Histoire",
-          "minutage": {
-            "debut": "16:00",
-            "fin": "16:06"
-          },
-          "secondes": {
-            "debut": 961.0,
-            "fin": 967.0
-          }
-        },
-        {
-          "texte": "…la méthode de ces 13 années a été la méthode socratique.",
-          "seance": "Démultiplier Socrate : Dernier séminaire de la contre-philosophie",
-          "seanceId": "ch-2613",
-          "ordre": 2613,
-          "corpus": "Contre-Histoire"
-        }
-      ],
-      "rolesParSeance": [
-        {
-          "seanceId": "ch-103",
-          "titre": "Portrait de Démocrite",
-          "corpus": "Contre-Histoire",
-          "role": "cité",
-          "ordre": 103
-        },
-        {
-          "seanceId": "ch-110",
-          "titre": "Les sophisteries platoniciennes",
-          "corpus": "Contre-Histoire",
-          "role": "cité",
-          "ordre": 110
-        },
-        {
-          "seanceId": "ch-212",
-          "titre": "Ecrire l'histoire en vainqueur",
-          "corpus": "Contre-Histoire",
-          "role": "cité",
-          "ordre": 212
-        },
-        {
-          "seanceId": "ch-405",
-          "titre": "« Pilloter » les anciens",
-          "corpus": "Contre-Histoire",
-          "role": "cité",
-          "ordre": 405
-        },
-        {
-          "seanceId": "ch-2613",
-          "titre": "Démultiplier Socrate : Dernier séminaire de la contre-philosophie",
-          "corpus": "Contre-Histoire",
-          "role": "sujet principal",
-          "ordre": 2613
-        }
-      ],
-      "nFichesLiees": 35,
-      "refondu": false,
-      "periode": null,
-      "regionPrincipale": null,
-      "paysPrincipal": null,
-      "residences": null,
-      "volumeCH": null,
-      "rangChronologique": null,
-      "presentation": null,
-      "contexte": null,
-      "projetPhilosophique": null,
-      "jugementOnfray": null,
-      "positions": [],
-      "citationIds": [],
-      "naissance": {
-        "annee": -470,
-        "precision": "année",
-        "libelle": "470 av. J.-C."
-      },
-      "mort": {
-        "annee": -399,
-        "precision": "année",
-        "libelle": "399 av. J.-C."
-      },
-      "lieuNaissance": "Alopèce (Attique)",
-      "lieuMort": "Athènes",
-      "wikidataQid": "Q913",
-      "wikidataUrl": "https://www.wikidata.org/wiki/Q913",
-      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Socrate",
       "source": "Wikidata+Wikipédia",
       "dateConsultation": "2026-11-30"
     },

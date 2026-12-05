@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1.0",
   "generatedFrom": "Export lecture seule des bases Philosophes, Idées, Positions, Citations, Liens d'influence, et catalogues de séances Contre-Histoire et Brève encyclopédie. Instantané schemaVersion 1.1.0, uniquement Statut = Validé, et seulement les fiches exploitables (refondues ou résumé non vide).",
-  "generatedAt": "2026-12-03T06:52:12+01:00",
+  "generatedAt": "2026-12-05T05:46:02+01:00",
   "fixture": false,
   "citations": [
     {
@@ -484,6 +484,7 @@
       "philosopheId": "antiphon",
       "ideeIds": [
         "materialisme",
+        "parole-therapeutique",
         "simulacres"
       ],
       "positionId": "pos-antiphon-materialisme",
@@ -513,6 +514,22 @@
       },
       "minutageDebut": "34:37",
       "minutageFin": "34:44"
+    },
+    {
+      "id": "cit-schopenhauer-la-souffrance-est-le-fond-de-toute-chose-ch-1201",
+      "texte": "la souffrance est le fond de toute chose. La 2ᵉ, si on ne souffre pas, on s'ennuie.",
+      "contexte": "Séance 1201, « Une ontologie noire ». Onfray énonce les thèses du pessimisme schopenhauérien, avant le vouloir aveugle et le caractère tout-puissant.",
+      "locuteur": "Onfray",
+      "philosopheId": "schopenhauer",
+      "ideeIds": [],
+      "positionId": null,
+      "seance": {
+        "volume": 12,
+        "numero": 1201,
+        "titre": "Une ontologie noire"
+      },
+      "minutageDebut": "08:52",
+      "minutageFin": "08:57"
     }
   ]
 }

@@ -5,7 +5,7 @@ import { PortesFlottantes } from "@/components/odyssee/PortesFlottantes";
 import { Reveal } from "@/components/odyssee/Reveal";
 import { SceneHero } from "@/components/odyssee/SceneHero";
 import { getCorpus } from "@/lib/corpus";
-import { findScene, paletteVars, scenesPubliees, voixDe, type Scene } from "@/lib/scenes";
+import { findScene, paletteVars, scenePourPage, scenesPubliees, voixDe, type Scene } from "@/lib/scenes";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -44,7 +44,7 @@ export default async function ScenePage({ params }: PageProps) {
   return (
     <article className="odyssee" data-voix={voixDe(scene.ordre)} data-mode={scene.palette.mode} style={paletteVars(scene)}>
       <MemoireScene id={scene.id} numero={scene.numero} titre={scene.titre} />
-      <SceneHero scene={scene} />
+      <SceneHero scene={scenePourPage(scene)} />
       <div className="odyssee-corps">
         <div className="lecture">
           {scene.blocs.map((bloc, index) => {
@@ -172,6 +172,21 @@ function ListePortes({
         </ul>
       ) : null}
       <p className="piste-liens">
+        {scene.idees.map((idee) => {
+          const fiche = idee.id ? idees.get(idee.id) : undefined;
+          if (idee.cliquable && fiche) {
+            return (
+              <Link key={idee.libelle} href={`/idees/${fiche.slug}`}>
+                {fiche.nom}
+              </Link>
+            );
+          }
+          return (
+            <span key={idee.libelle} className="nom-ferme">
+              {idee.libelle}
+            </span>
+          );
+        })}
         <Link href="/frise">{scene.epoque.libelle}</Link>
         <Link href="/carte">{scene.region.lieu}</Link>
       </p>
